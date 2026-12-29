@@ -96,5 +96,5 @@ Regeln: Ein Szenario, ein Verhalten | Fachsprache statt Klickschritte | Konkrete
 
 ## Quellen
 - North, D.: Introducing BDD (dannorth.net, 2006)
-- Wynne, M.; Hellesøy, A.: The Cucumber Book (Pragmatic Bookshelf, 2. Auflage 2017)
+- Wynne, M., Hellesøy, A., Tooke, S.: The Cucumber Book (Pragmatic Bookshelf, 2. Auflage 2017)
 - Adzic, G.: Specification by Example (Manning, 2011)

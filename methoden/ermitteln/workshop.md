@@ -98,4 +98,4 @@ Besser nicht: Entscheider können nicht teilnehmen
 ## Quellen
 - Gottesdiener, E.: Requirements by Collaboration (Addison-Wesley, 2002)
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Workshops»
-- Wiegers, K., Beatty, J.: Software Requirements, 3. Auflage (2013)
+- Wiegers, K., Beatty, J.: Software Requirements (Microsoft Press, 3. Auflage 2013)

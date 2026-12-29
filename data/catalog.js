@@ -72,7 +72,7 @@ const M = [
   "pr": "Offene Fragen («Erzählen Sie, wie der letzte Auftrag ablief») liefern mehr als Ja-Nein-Fragen. Wer Lösungen vorschlägt, lenkt das Gespräch: erst das Problem verstehen, dann über Lösungen reden. Bewährt hat sich, zu zweit zu gehen, eine Person fragt, die andere schreibt mit. Direkt nach dem Gespräch die Notizen ergänzen, solange die Erinnerung frisch ist, und der Person das Protokoll zur Bestätigung schicken.",
   "em": "Vorher sollten Sie wissen, wer die Beteiligten sind und wen Sie zuerst sprechen (Stakeholder-Analyse). Danach lohnt es sich, die Aussagen mehrerer Interviews zu Personas zu verdichten oder offene Streitpunkte in einem Workshop zu klären. Interviews allein bilden selten ein vollständiges Bild, kombinieren Sie sie mit Beobachtung oder Dokumentenanalyse.",
   "qu": [
-   "Wiegers, K., Beatty, J.: Software Requirements, 3. Auflage (Microsoft Press, 2013), Kapitel zu Interviews",
+   "Wiegers, K., Beatty, J.: Software Requirements (Microsoft Press, 3. Auflage 2013), Kapitel zu Interviews",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Interviews»",
    "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag), Ermittlungstechniken"
   ],
@@ -237,7 +237,7 @@ const M = [
   "qu": [
    "Gottesdiener, E.: Requirements by Collaboration (Addison-Wesley, 2002)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Workshops»",
-   "Wiegers, K., Beatty, J.: Software Requirements, 3. Auflage (2013)"
+   "Wiegers, K., Beatty, J.: Software Requirements (Microsoft Press, 3. Auflage 2013)"
   ],
   "io": {
    "lf": [
@@ -851,7 +851,7 @@ const M = [
   "qu": [
    "Dillman, D., Smyth, J., Christian, L.: Internet, Phone, Mail, and Mixed-Mode Surveys (Wiley, 2014)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Survey or Questionnaire»",
-   "Wiegers, K., Beatty, J.: Software Requirements, 3. Auflage (2013)"
+   "Wiegers, K., Beatty, J.: Software Requirements (Microsoft Press, 3. Auflage 2013)"
   ],
   "io": {
    "lf": [
@@ -1309,7 +1309,7 @@ const M = [
   "qu": [
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Document Analysis»",
    "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)",
-   "Wiegers, K., Beatty, J.: Software Requirements, 3. Auflage (2013)"
+   "Wiegers, K., Beatty, J.: Software Requirements (Microsoft Press, 3. Auflage 2013)"
   ],
   "io": {
    "lf": [
@@ -4913,7 +4913,7 @@ const M = [
   "em": "Vorher sammelt Example Mapping die Beispiele, die User Story liefert das Ziel. Danach laufen die Szenarien als Abnahmetest. Für kurze Kriterien reichen Akzeptanzkriterien in Listenform.",
   "qu": [
    "North, D.: Introducing BDD (dannorth.net, 2006)",
-   "Wynne, M.; Hellesøy, A.: The Cucumber Book (Pragmatic Bookshelf, 2. Auflage 2017)",
+   "Wynne, M., Hellesøy, A., Tooke, S.: The Cucumber Book (Pragmatic Bookshelf, 2. Auflage 2017)",
    "Adzic, G.: Specification by Example (Manning, 2011)"
   ],
   "io": {
@@ -11781,7 +11781,7 @@ const M = [
   "em": "Vorher braucht es ein freigegebenes Pflichtenheft und eine Traceability-Matrix. Im agilen Umfeld übernimmt die Pflege des Backlogs diese Aufgabe.",
   "qu": [
    "IIBA: BABOK Guide, Version 3 (2015), Wissensgebiet «Requirements Life Cycle Management»",
-   "Wiegers, K., Beatty, J.: Software Requirements, 3. Auflage (2013), Kapitel «Managing change»",
+   "Wiegers, K., Beatty, J.: Software Requirements (Microsoft Press, 3. Auflage 2013), Kapitel «Change happens»",
    "ISO/IEC/IEEE 29148:2018, Requirements engineering"
   ],
   "io": {
@@ -12861,7 +12861,7 @@ const M = [
   "pr": "",
   "em": "",
   "qu": [
-   "diagrams.net: Dokumentation (diagrams.net)",
+   "draw.io Ltd: draw.io Dokumentation (drawio.com)",
    "draw.io Ltd: draw.io Handbuch (drawio.com)"
   ],
   "io": null,

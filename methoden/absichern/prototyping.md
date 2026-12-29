@@ -95,6 +95,6 @@ Besser nicht: Nur Hintergrundverarbeitung ohne Oberfläche
 - Erkenntnisse festhalten
 
 ## Quellen
-- Rubin, J., Chisnell, D.: Handbook of Usability Testing, 2. Auflage (Wiley, 2008)
+- Rubin, J., Chisnell, D.: Handbook of Usability Testing (Wiley, 2. Auflage 2008)
 - Nielsen, J.: Why You Only Need to Test with 5 Users (2000), nngroup.com
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Prototyping»

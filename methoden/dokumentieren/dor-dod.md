@@ -94,6 +94,6 @@ Besser nicht: Die DoR wird zur starren Hürde
 - Regelmässig überprüfen
 
 ## Quellen
-- Schwaber, K., Sutherland, J.: The Scrum Guide (2020), scrumguides.org
+- Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)
 - Rubin, K.: Essential Scrum (Addison-Wesley, 2012)
 - Cohn, M.: Succeeding with Agile (Addison-Wesley, 2009)

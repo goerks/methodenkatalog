@@ -96,5 +96,5 @@ Besser nicht: Ziele unklar, schnelles Lernen: agil
 
 ## Quellen
 - ISO/IEC/IEEE 29148:2018, Requirements engineering
-- Rupp, C.: Requirements-Engineering und -Management (Hanser)
+- Rupp, C.: Requirements-Engineering und -Management (Hanser, 6. Auflage 2014)
 - DIN 69901-5:2009-01, Projektmanagement (Begriffe Lastenheft und Pflichtenheft)

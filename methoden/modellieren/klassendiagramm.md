@@ -92,4 +92,4 @@ Regeln: Klassennamen aus der Fachsprache | Kardinalität an jeder Beziehung | Ei
 
 ## Quellen
 - Object Management Group: UML Specification, Version 2.5.1 (2017)
-- Rupp, C.; Queins, S.: UML 2 glasklar (Hanser, 4. Auflage 2012)
+- Rupp, C., Queins, S.: UML 2 glasklar (Hanser, 4. Auflage 2012)

@@ -96,5 +96,5 @@ Regeln: Relativ schätzen | Fachbereich: Wert, Team: Aufwand | Alle Karten bekom
 - Reihenfolge festlegen
 
 ## Quellen
-- Gothelf, J.; Seiden, J.: Lean UX (O'Reilly, 3. Auflage 2021)
+- Gothelf, J., Seiden, J.: Lean UX (O'Reilly, 3. Auflage 2021)
 - Atlassian: Prioritization frameworks (atlassian.com)

@@ -44,4 +44,4 @@ Besser nicht: Modelle sollen geprüft und verknüpft werden
 
 ## Quellen
 - diagrams.net: Dokumentation (diagrams.net)
-- JGraph Ltd.: draw.io Handbuch (drawio.com)
+- draw.io Ltd: draw.io Handbuch (drawio.com)

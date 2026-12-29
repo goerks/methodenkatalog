@@ -94,6 +94,6 @@ Besser nicht: Das Treffen wird endlos: Zeitbox kürzen
 - Gegen DoR prüfen
 
 ## Quellen
-- Schwaber, K., Sutherland, J.: The Scrum Guide (2020)
+- Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)
 - Rubin, K.: Essential Scrum (Addison-Wesley, 2012)
 - Pichler, R.: Agile Product Management with Scrum (2010)

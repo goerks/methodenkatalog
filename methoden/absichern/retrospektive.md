@@ -97,5 +97,5 @@ Regeln: Geschützter Rahmen | Höchstens zwei bis drei Massnahmen | Jede Massnah
 
 ## Quellen
 - Derby, E., Larsen, D.: Agile Retrospectives (Pragmatic Bookshelf, 2006)
-- Schwaber, K., Sutherland, J.: The Scrum Guide (2020)
+- Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)
 - Kerth, N. L.: Project Retrospectives (Dorset House, 2001)

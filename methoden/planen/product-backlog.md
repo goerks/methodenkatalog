@@ -95,6 +95,6 @@ Besser nicht: Fester Vertrag: nur als Ergänzung
 - Regelmässig ausmisten
 
 ## Quellen
-- Schwaber, K., Sutherland, J.: The Scrum Guide (2020)
+- Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)
 - Pichler, R.: Agile Product Management with Scrum (Addison-Wesley, 2010)
 - Cohn, M.: Succeeding with Agile (Addison-Wesley, 2009)

@@ -78,7 +78,7 @@ Vorher müssen Akzeptanzkriterien oder ein Pflichtenheft vorliegen. Nachher flie
 ## Verknüpfungen
 - vorher: [[akzeptanzkriterien]] Kriterien prüfen.
 - vorher: [[pflichtenheft]] Dokumente reviewen.
-- ergaenzt: [[dor-dod]] Done verlangt ein Review.
+- vorher: [[dor-dod]] Done liefert den Prüfmassstab.
 - alternative: [[prototyping]] Prototypen erlauben praktische Prüfung.
 - alternative: [[anforderungsreview]] Alternative: «Anforderungsreview (Inspektion)».
 ## Karte

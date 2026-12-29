@@ -78,7 +78,7 @@ Vorher müssen Use Cases, Qualitätsanforderungen und Kontext vorliegen. Danach 
 ## Verknüpfungen
 - vorher: [[use-cases]] Funktionale Anforderungen als Use Cases.
 - vorher: [[nfr]] Qualitätsanforderungen als eigenes Kapitel.
-- ergaenzt: [[kontextdiagramm]] Systemkontext als Diagramm einbinden.
+- vorher: [[kontextdiagramm]] Systemkontext als Diagramm einbinden.
 - ergaenzt: [[traceability]] Rückverfolgbarkeit der IDs sicherstellen.
 - danach: [[change-management]] Änderungen kontrolliert abwickeln.
 - alternative: [[product-backlog]] Agile Teams ersetzen das Dokument durch ein lebendes Backlog.

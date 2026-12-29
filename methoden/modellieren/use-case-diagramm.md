@@ -74,7 +74,7 @@ Vorher helfen Stakeholder-Analyse und Kontextdiagramm. Danach beschreiben Sie je
 
 ## Verknüpfungen
 - danach: [[use-cases]] Jeder Use Case wird einzeln beschrieben.
-- ergaenzt: [[kontextdiagramm]] Kontextdiagramm zeigt Nachbarsysteme.
+- vorher: [[kontextdiagramm]] Systemgrenze und Nachbarsysteme stehen fest.
 - vorher: [[stakeholder]] Akteure aus der Stakeholder-Analyse.
 - alternative: [[story-mapping]] Agile Teams nutzen oft die Story Map als Überblick.
 

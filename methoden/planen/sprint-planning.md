@@ -96,4 +96,4 @@ Besser nicht: Backlog nicht vorbereitet: erst Refinement
 ## Quellen
 - Schwaber, K., Sutherland, J.: The Scrum Guide (2020)
 - Rubin, K.: Essential Scrum (Addison-Wesley, 2012)
-- Cohn, M.: Agile Estimating and Planning (2005)
+- Cohn, M.: Agile Estimating and Planning (Prentice Hall, 2005)

@@ -93,6 +93,6 @@ Besser nicht: Das Dokument fehlt noch grösstenteils
 - Entscheiden, nachprüfen
 
 ## Quellen
-- Fagan, M.: Design and code inspections to reduce errors in program development (1976), IBM Systems Journal 15(3)
+- Fagan, M.: Design and code inspections to reduce errors in program development (IBM Systems Journal 15(3), 1976)
 - Gilb, T., Graham, D.: Software Inspection (Addison-Wesley, 1993)
 - ISO/IEC 20246:2017 – Work product reviews

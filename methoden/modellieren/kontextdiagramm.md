@@ -95,6 +95,6 @@ Besser nicht: Für Details: Prozess- und Datenmodelle
 - In die Spezifikation
 
 ## Quellen
-- Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag)
+- Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Scope Modelling»
 - DeMarco, T.: Structured Analysis and System Specification (Yourdon Press, 1978)

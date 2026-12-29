@@ -96,4 +96,4 @@ Besser nicht: Begriffe werden nie benutzt
 ## Quellen
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Glossary»
 - Evans, E.: Domain-Driven Design (Addison-Wesley, 2003), Kapitel «Ubiquitous Language»
-- Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag)
+- Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)

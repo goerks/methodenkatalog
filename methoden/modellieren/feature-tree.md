@@ -94,4 +94,4 @@ Regeln: Verb und Objekt als Name | Gleiche Ebene, gleiche Grösse | Höchstens d
 
 ## Quellen
 - Kang, K. u. a.: Feature-Oriented Domain Analysis (FODA) Feasibility Study (SEI, 1990)
-- Pohl, K.; Rupp, C.: Basiswissen Requirements Engineering (dpunkt, 5. Auflage 2021)
+- Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)

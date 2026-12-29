@@ -100,4 +100,4 @@ Regeln: Jede Anforderung nummeriert | Jede Anforderung prüfbar | Änderungen nu
 ## Quellen
 - ISO/IEC/IEEE 29148:2018, Requirements engineering
 - IEEE 830-1998, Recommended Practice for Software Requirements Specifications
-- Pohl, K.; Rupp, C.: Basiswissen Requirements Engineering (dpunkt, 5. Auflage 2021)
+- Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)

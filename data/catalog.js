@@ -3798,7 +3798,7 @@ const M = [
   "pr": "Gehen Sie die Qualitätsmerkmale durch und fragen Sie je Merkmal: Wie viel genügt, woran messen wir es? «Antwortzeit unter zwei Sekunden bei 200 gleichzeitigen Nutzern» ist prüfbar, «schnell» nicht. Priorisieren Sie, denn Qualitäten stehen im Konflikt (Sicherheit gegen Bedienbarkeit). Halten Sie Annahmen fest.",
   "em": "Vorher sind die wichtigsten Stories und Nutzer bekannt. Danach nehmen Sie die Kriterien in die Definition of Done auf und ins Pflichtenheft. Kano hilft, Qualitätsmerkmale nach Wirkung auf die Zufriedenheit zu sortieren.",
   "qu": [
-   "ISO/IEC 25010:2011, Systems and software quality models",
+   "ISO/IEC 25010:2011, System and software quality models",
    "Gilb, T.: Competitive Engineering (Elsevier, 2005), Technik «Planguage»",
    "Chung, L. u.a.: Non-Functional Requirements in Software Engineering (Springer, 2000)"
   ],

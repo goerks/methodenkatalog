@@ -5370,7 +5370,7 @@ const M = [
   "em": "Vorher liefern Beobachtung oder Interviews den Ablauf. Danach beschreiben Use Cases Details, und das Zustandsdiagramm hilft, wenn Objekte ihren Zustand wechseln. Bei organisationsübergreifenden Prozessen wechseln Sie zu BPMN.",
   "qu": [
    "OMG: Unified Modeling Language (UML), Version 2.5.1 (2017)",
-   "Fowler, M.: UML Distilled, 3. Auflage (Addison-Wesley, 2003)",
+   "Fowler, M.: UML Distilled (Addison-Wesley, 3. Auflage 2003)",
    "Rupp, C.: Requirements-Engineering und -Management (Hanser)"
   ],
   "io": {
@@ -5524,7 +5524,7 @@ const M = [
   "qu": [
    "OMG: Unified Modeling Language (UML), Version 2.5.1 (2017)",
    "Cockburn, A.: Writing Effective Use Cases (Addison-Wesley, 2001)",
-   "Fowler, M.: UML Distilled, 3. Auflage (2003)"
+   "Fowler, M.: UML Distilled (Addison-Wesley, 3. Auflage 2003)"
   ],
   "io": {
    "lf": [
@@ -6288,7 +6288,7 @@ const M = [
   "qu": [
    "Harel, D.: Statecharts: A Visual Formalism for Complex Systems (1987)",
    "OMG: Unified Modeling Language (UML), Version 2.5.1 (2017)",
-   "Fowler, M.: UML Distilled, 3. Auflage (2003)"
+   "Fowler, M.: UML Distilled (Addison-Wesley, 3. Auflage 2003)"
   ],
   "io": {
    "lf": [
@@ -10521,7 +10521,7 @@ const M = [
   "qu": [
    "Patton, J.: User Story Mapping (O'Reilly, 2014)",
    "Patton, J.: The New User Story Backlog is a Map (2008), agileproductdesign.com",
-   "Cohn, M.: User Stories Applied (2004)"
+   "Cohn, M.: User Stories Applied (Addison-Wesley, 2004)"
   ],
   "io": {
    "lf": [
@@ -12532,7 +12532,7 @@ const M = [
   "pr": "Fragen Sie nach dem Warum hinter der Forderung: «Wozu brauchen Sie das?» Oft lässt sich ein Interesse mit einer dritten Lösung erfüllen. Wenn kein Konsens entsteht, entscheidet die dafür bestimmte Person, und die anderen tragen den Entscheid, weil er transparent begründet ist.",
   "em": "Vorher decken Review, Stakeholder-Analyse oder Zielmodell die Konflikte auf. Danach aktualisieren Sie Anforderungen und Zielmodell. Für Einigungen in der Gruppe eignet sich ein Workshop.",
   "qu": [
-   "Fisher, R.; Ury, W.; Patton, B.: Das Harvard-Konzept (Campus, 2013)",
+   "Fisher, R., Ury, W., Patton, B.: Das Harvard-Konzept (Campus, 2013)",
    "Glasl, F.: Konfliktmanagement (Haupt, 11. Auflage 2013)",
    "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],

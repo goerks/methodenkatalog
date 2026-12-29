@@ -98,4 +98,4 @@ Regeln: Von links nach rechts erzählen | Wichtiges oben, Details unten | Releas
 ## Quellen
 - Patton, J.: User Story Mapping (O'Reilly, 2014)
 - Patton, J.: The New User Story Backlog is a Map (2008), agileproductdesign.com
-- Cohn, M.: User Stories Applied (2004)
+- Cohn, M.: User Stories Applied (Addison-Wesley, 2004)

@@ -92,4 +92,4 @@ Besser nicht: Details gefragt: besser Beschreibungen
 ## Quellen
 - OMG: Unified Modeling Language (UML), Version 2.5.1 (2017)
 - Cockburn, A.: Writing Effective Use Cases (Addison-Wesley, 2001)
-- Fowler, M.: UML Distilled, 3. Auflage (2003)
+- Fowler, M.: UML Distilled (Addison-Wesley, 3. Auflage 2003)

@@ -25,3 +25,10 @@ Stand 2026-11-09. Reihenfolge ungefähr chronologisch.
 ## Inhalt
 - 82 Methoden, 10 Werkzeuge. Zuletzt neu (2026-11-02): Gap-Analyse, Root-Cause-Analyse, Prozessanalyse, Design Thinking, Lean Canvas, Klassendiagramm, Zielmodell, Capability Map, Feature Tree (statt «Stakeholder-Map», die es schon gibt), Wireframes, Gherkin/BDD, Anforderungsschablonen, SRS, Wert-Aufwand-Matrix, Cost of Delay, Anforderungsreview, Konfliktlösung, MVP/PoC; Werkzeuge Azure DevOps und Balsamiq. Werkzeuge bewusst klein halten.
 - Kartensets: Workshop-Koffer, Backlog aufbauen, Schätzen und Planen, Spezifikation klassisch, Prozesse verstehen.
+
+## Redesign der Webseite (2026-12-29, Zweig `schicht/2026-12-29`)
+Auftrag von Michael: Webseite strukturieren, Orientierung geben, sich an bekannten Methodenkatalogen orientieren, freie Hand. Abnahme durch Michael steht aus.
+- **Ersetzt:** Startseite ist nicht mehr die Wissenslandkarte. Kategorien, Phasen und Alle Methoden sind eine Ansicht. Auf der Webseite gilt statt «Linie und Schatten» eine ruhigere Gestaltung mit feinen Linien.
+- **Leitidee Register:** Die sechs Phasenbuchstaben der Kartennummern ordnen jede Seite.
+- **Vorbilder:** Einstieg über Fragen (Design Kit von IDEO.org), Phasen mit Zweck (18F Methods), Filter als Leitfragen (Service Design Tools).
+- **Unverändert:** Grafikstil «Dezent», Farben der Phasen, Schriften, Icon, Kartennummern, Karten und Factsheets im Druck.

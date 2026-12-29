@@ -14,19 +14,14 @@
 <link rel="stylesheet" href="css/cards.css">
 </head>
 <body>
-<div class="wrap">
-  <header class="top" id="intro">
-    <img class="logo" src="img/icon.svg" width="56" height="56" alt="Methodenkatalog">
-    <span class="lbl">Version 0.4 · 64 Methoden, 8 Werkzeuge</span>
-    <h1>Methodenkatalog für Requirements Engineering und Business Analyse</h1>
-    <p>Klassisch und agil. Jede Methode zeigt Überblick, Ablauf, Regeln und ein Beispiel und führt zu den Methoden davor, danach und daneben.</p>
-  </header>
-  <div class="bar" id="bar">
-    <div class="tabs" id="tabs" role="tablist" aria-label="Ansicht"></div>
-    <div class="search"><input id="q" type="search" placeholder="Suchen (Taste /)" aria-label="Volltextsuche" role="combobox" aria-expanded="false" aria-controls="sug" autocomplete="off"><div id="sug" class="sug" role="listbox" hidden></div></div>
-  </div>
-  <main id="main"></main>
-</div>
+<a class="skip" href="#main" data-skip>Zum Inhalt</a>
+<header class="hd"><div class="in">
+  <a class="brand" href="#start"><img src="img/icon.svg" width="36" height="36" alt=""><span>Methodenkatalog<small>Requirements Engineering und Business Analyse</small></span></a>
+  <nav class="nav" id="nav" aria-label="Hauptnavigation"></nav>
+  <div class="search"><input id="q" type="search" placeholder="Methode suchen" aria-label="Methode suchen, Taste Schrägstrich" role="combobox" aria-expanded="false" aria-controls="sug" autocomplete="off"><div id="sug" class="sug" role="listbox" hidden></div></div>
+</div></header>
+<main id="main" tabindex="-1" style="outline:none"></main>
+<footer class="foot0"><div class="in"><span id="foot"></span><span id="fstat"></span></div></footer>
 <script src="data/catalog.js"></script>
 <script src="js/visuals.js"></script>
 <script src="js/core.js"></script>

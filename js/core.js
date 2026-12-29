@@ -70,16 +70,27 @@ const icon = (form, ph, size) => { const s = size || 16, c = s / 2; return `<svg
 const chip = (id, big) => { const m = BY[id]; return `<button class="chip${big ? ' big' : ''}" ${cc(m)} data-m="${id}">${icon(m.f, phk(m))}${esc(plain(m.n))}</button>`; };
 
 // Filter, gemeinsam für Karte und Liste
-const F = {q: '', cat: new Set(), ph: new Set(), form: new Set(), mode: 'alle'};
+const F = {q: '', cat: new Set(), ph: new Set(), form: new Set(), zeit: new Set(), mode: 'alle'};
+// Dauer aus dem freien Feld «aufwand» in drei Stufen. Laufendes, Tage und Wochen zählen als länger.
+const ZEIT = {kurz: 'Bis 1 Stunde', halb: 'Bis halber Tag', lang: 'Länger oder laufend'};
+function zeit(m) {
+  const s = (m.aufwand || '').toLowerCase().split(', vorbereitung')[0];
+  if (/tag|woche|laufend/.test(s)) return 'lang';
+  const x = [...s.matchAll(/(\d+(?:,\d+)?)\s*(min|stunde)?/g)], last = x[x.length - 1];
+  if (!last) return 'lang';
+  const h = Number(last[1].replace(',', '.')) / (last[2] === 'min' ? 60 : 1);
+  return h <= 1 ? 'kurz' : h <= 4 ? 'halb' : 'lang';
+}
 function pass(m) {
   if (F.q && !SR.has(m.id)) return false;
   if (F.cat.size && !F.cat.has(m.c)) return false;
   if (F.ph.size && !F.ph.has(phk(m))) return false;
   if (F.form.size && !F.form.has(m.f)) return false;
+  if (F.zeit.size && (isTool(m) || !F.zeit.has(zeit(m)))) return false;
   if (F.mode !== 'alle' && m.m !== F.mode && m.m !== 'beide') return false;
   return true;
 }
-const filtered = () => F.q || F.cat.size || F.ph.size || F.form.size || F.mode !== 'alle';
+const filtered = () => F.q || F.cat.size || F.ph.size || F.form.size || F.zeit.size || F.mode !== 'alle';
 
 // Lernpfade
 const PFADE = [
@@ -88,7 +99,22 @@ const PFADE = [
   {n:'Klassisch spezifizieren', d:'Vom Kontext zum abgenommenen Pflichtenheft.', s:['kontextdiagramm','use-cases','aktivitaetsdiagramm','nfr','pflichtenheft','review','change-management']},
   {n:'Prozesse verstehen', d:'Von der Beobachtung zu Regeln und Tests.', s:['beobachtung','event-storming','aktivitaetsdiagramm','bpmn','geschaeftsregeln','akzeptanzkriterien']}
 ];
-const START = [['Anforderungen sammeln','workshop'],['Anforderungen aufschreiben','user-stories'],['Ablauf zeichnen','aktivitaetsdiagramm'],['Prioritäten setzen','moscow'],['Aufwand schätzen','planning-poker'],['Backlog aufbauen','story-mapping']];
+// Einstieg über Fragen: [Phase, Frage, Hinweis, Methoden]
+const FRAGEN = [
+  ['verstehen', 'Wer ist beteiligt und wer entscheidet?', 'Zuerst die Beteiligten kennen, dann ihre Ziele und Bedürfnisse.', ['stakeholder', 'persona', 'zielmodell']],
+  ['verstehen', 'Wo klemmt es heute?', 'Den heutigen Ablauf ansehen und zur Ursache vordringen, bevor eine Lösung entsteht.', ['prozessanalyse', 'root-cause-analyse', 'gap-analyse']],
+  ['ermitteln', 'Was brauchen die Leute?', 'Einzeln fragen, gemeinsam erarbeiten oder bei der Arbeit zuschauen.', ['interview', 'workshop', 'beobachtung']],
+  ['spezifizieren', 'Wie halte ich Anforderungen fest?', 'Agil als Story mit Kriterien, klassisch als Use Case oder Satzschablone.', ['user-stories', 'use-cases', 'anforderungsschablonen']],
+  ['spezifizieren', 'Wie zeichne ich Ablauf und Struktur?', 'Ablauf, Prozess oder Begriffe: Je nach Frage passt ein anderes Modell.', ['aktivitaetsdiagramm', 'bpmn', 'domaenenmodell']],
+  ['bewerten', 'Was kommt zuerst?', 'Grob einteilen, nach Wert und Aufwand ordnen oder mit Zahlen rechnen.', ['moscow', 'value-vs-effort', 'wsjf']],
+  ['bewerten', 'Wie gross ist der Aufwand?', 'Relativ schätzen, im Team und ohne falsche Genauigkeit.', ['planning-poker', 'affinity-estimation', 'story-points']],
+  ['planen', 'Wie wird daraus ein Plan?', 'Vom Überblick über die Etappen bis zum nächsten Sprint.', ['story-mapping', 'roadmap', 'product-backlog']],
+  ['absichern', 'Stimmt, was entstanden ist?', 'Früh Dokumente prüfen, dann mit Nutzern testen, am Schluss abnehmen.', ['anforderungsreview', 'usability-test', 'abnahmetest']]
+];
+const PZ = {
+  verstehen: 'Kontext, Ziele und Beteiligte klären', ermitteln: 'Bedarf bei Menschen und in Unterlagen erheben', spezifizieren: 'Anforderungen festhalten und modellieren',
+  bewerten: 'Priorisieren und Aufwand schätzen', planen: 'Backlog, Releases und Sprints ordnen', absichern: 'Prüfen, testen und Änderungen steuern'
+};
 
 // Volltextsuche: alle Wörter müssen vorkommen (UND), Umlaute und Gross-/Kleinschreibung egal, gewichtet nach Feld
 const fold = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 's');

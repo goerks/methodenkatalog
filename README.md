@@ -10,7 +10,7 @@ Statische Webseite für Requirements Engineering und Business Analyse (klassisch
 - `methoden/<kategorie>/<id>.md` eine Datei pro Methode (hier wird gearbeitet)
 - `tools/build.mjs` liest die Methoden, prüft sie und erzeugt `data/catalog.js`
 - `data/catalog.js` erzeugt, nicht von Hand bearbeiten
-- `js/app.js` Ansichten (Kategorien, Phasen-Landkarte, Alle Methoden) und Methodenseite
+- `js/app.js` Ansichten (Start, Methoden, Landkarte, Karten drucken) und Methodenseite
 - `js/visuals.js` kleine Grafiken zu einzelnen Methoden (Feld `grafik`)
 - `css/style.css` Design mit hellem und dunklem Thema
 
@@ -92,3 +92,12 @@ Alternativ ohne Workflow: Source «Deploy from a branch», Branch `main`, Ordner
 
 - 82 Methoden, 10 Werkzeuge, 92 Karten. Grafikstil «Dezent», Design «Linie und Schatten», Canvas-Grafiken mit benannten Teilbereichen, Factsheet je Methode (A4), Responsive-Skala.
 - Prüfwerkzeuge in `tools/test/`, Vorschau-Build `tools/preview.py`, Dokumentation der Zusammenarbeit in `docs/`.
+
+## Stand 0.6: Orientierung
+
+- Startseite beginnt mit Fragen (`FRAGEN` in `js/core.js`), darunter die sechs Phasen, die Lernpfade und die Kartensets. Die Wissenslandkarte ist eine eigene Ansicht.
+- Das Register V, E, S, B, P, A (Buchstabe der Kartennummer) steht auf Methodenliste, Landkarte und Methodenseite am gleichen Ort.
+- «Methoden» ersetzt Kategorien, Phasen und Alle Methoden: eine Liste, gegliedert nach Phase, Kategorie oder A bis Z, mit Filter nach Zeit, Vorgehen und Typ. Die Zeitstufe leitet `zeit()` aus dem Feld `aufwand` ab.
+- Methodenseite: Grafik oben, Weg davor und danach, Inhaltsverzeichnis, Karte vorne und hinten, Blättern in der Phase.
+- Alte Adressen (`#kategorien`, `#landkarte`, `#suche`) und die QR-Codes gelten weiter.
+- Bedientest: `node tools/test/navigation.js`.

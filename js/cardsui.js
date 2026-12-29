@@ -3,7 +3,8 @@ const KS = {sel: new Set(), leg: true};
 try { const o = JSON.parse(localStorage.getItem('mk-druck') || 'null'); if (o) { KS.sel = new Set((o.sel || []).filter(id => BY[id] && BY[id].nr)); KS.leg = o.leg !== false; } } catch (e) {}
 const ksSave = () => { try { localStorage.setItem('mk-druck', JSON.stringify({sel: [...KS.sel], leg: KS.leg})); } catch (e) {} };
 const ksSheets = () => Cards.pages([...KS.sel], KS.leg && KS.sel.size > 0);
-const kcell = m => `<div class="ksel ${KS.sel.has(m.id) ? 'on' : ''}" ${cc(m)}><button class="kpick" data-kt="${m.id}" aria-pressed="${KS.sel.has(m.id)}" aria-label="${esc(plain(m.n))}: ${KS.sel.has(m.id) ? 'aus Auswahl entfernen' : 'zur Auswahl hinzufügen'}">${Cards.front(m)}<span class="kchk" aria-hidden="true">${KS.sel.has(m.id) ? '✓' : '+'}</span></button><a class="klink" href="#${m.id}" data-m="${m.id}">Details</a></div>`;
+let ksBack = false; // Übersicht zeigt Vorder- oder Rückseiten
+const kcell = m => `<div class="ksel ${KS.sel.has(m.id) ? 'on' : ''}" ${cc(m)}><button class="kpick" data-kt="${m.id}" aria-pressed="${KS.sel.has(m.id)}" aria-label="${esc(plain(m.n))}: ${KS.sel.has(m.id) ? 'aus Auswahl entfernen' : 'zur Auswahl hinzufügen'}">${ksBack ? Cards.back(m) : Cards.front(m)}<span class="kchk" aria-hidden="true">${KS.sel.has(m.id) ? '✓' : '+'}</span></button><a class="klink" href="#${m.id}" data-m="${m.id}">Details</a></div>`;
 function ksSummary() {
   const n = KS.sel.size, sh = n ? ksSheets().length : 0;
   return `<div class="ksum" role="status"><b>${n} ${n === 1 ? 'Karte' : 'Karten'}</b><span>${n ? `${KS.leg ? '+ Legendenkarte · ' : ''}${sh} ${sh === 1 ? 'Bogen' : 'Bögen'} A4 quer = ${sh * 2} Seiten` : 'Tippe Karten an oder wähle ein Set.'}</span><span class="sp"></span>
@@ -17,18 +18,19 @@ function ksPreview() {
 function vKarten() {
   const sets = SETS.map(s => { const all = s.s.every(id => KS.sel.has(id)); return `<button class="pill kset" aria-pressed="${all}" data-kset="${s.id}"><i class="sm">${s.m}</i>${esc(s.n)} <small>${s.s.length}</small></button>`; }).join('');
   const groups = PH.map(p => ({n: p.n, c: p.k, a: NM.filter(m => m.ph === p.k && m.nr)})).concat([{n: 'Werkzeuge', c: 'werkzeug', a: TL.filter(m => m.nr)}]);
-  return `<div class="kview"><p class="hint kintro">Methodenkarten zum Ausdrucken und Laminieren: 8 Karten pro A4-Blatt (quer), Vorder- und Rückseite, ca. 66 × 94 mm. Karten antippen wählt sie aus, ein Set wählt alle passenden auf einmal.</p>
-    <div class="fg"><span class="lbl">Set nach Situation</span>${sets}</div>
-    <div class="fg"><button class="pill" aria-pressed="${KS.leg}" data-kleg>Legendenkarte beilegen</button><button class="pill" data-kall>Alle ${NM.filter(m => m.nr).length + TL.filter(m => m.nr).length} Karten</button><button class="pill" data-ktest>Testblatt drucken</button></div>
-    <div class="kshift"><span class="lbl">Rückseite verschieben (mm)</span><label>seitwärts <input type="number" step="0.1" min="-5" max="5" id="kx" value="${Cards.shift().x}"></label><label>hoch/runter <input type="number" step="0.1" min="-5" max="5" id="ky" value="${Cards.shift().y}"></label><button class="pill" data-kshr>Zurücksetzen</button></div>
+  return `<div class="in kview"><div class="ph1"><h1>Karten drucken</h1><p>8 Karten pro A4-Blatt, Vorder- und Rückseite, je etwa 66 × 94 mm. Karten antippen oder ein Set wählen, dann drucken.</p></div>
+    <section class="stp"><h2>Set nach Situation</h2><div class="fg">${sets}<button class="pill" data-kall>Alle ${NM.filter(m => m.nr).length + TL.filter(m => m.nr).length} Karten</button></div></section>
     <div class="kbar" id="ksum">${ksSummary()}</div>
     <p class="hint" id="kmsg" hidden></p>
-    ${groups.map(g => `<h2 class="h2 kh" style="--cc:var(--p-${g.c})"><i class="dot"></i>${g.n} <small>${g.a.length}</small></h2><div class="kgrid">${g.a.map(kcell).join('')}</div>`).join('')}
-    <div id="kpv">${ksPreview()}</div>
-    <details class="fdet"><summary>Druckhinweise</summary><div class="prose khelp"><ol><li>Im Druckdialog: Papier A4, Ausrichtung quer, Skalierung 100 % (nicht «An Seite anpassen»), Ränder «Keine» oder «Standard», Hintergrundgrafiken einschalten.</li><li>Doppelseitig drucken, Wenden an der <b>kurzen</b> Kante. Die Rückseiten sind bereits gespiegelt angeordnet.</li><li>Zuerst das <b>Testblatt</b> drucken: Die Zahl hinten muss genau hinter derselben Zahl vorne liegen. Stimmt es nicht, im Druckdialog «kurze» und «lange Kante» tauschen. Bleibt eine Abweichung im Millimeterbereich: Blatt gegen das Licht halten, Versatz des Fadenkreuzes messen und oben unter «Rückseite verschieben» ausgleichen (positiv = nach rechts bzw. nach unten). Der Wert wird im Browser gespeichert.</li><li>Zwischen den Karten sind 6 mm Abstand für den Siegelrand der Laminiertasche. Gestrichelte Linien zeigen den Schnitt, 3 mm vom Kartenrand.</li><li>Laminierfolie 80 oder 100 µm genügt. Ecken danach abrunden.</li></ol></div></details></div>`;
+    <section class="stp"><div class="fg"><div class="seg" role="group" aria-label="Kartenseite"><button data-kside="v" aria-pressed="${!ksBack}">Vorderseiten</button><button data-kside="r" aria-pressed="${ksBack}">Rückseiten</button></div><button class="pill" aria-pressed="${KS.leg}" data-kleg>Legendenkarte beilegen</button></div></section>
+    <details class="fdet" id="ksetup"><summary>Duplexdruck einrichten: Testblatt und Versatz</summary><div class="kshift"><button class="pill" data-ktest>Testblatt drucken</button><span class="lbl">Rückseite verschieben (mm)</span><label>seitwärts <input type="number" step="0.1" min="-5" max="5" id="kx" value="${Cards.shift().x}"></label><label>hoch/runter <input type="number" step="0.1" min="-5" max="5" id="ky" value="${Cards.shift().y}"></label><button class="pill" data-kshr>Zurücksetzen</button></div>
+    <div class="prose khelp"><ol><li>Im Druckdialog: Papier A4, Ausrichtung quer, Skalierung 100 % (nicht «An Seite anpassen»), Ränder «Keine» oder «Standard», Hintergrundgrafiken einschalten.</li><li>Doppelseitig drucken, Wenden an der <b>kurzen</b> Kante. Die Rückseiten sind bereits gespiegelt angeordnet.</li><li>Zuerst das <b>Testblatt</b> drucken: Die Zahl hinten muss genau hinter derselben Zahl vorne liegen. Stimmt es nicht, im Druckdialog «kurze» und «lange Kante» tauschen. Bleibt eine Abweichung im Millimeterbereich: Blatt gegen das Licht halten, Versatz des Fadenkreuzes messen und oben unter «Rückseite verschieben» ausgleichen (positiv = nach rechts bzw. nach unten). Der Wert wird im Browser gespeichert.</li><li>Zwischen den Karten sind 6 mm Abstand für den Siegelrand der Laminiertasche. Gestrichelte Linien zeigen den Schnitt, 3 mm vom Kartenrand.</li><li>Laminierfolie 80 oder 100 µm genügt. Ecken danach abrunden.</li></ol></div></details>
+    ${groups.map(g => `<h2 class="kh" ${pv(g.c)}>${badge(g.c)}${g.n} <small>${g.a.length}</small></h2><div class="kgrid">${g.a.map(kcell).join('')}</div>`).join('')}
+    <div id="kpv">${ksPreview()}</div></div>`;
 }
 function ksRefresh() {
   ksSave();
+  renderNav(BY[shown] ? 'methoden' : view);
   const s = document.getElementById('ksum'); if (!s) return;
   s.innerHTML = ksSummary();
   document.getElementById('kpv').innerHTML = ksPreview();
@@ -50,6 +52,8 @@ const ksShift = (x, y) => { try { localStorage.setItem('mk-versatz', JSON.string
 document.addEventListener('change', e => { if (e.target.id === 'kx' || e.target.id === 'ky') ksShift(Number(document.getElementById('kx').value) || 0, Number(document.getElementById('ky').value) || 0); });
 document.addEventListener('click', e => {
   if (e.target.closest('[data-kshr]')) { document.getElementById('kx').value = 0; document.getElementById('ky').value = 0; ksShift(0, 0); return; }
+  const sd = e.target.closest('[data-kside]');
+  if (sd) { ksBack = sd.dataset.kside === 'r'; const y = window.scrollY; render(); window.scrollTo(0, y); document.querySelector(`[data-kside="${sd.dataset.kside}"]`).focus({preventScroll: true}); return; }
   const t = e.target.closest('[data-kt],[data-kset],[data-kleg],[data-kall],[data-kclear],[data-kprint],[data-ktest],[data-kadd]');
   if (!t) return;
   const d = t.dataset;
@@ -60,6 +64,6 @@ document.addEventListener('click', e => {
   else if (t.hasAttribute('data-kclear')) KS.sel.clear();
   else if (t.hasAttribute('data-kprint')) { if (KS.sel.size) ksPrint(ksSheets()); return; }
   else if (t.hasAttribute('data-ktest')) { ksPrint(Cards.test()); return; }
-  else if (d.kadd) { flip(KS.sel, d.kadd); ksSave(); t.setAttribute('aria-pressed', KS.sel.has(d.kadd)); t.textContent = KS.sel.has(d.kadd) ? '✓ In der Druckauswahl' : 'Karte zur Druckauswahl'; return; }
+  else if (d.kadd) { flip(KS.sel, d.kadd); ksSave(); t.setAttribute('aria-pressed', KS.sel.has(d.kadd)); t.textContent = kaddTxt(d.kadd); renderNav('methoden'); return; }
   ksRefresh();
 });

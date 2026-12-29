@@ -97,5 +97,5 @@ Regeln: Höchstens 25 Minuten je Story | Beispiele sind konkret | Viele Fragen: 
 
 ## Quellen
 - Wynne, M.: Introducing Example Mapping (Cucumber Blog, 2015)
-- Smart, J. F.: BDD in Action (Manning, 2. Auflage 2023)
+- Smart, J. F., Molak, J.: BDD in Action (Manning, 2. Auflage 2023)
 - Adzic, G.: Specification by Example (Manning, 2011)

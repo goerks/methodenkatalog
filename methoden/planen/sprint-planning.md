@@ -94,6 +94,6 @@ Besser nicht: Backlog nicht vorbereitet: erst Refinement
 - Sprint-Backlog festhalten
 
 ## Quellen
-- Schwaber, K., Sutherland, J.: The Scrum Guide (2020)
+- Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)
 - Rubin, K.: Essential Scrum (Addison-Wesley, 2012)
 - Cohn, M.: Agile Estimating and Planning (Prentice Hall, 2005)

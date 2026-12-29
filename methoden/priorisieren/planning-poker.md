@@ -96,4 +96,4 @@ Besser nicht: Stories sind unklar: erst klären
 ## Quellen
 - Grenning, J.: Planning Poker or How to Avoid Analysis Paralysis while Release Planning (2002)
 - Cohn, M.: Agile Estimating and Planning (Prentice Hall, 2005)
-- Schwaber, K., Sutherland, J.: The Scrum Guide (2020)
+- Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)

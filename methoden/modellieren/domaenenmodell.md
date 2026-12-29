@@ -96,5 +96,5 @@ Regeln: Begriffe der Fachsprache verwenden | Nur Fachliches, keine Technik | Wen
 
 ## Quellen
 - Evans, E.: Domain-Driven Design (Addison-Wesley, 2003)
-- Larman, C.: Applying UML and Patterns, 3. Auflage (Prentice Hall, 2004)
+- Larman, C.: Applying UML and Patterns (Prentice Hall, 3. Auflage 2004)
 - Fowler, M.: Analysis Patterns (Addison-Wesley, 1996)

@@ -1000,7 +1000,7 @@ const M = [
   "pr": "Erst sammeln, dann ordnen: Jeder schreibt still Punkte auf Zettel, danach gruppieren. Trennen Sie strikt zwischen innen (Stärken, Schwächen) und aussen (Chancen, Risiken). Die Analyse wird erst nützlich, wenn Sie Kombinationen betrachten: Welche Stärke nutzt welche Chance? Welche Schwäche verstärkt welches Risiko? Leiten Sie daraus drei bis fünf konkrete Folgerungen ab.",
   "em": "Vorher helfen Stakeholder-Analyse und Business Model Canvas für ein gemeinsames Bild der Lage. Danach schärfen Sie die Produktvision und vertiefen die wichtigsten Risiken in der Risikoanalyse.",
   "qu": [
-   "Gürel, E.: SWOT Analysis: A Theoretical Review, Journal of International Social Research 10 (2017)",
+   "Gürel, E.: SWOT Analysis: A Theoretical Review (Journal of International Social Research 10(51), 2017)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «SWOT Analysis»",
    "Pichler, R.: Agile Product Management with Scrum (Addison-Wesley, 2010)"
   ],
@@ -2391,7 +2391,7 @@ const M = [
   "qu": [
    "Beck, K., Andres, C.: Extreme Programming Explained (Addison-Wesley, 2. Auflage 2004)",
    "Jeffries, R., Anderson, A., Hendrickson, C.: Extreme Programming Installed (Addison-Wesley, 2000), Kapitel «Spike Solution»",
-   "Scaled Agile Framework: Spikes (scaledagileframework.com)"
+   "Scaled Agile Framework: Spikes (framework.scaledagile.com)"
   ],
   "io": {
    "lf": [
@@ -3335,7 +3335,7 @@ const M = [
   "em": "Vorher klären das Use-Case-Diagramm und das Kontextdiagramm, welche Akteure und Ziele es gibt. Danach leiten Sie Akzeptanzkriterien und Testfälle ab und nehmen den Use Case ins Pflichtenheft auf.",
   "qu": [
    "Cockburn, A.: Writing Effective Use Cases (Addison-Wesley, 2001)",
-   "Jacobson, I.: Object-Oriented Software Engineering (Addison-Wesley, 1992)",
+   "Jacobson, I. u. a.: Object-Oriented Software Engineering (Addison-Wesley, 1992)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Use Cases and Scenarios»"
   ],
   "io": {
@@ -3650,7 +3650,7 @@ const M = [
   "pr": "Starten Sie klein mit fünf bis acht Punkten und erweitern Sie nur, wenn Fehler auftreten. DoD-Beispiele: Code geprüft, Tests grün, Dokumentation aktualisiert, vom Product Owner angeschaut. DoR-Beispiele: Nutzen klar, Akzeptanzkriterien vorhanden, geschätzt, Abhängigkeiten bekannt. Behandeln Sie die DoD als verbindlich und die DoR als Leitplanke.",
   "em": "Vorher helfen Stories und Akzeptanzkriterien, damit die Kriterien konkret werden. Danach prüfen Sie im Refinement gegen die DoR und im Review gegen die DoD.",
   "qu": [
-   "Schwaber, K., Sutherland, J.: The Scrum Guide (2020), scrumguides.org",
+   "Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)",
    "Rubin, K.: Essential Scrum (Addison-Wesley, 2012)",
    "Cohn, M.: Succeeding with Agile (Addison-Wesley, 2009)"
   ],
@@ -3949,7 +3949,7 @@ const M = [
   "em": "Vorher müssen Use Cases, Qualitätsanforderungen und Kontext vorliegen. Danach prüfen Sie das Dokument im Review, halten Rückverfolgbarkeit zu Tests fest und steuern Änderungen im Änderungsmanagement.",
   "qu": [
    "ISO/IEC/IEEE 29148:2018, Requirements engineering",
-   "Rupp, C.: Requirements-Engineering und -Management (Hanser)",
+   "Rupp, C.: Requirements-Engineering und -Management (Hanser, 6. Auflage 2014)",
    "DIN 69901-5:2009-01, Projektmanagement (Begriffe Lastenheft und Pflichtenheft)"
   ],
   "io": {
@@ -4445,7 +4445,7 @@ const M = [
   "pr": "Formulieren Sie Regeln atomar und im Aktiv («Eine Bestellung über 500 Franken braucht eine Freigabe»). Unterscheiden Sie Bedingungen, Berechnungen und Ableitungen. Nennen Sie je Regel die Quelle und den Eigner. Entscheidungstabellen helfen bei Kombinationen. Prüfen Sie Regeln auf Widersprüche.",
   "em": "Vorher liefern Dokumentenanalyse und Glossar die Grundlage. Danach werden Regeln in Akzeptanzkriterien umgesetzt und ins Pflichtenheft übernommen. Das Domänenmodell und BPMN zeigen, wo Regeln im Ablauf greifen.",
   "qu": [
-   "Ross, R.: Business Rule Concepts (Business Rule Solutions, 2013)",
+   "Ross, R.: Business Rule Concepts (Business Rule Solutions, 4. Auflage 2013)",
    "Business Rules Group: The Business Rules Manifesto (2003)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Business Rules Analysis»"
   ],
@@ -4758,7 +4758,7 @@ const M = [
   "em": "Vorher sammelt das Refinement die Stories. Danach schreiben Sie die Beispiele als Akzeptanzkriterien auf. Bei grossen Stories zuerst teilen.",
   "qu": [
    "Wynne, M.: Introducing Example Mapping (Cucumber Blog, 2015)",
-   "Smart, J. F.: BDD in Action (Manning, 2. Auflage 2023)",
+   "Smart, J. F., Molak, J.: BDD in Action (Manning, 2. Auflage 2023)",
    "Adzic, G.: Specification by Example (Manning, 2011)"
   ],
   "io": {
@@ -5371,7 +5371,7 @@ const M = [
   "qu": [
    "OMG: Unified Modeling Language (UML), Version 2.5.1 (2017)",
    "Fowler, M.: UML Distilled (Addison-Wesley, 3. Auflage 2003)",
-   "Rupp, C.: Requirements-Engineering und -Management (Hanser)"
+   "Rupp, C.: Requirements-Engineering und -Management (Hanser, 6. Auflage 2014)"
   ],
   "io": {
    "lf": [
@@ -5661,7 +5661,7 @@ const M = [
   "qu": [
    "OMG: Business Process Model and Notation (BPMN), Version 2.0 (2011)",
    "Freund, J., Rücker, B.: Praxishandbuch BPMN (Hanser)",
-   "Silver, B.: BPMN Method and Style (Cody-Cassidy Press, 2011)"
+   "Silver, B.: BPMN Method and Style (Cody-Cassidy Press, 2. Auflage 2011)"
   ],
   "io": {
    "lf": [
@@ -6286,7 +6286,7 @@ const M = [
   "pr": "Zustände sind Substantive oder Adjektive («offen», «geprüft»), Übergänge benennen Sie mit Ereignis und Bedingung. Prüfen Sie: Gibt es Zustände ohne Ausgang? Sind Endzustände erreichbar? Gibt es unzulässige Übergänge? Gerade diese Fragen decken Fachlücken auf.",
   "em": "Vorher helfen Aktivitätsdiagramm und Use Cases, um Ereignisse zu finden. Danach leiten Sie Akzeptanzkriterien für jeden Übergang ab.",
   "qu": [
-   "Harel, D.: Statecharts: A Visual Formalism for Complex Systems (1987)",
+   "Harel, D.: Statecharts: A Visual Formalism for Complex Systems (Science of Computer Programming 8(3), 1987)",
    "OMG: Unified Modeling Language (UML), Version 2.5.1 (2017)",
    "Fowler, M.: UML Distilled (Addison-Wesley, 3. Auflage 2003)"
   ],
@@ -6420,7 +6420,7 @@ const M = [
   "em": "Vorher liefern Glossar und Event Storming die Begriffe. Danach ergänzen Geschäftsregeln und Zustandsdiagramm das Modell. Es gehört ins Pflichtenheft.",
   "qu": [
    "Evans, E.: Domain-Driven Design (Addison-Wesley, 2003)",
-   "Larman, C.: Applying UML and Patterns, 3. Auflage (Prentice Hall, 2004)",
+   "Larman, C.: Applying UML and Patterns (Prentice Hall, 3. Auflage 2004)",
    "Fowler, M.: Analysis Patterns (Addison-Wesley, 1996)"
   ],
   "io": {
@@ -6579,7 +6579,7 @@ const M = [
   "pr": "Beginnen Sie mit dem heutigen Weg, nicht mit der Wunschlösung. Tragen Sie Zitate aus Interviews direkt in die Karte ein, das überzeugt Skeptiker besser als Zusammenfassungen. Eine Gefühlskurve genügt oft als einfachste Darstellung der Stimmung. Halten Sie die Karte auf einer Seite, sonst liest sie niemand, und hängen Sie sie sichtbar im Teamraum auf.",
   "em": "Vorher liefern Persona und Interviews die Datenbasis. Danach leiten Sie aus den Schmerzpunkten User Stories ab oder legen sie in einer Story Map nach Phasen der Reise ab.",
   "qu": [
-   "Kalbach, J.: Mapping Experiences (O'Reilly, 2. Auflage 2020)",
+   "Kalbach, J.: Mapping Experiences (O'Reilly, 2. Auflage 2021)",
    "Gibbons, S.: Journey Mapping 101 (Nielsen Norman Group, 2018)",
    "Lemon, K. N., Verhoef, P. C.: Understanding Customer Experience Throughout the Customer Journey (Journal of Marketing 80(6), 2016)"
   ],
@@ -7649,7 +7649,7 @@ const M = [
   "em": "Vorher sammeln Glossar und Domänenmodell die Begriffe. Danach folgt das Datenmodell mit technischen Details. Für nur Ablauf oder Verhalten sind Sequenz- oder Aktivitätsdiagramm besser.",
   "qu": [
    "Object Management Group: UML Specification, Version 2.5.1 (2017)",
-   "Rupp, C.; Queins, S.: UML 2 glasklar (Hanser, 4. Auflage 2012)"
+   "Rupp, C., Queins, S.: UML 2 glasklar (Hanser, 4. Auflage 2012)"
   ],
   "io": {
    "lf": [
@@ -8674,7 +8674,7 @@ const M = [
   "em": "Vorher brauchen Sie Aufwandsschätzungen aus Planning Poker oder Story Points. Danach fliesst die Reihenfolge ins Backlog und die Roadmap. Als Alternative zu MoSCoW, wenn feinere Unterscheidung nötig ist.",
   "qu": [
    "Reinertsen, D.: The Principles of Product Development Flow (Celeritas, 2009)",
-   "Scaled Agile, Inc.: SAFe – WSJF (scaledagileframework.com)",
+   "Scaled Agile, Inc.: SAFe – WSJF (framework.scaledagile.com)",
    "Leffingwell, D.: Agile Software Requirements (Addison-Wesley, 2011)"
   ],
   "io": {
@@ -8828,7 +8828,7 @@ const M = [
   "qu": [
    "Grenning, J.: Planning Poker or How to Avoid Analysis Paralysis while Release Planning (2002)",
    "Cohn, M.: Agile Estimating and Planning (Prentice Hall, 2005)",
-   "Schwaber, K., Sutherland, J.: The Scrum Guide (2020)"
+   "Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)"
   ],
   "io": {
    "lf": [
@@ -8975,7 +8975,7 @@ const M = [
   "qu": [
    "Cohn, M.: Agile Estimating and Planning (Prentice Hall, 2005)",
    "Beck, K., Fowler, M.: Planning Extreme Programming (Addison-Wesley, 2000)",
-   "Schwaber, K., Sutherland, J.: The Scrum Guide (2020)"
+   "Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)"
   ],
   "io": {
    "lf": [
@@ -9130,7 +9130,7 @@ const M = [
   "pr": "Formulieren Sie Risiken als Ursache-Wirkung-Satz («Wenn der Partner spät liefert, verschiebt sich der Start»). Bewerten Sie in einer Matrix und konzentrieren Sie sich auf die obersten. Jede Massnahme hat eine verantwortliche Person und ein Datum. Prüfen Sie die Liste regelmässig, zum Beispiel in jedem Sprint.",
   "em": "Vorher liefern SWOT oder die 5-Whys-Analyse Kandidaten. Danach fliessen die Risiken in die Priorisierung (WSJF) und das Backlog, etwa als Spike-Stories.",
   "qu": [
-   "ISO 31000:2018 – Risk management guidelines",
+   "ISO 31000:2018, Risk management guidelines",
    "PMI: A Guide to the Project Management Body of Knowledge (PMBOK Guide), Risikomanagement",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Risk Analysis and Management»"
   ],
@@ -9904,7 +9904,7 @@ const M = [
   "pr": "Fragen Sie bei Karten am Rand, welche Annahme sie dorthin bringt. Schnelle Gewinne zuerst erzeugen Vertrauen. Grosse Wetten brauchen oft eine Aufteilung. Prüfen Sie nach einigen Wochen, ob die Schätzung stimmte, und kalibrieren Sie die Matrix.",
   "em": "Vorher sammelt das Backlog die Kandidaten, Story Points liefern den Aufwand. Danach kommt die Reihenfolge in Roadmap oder Backlog. Für genauere Entscheidungen sind RICE und WSJF besser.",
   "qu": [
-   "Gothelf, J.; Seiden, J.: Lean UX (O'Reilly, 3. Auflage 2021)",
+   "Gothelf, J., Seiden, J.: Lean UX (O'Reilly, 3. Auflage 2021)",
    "Atlassian: Prioritization frameworks (atlassian.com)"
   ],
   "io": {
@@ -10200,7 +10200,7 @@ const M = [
   "pr": "Oben stehen kleine, klare, bereite Einträge, unten grobe Ideen. Der Product Owner ordnet nach Wert, Risiko und Abhängigkeiten. Halten Sie die Liste schlank: Einträge, die Sie in einem halben Jahr nicht angehen, löschen Sie. Das Backlog ist ein Gesprächsmittel, kein Vertrag.",
   "em": "Vorher liefern Stories, Priorisierung und Story Map den Inhalt. Danach pflegen Sie es im Refinement und entnehmen die Sprint-Einträge in der Sprintplanung. Die Roadmap zeigt den grossen Bogen.",
   "qu": [
-   "Schwaber, K., Sutherland, J.: The Scrum Guide (2020)",
+   "Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)",
    "Pichler, R.: Agile Product Management with Scrum (Addison-Wesley, 2010)",
    "Cohn, M.: Succeeding with Agile (Addison-Wesley, 2009)"
   ],
@@ -10368,7 +10368,7 @@ const M = [
   "pr": "Nehmen Sie sich so viele Einträge vor, wie in zwei Sprints gebraucht werden, nicht mehr. Je Eintrag: Nutzen verstehen, Kriterien ergänzen, grosse Teile teilen, schätzen. Was nicht klar wird, geht mit einer Frage an Fachleute zurück. Prüfen Sie am Ende gegen die Definition of Ready.",
   "em": "Vorher hat der Product Owner das Backlog vorsortiert. Danach ist das Team bereit für die Sprintplanung. Bei Bedarf hilft Story Splitting.",
   "qu": [
-   "Schwaber, K., Sutherland, J.: The Scrum Guide (2020)",
+   "Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)",
    "Rubin, K.: Essential Scrum (Addison-Wesley, 2012)",
    "Pichler, R.: Agile Product Management with Scrum (2010)"
   ],
@@ -10842,7 +10842,7 @@ const M = [
   "pr": "Drei Fragen strukturieren das Treffen: Warum ist der Sprint wertvoll (Sprintziel)? Was kann fertig werden (Auswahl)? Wie wird die Arbeit erledigt (Plan)? Wählen Sie so viel aus, wie das Team nach eigener Einschätzung schafft, nicht mehr. Das Sprintziel gibt Orientierung, wenn sich Details ändern.",
   "em": "Vorher steht ein verfeinertes Backlog mit geschätzten Stories. Danach arbeitet das Team im Sprint, und das Review am Ende prüft das Ergebnis.",
   "qu": [
-   "Schwaber, K., Sutherland, J.: The Scrum Guide (2020)",
+   "Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)",
    "Rubin, K.: Essential Scrum (Addison-Wesley, 2012)",
    "Cohn, M.: Agile Estimating and Planning (Prentice Hall, 2005)"
   ],
@@ -11458,7 +11458,7 @@ const M = [
   "pr": "Bauen Sie so wenig wie nötig, um die Frage zu beantworten. Lassen Sie Testpersonen Aufgaben lösen und beobachten Sie still, anstatt zu erklären. Notieren Sie, wo sie stocken. Fünf Personen decken die meisten Probleme auf. Machen Sie deutlich, dass der Prototyp getestet wird, nicht die Person.",
   "em": "Vorher helfen Personas bei der Auswahl der Testpersonen. Danach schreiben Sie User Stories mit den gelernten Details, und Aktivitätsdiagramme klären Abläufe dahinter.",
   "qu": [
-   "Rubin, J., Chisnell, D.: Handbook of Usability Testing, 2. Auflage (Wiley, 2008)",
+   "Rubin, J., Chisnell, D.: Handbook of Usability Testing (Wiley, 2. Auflage 2008)",
    "Nielsen, J.: Why You Only Need to Test with 5 Users (2000), nngroup.com",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Prototyping»"
   ],
@@ -12242,7 +12242,7 @@ const M = [
   "em": "Vorher sammeln Punkte oder Notizen die Eindrücke. Danach wählt Dot Voting die Themen aus, und das Backlog nimmt die Massnahmen auf. Retrospektiven gehören zu jedem Sprint.",
   "qu": [
    "Derby, E., Larsen, D.: Agile Retrospectives (Pragmatic Bookshelf, 2006)",
-   "Schwaber, K., Sutherland, J.: The Scrum Guide (2020)",
+   "Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)",
    "Kerth, N. L.: Project Retrospectives (Dorset House, 2001)"
   ],
   "io": {
@@ -12862,7 +12862,7 @@ const M = [
   "em": "",
   "qu": [
    "diagrams.net: Dokumentation (diagrams.net)",
-   "JGraph Ltd.: draw.io Handbuch (drawio.com)"
+   "draw.io Ltd: draw.io Handbuch (drawio.com)"
   ],
   "io": null,
   "li": [],

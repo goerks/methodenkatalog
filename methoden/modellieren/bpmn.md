@@ -94,4 +94,4 @@ Besser nicht: Kleiner Ablauf: eine Liste genügt
 ## Quellen
 - OMG: Business Process Model and Notation (BPMN), Version 2.0 (2011)
 - Freund, J., Rücker, B.: Praxishandbuch BPMN (Hanser)
-- Silver, B.: BPMN Method and Style (Cody-Cassidy Press, 2011)
+- Silver, B.: BPMN Method and Style (Cody-Cassidy Press, 2. Auflage 2011)

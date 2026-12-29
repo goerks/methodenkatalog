@@ -92,5 +92,5 @@ Besser nicht: Rein agil: das Backlog genügt
 
 ## Quellen
 - IIBA: BABOK Guide, Version 3 (2015), Wissensgebiet «Requirements Life Cycle Management»
-- Wiegers, K., Beatty, J.: Software Requirements, 3. Auflage (2013), Kapitel «Managing change»
+- Wiegers, K., Beatty, J.: Software Requirements (Microsoft Press, 3. Auflage 2013), Kapitel «Change happens»
 - ISO/IEC/IEEE 29148:2018, Requirements engineering

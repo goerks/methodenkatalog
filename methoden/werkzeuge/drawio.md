@@ -43,5 +43,5 @@ Besser nicht: Modelle sollen geprüft und verknüpft werden
 - Ohne Lizenzkosten nutzen
 
 ## Quellen
-- diagrams.net: Dokumentation (diagrams.net)
+- draw.io Ltd: draw.io Dokumentation (drawio.com)
 - draw.io Ltd: draw.io Handbuch (drawio.com)

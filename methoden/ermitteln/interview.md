@@ -96,6 +96,6 @@ Besser nicht: Viele gleiche Fragen: besser Fragebogen
 - Protokoll bestätigen lassen
 
 ## Quellen
-- Wiegers, K., Beatty, J.: Software Requirements, 3. Auflage (Microsoft Press, 2013), Kapitel zu Interviews
+- Wiegers, K., Beatty, J.: Software Requirements (Microsoft Press, 3. Auflage 2013), Kapitel zu Interviews
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Interviews»
 - Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag), Ermittlungstechniken

@@ -80,7 +80,7 @@ Vorher liefern Persona und Interviews die Datenbasis. Danach leiten Sie aus den 
 - vorher: [[persona]] Die Persona legt fest, wessen Reise gezeigt wird.
 - vorher: [[interview]] Interviews liefern Handlungen, Gedanken und Zitate.
 - danach: [[story-mapping]] Die Phasen der Reise bilden die Achse der Story Map.
-- ergaenzt: [[empathy-map]] Die Empathy Map vertieft Denken und Fühlen einer Person.
+- vorher: [[empathy-map]] Die Empathy Map vertieft Denken und Fühlen einer Person.
 - alternative: [[event-storming]] Event Storming betrachtet den Ablauf aus Sicht der Fachlichkeit.
 
 ## Karte

@@ -81,6 +81,7 @@ Vorher sammelt das Backlog die Kandidaten, Story Points liefern den Aufwand. Dan
 - danach: [[roadmap]] Schwerpunkte fliessen in die Roadmap.
 - alternative: [[rice]] Rechnet mit Zahlen.
 - alternative: [[moscow]] Keine Matrix, dafür Kategorien.
+- danach: [[mvp-poc]] Die lohnendste Idee wird erprobt.
 
 ## Karte
 Teaser: Ideen nach Wert und Aufwand in vier Felder legen: schnelle Gewinne zuerst, Zeitfresser streichen.

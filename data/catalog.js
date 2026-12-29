@@ -2617,6 +2617,11 @@ const M = [
     "swot",
     "alternative",
     "SWOT betrachtet Lage statt Abstand zum Ziel."
+   ],
+   [
+    "capability-map",
+    "vorher",
+    "Schwache Fähigkeiten zeigen, wo Lücken liegen."
    ]
   ],
   "tools": [
@@ -3379,7 +3384,7 @@ const M = [
   "li": [
    [
     "use-case-diagramm",
-    "ergaenzt",
+    "vorher",
     "Das Diagramm gibt den Überblick, der Use Case die Details."
    ],
    [
@@ -4009,7 +4014,7 @@ const M = [
    ],
    [
     "kontextdiagramm",
-    "ergaenzt",
+    "vorher",
     "Systemkontext als Diagramm einbinden."
    ],
    [
@@ -5562,8 +5567,8 @@ const M = [
    ],
    [
     "kontextdiagramm",
-    "ergaenzt",
-    "Kontextdiagramm zeigt Nachbarsysteme."
+    "vorher",
+    "Systemgrenze und Nachbarsysteme stehen fest."
    ],
    [
     "stakeholder",
@@ -6637,7 +6642,7 @@ const M = [
    ],
    [
     "empathy-map",
-    "ergaenzt",
+    "vorher",
     "Die Empathy Map vertieft Denken und Fühlen einer Person."
    ],
    [
@@ -7846,6 +7851,11 @@ const M = [
     "traceability",
     "ergaenzt",
     "Rückverfolgung zu den Zielen."
+   ],
+   [
+    "konfliktloesung",
+    "vorher",
+    "Geklärte Konflikte ändern Ziele."
    ]
   ],
   "tools": [
@@ -8869,7 +8879,7 @@ const M = [
    ],
    [
     "story-points",
-    "ergaenzt",
+    "danach",
     "Das Ergebnis sind Story Points."
    ],
    [
@@ -9961,6 +9971,11 @@ const M = [
     "moscow",
     "alternative",
     "Keine Matrix, dafür Kategorien."
+   ],
+   [
+    "mvp-poc",
+    "danach",
+    "Die lohnendste Idee wird erprobt."
    ]
   ],
   "tools": [
@@ -10250,14 +10265,14 @@ const M = [
     "Das Refinement pflegt das Backlog."
    ],
    [
-    "story-mapping",
-    "ergaenzt",
-    "Story Map gibt dem Backlog Struktur."
-   ],
-   [
     "moscow",
     "vorher",
     "Priorisierung bestimmt die Reihenfolge."
+   ],
+   [
+    "story-mapping",
+    "vorher",
+    "Story Map gibt dem Backlog Struktur."
    ],
    [
     "pflichtenheft",
@@ -11350,8 +11365,8 @@ const M = [
    ],
    [
     "dor-dod",
-    "ergaenzt",
-    "Done verlangt ein Review."
+    "vorher",
+    "Done liefert den Prüfmassstab."
    ],
    [
     "prototyping",
@@ -11811,13 +11826,13 @@ const M = [
   "li": [
    [
     "traceability",
-    "vorher",
+    "ergaenzt",
     "Auswirkungen zeigt die Matrix."
    ],
    [
     "pflichtenheft",
-    "ergaenzt",
-    "Verbindliche Basis."
+    "vorher",
+    "Die freigegebene Fassung ist die Basis."
    ],
    [
     "product-backlog",

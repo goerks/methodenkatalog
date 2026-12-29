@@ -81,6 +81,7 @@ Vorher klären Vision oder Zielmodell das Soll, Prozessanalyse oder Interviews l
 - danach: [[product-backlog]] Massnahmen wandern in das Backlog.
 - danach: [[root-cause-analyse]] Sie sucht die Ursachen hinter den Lücken.
 - alternative: [[swot]] SWOT betrachtet Lage statt Abstand zum Ziel.
+- vorher: [[capability-map]] Schwache Fähigkeiten zeigen, wo Lücken liegen.
 
 ## Karte
 Teaser: Ist und Soll nebeneinander: Die Lücke dazwischen zeigt, was ein Vorhaben leisten muss.

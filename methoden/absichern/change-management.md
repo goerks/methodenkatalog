@@ -75,8 +75,8 @@ Vorher braucht es ein freigegebenes Pflichtenheft und eine Traceability-Matrix. 
 - Auftraggeber
 
 ## Verknüpfungen
-- vorher: [[traceability]] Auswirkungen zeigt die Matrix.
-- ergaenzt: [[pflichtenheft]] Verbindliche Basis.
+- ergaenzt: [[traceability]] Auswirkungen zeigt die Matrix.
+- vorher: [[pflichtenheft]] Die freigegebene Fassung ist die Basis.
 - alternative: [[product-backlog]] Agil: Änderungen laufen über das Backlog.
 - vorher: [[konfliktloesung]] Davor liegt «Konfliktlösung bei Anforderungen».
 ## Karte

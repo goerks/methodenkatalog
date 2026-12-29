@@ -76,7 +76,7 @@ Vorher klären das Use-Case-Diagramm und das Kontextdiagramm, welche Akteure und
 - Auftraggeber
 
 ## Verknüpfungen
-- ergaenzt: [[use-case-diagramm]] Das Diagramm gibt den Überblick, der Use Case die Details.
+- vorher: [[use-case-diagramm]] Das Diagramm gibt den Überblick, der Use Case die Details.
 - ergaenzt: [[aktivitaetsdiagramm]] Komplexe Abläufe als Aktivitätsdiagramm darstellen.
 - alternative: [[user-stories]] Für kleine, agile Einheiten sind User Stories leichter.
 - danach: [[akzeptanzkriterien]] Aus Abläufen entstehen Testfälle und Kriterien.

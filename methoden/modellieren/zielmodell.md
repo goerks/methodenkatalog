@@ -80,6 +80,7 @@ Vorher liefern Stakeholder-Analyse und Produktvision die Ziele. Danach folgen Im
 - danach: [[impact-mapping]] Wirkungen und Hebel werden konkret.
 - danach: [[user-stories]] Anforderungen führen auf Ziele zurück.
 - ergänzt: [[traceability]] Rückverfolgung zu den Zielen.
+- vorher: [[konfliktloesung]] Geklärte Konflikte ändern Ziele.
 
 ## Karte
 Teaser: Ziele von oben nach unten zerlegen, Konflikte zeigen und Anforderungen auf Ziele zurückführen.

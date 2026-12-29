@@ -78,7 +78,7 @@ Vorher müssen Stories verstanden und annähernd gleich gross sein, etwa nach St
 
 ## Verknüpfungen
 - vorher: [[user-stories]] Geschätzt werden Stories.
-- ergaenzt: [[story-points]] Das Ergebnis sind Story Points.
+- danach: [[story-points]] Das Ergebnis sind Story Points.
 - ergaenzt: [[refinement]] Findet oft im Refinement statt.
 - danach: [[product-backlog]] Schätzung im Backlog festhalten.
 

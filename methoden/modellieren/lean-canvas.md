@@ -96,4 +96,4 @@ Regeln: Wenige, klare Aussagen je Feld | Annahmen kennzeichnen | Nach Tests aktu
 
 ## Quellen
 - Maurya, A.: Running Lean (O'Reilly, 3. Auflage 2022)
-- Osterwalder, A.; Pigneur, Y.: Business Model Generation (Wiley, 2010)
+- Osterwalder, A., Pigneur, Y.: Business Model Generation (Wiley, 2010)

@@ -98,4 +98,4 @@ Regeln: Annahmen offen nennen | Einmalige und laufende Kosten trennen | Nutzen b
 ## Quellen
 - Boardman, A. E., Greenberg, D. H., Vining, A. R., Weimer, D. L.: Cost-Benefit Analysis (Cambridge University Press, 5. Auflage 2018)
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Financial Analysis»
-- Project Management Institute: A Guide to the Project Management Body of Knowledge (PMBOK Guide), 7. Auflage 2021
+- PMI: A Guide to the Project Management Body of Knowledge (PMBOK Guide), 7. Auflage (2021)

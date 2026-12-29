@@ -92,6 +92,6 @@ Besser nicht: Zahlen sind nur geraten: erst messen
 - Annahmen notieren
 
 ## Quellen
-- ISO/IEC 25010:2011 – Systems and software quality models
+- ISO/IEC 25010:2011, Systems and software quality models
 - Gilb, T.: Competitive Engineering (Elsevier, 2005), Technik «Planguage»
 - Chung, L. u.a.: Non-Functional Requirements in Software Engineering (Springer, 2000)

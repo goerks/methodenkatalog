@@ -97,6 +97,6 @@ Regeln: Ist-Zustand, nicht Wunschbild | Mit den Ausführenden sprechen | Ausnahm
 - Schwachstellen markieren
 
 ## Quellen
-- Object Management Group: BPMN 2.0 Specification (2011)
+- OMG: Business Process Model and Notation (BPMN), Version 2.0 (2011)
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Process Analysis»
 - Dumas, M. u. a.: Fundamentals of Business Process Management (Springer, 2. Auflage 2018)

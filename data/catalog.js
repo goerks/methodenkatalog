@@ -74,7 +74,7 @@ const M = [
   "qu": [
    "Wiegers, K., Beatty, J.: Software Requirements (Microsoft Press, 3. Auflage 2013), Kapitel zu Interviews",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Interviews»",
-   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag), Ermittlungstechniken"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021), Kapitel «Arten von Ermittlungstechniken»"
   ],
   "io": {
    "lf": [
@@ -1000,7 +1000,7 @@ const M = [
   "pr": "Erst sammeln, dann ordnen: Jeder schreibt still Punkte auf Zettel, danach gruppieren. Trennen Sie strikt zwischen innen (Stärken, Schwächen) und aussen (Chancen, Risiken). Die Analyse wird erst nützlich, wenn Sie Kombinationen betrachten: Welche Stärke nutzt welche Chance? Welche Schwäche verstärkt welches Risiko? Leiten Sie daraus drei bis fünf konkrete Folgerungen ab.",
   "em": "Vorher helfen Stakeholder-Analyse und Business Model Canvas für ein gemeinsames Bild der Lage. Danach schärfen Sie die Produktvision und vertiefen die wichtigsten Risiken in der Risikoanalyse.",
   "qu": [
-   "Gürel, E.: SWOT Analysis: A Theoretical Review (Journal of International Social Research 10(51), 2017)",
+   "Gürel, E., Tat, M.: SWOT Analysis: A Theoretical Review (Journal of International Social Research 10(51), 2017)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «SWOT Analysis»",
    "Pichler, R.: Agile Product Management with Scrum (Addison-Wesley, 2010)"
   ],
@@ -2846,7 +2846,7 @@ const M = [
   "pr": "Zwischen dem dokumentierten und dem gelebten Prozess liegen oft Welten. Gehen Sie den Weg eines konkreten Vorgangs vom Anfang bis zum Ende nach und fragen Sie nach Umwegen. Zeichnen Sie grob und schnell, damit der Fachbereich korrigiert. Ein sauberes Modell folgt erst, wenn der Ablauf stimmt.",
   "em": "Vorher legen Kontextdiagramm oder Rich Picture die Grenzen fest. Danach modellieren Sie sauber, etwa mit BPMN, und vergleichen mit dem Soll in der Gap-Analyse. Für das Ausprobieren im Alltag hilft Beobachtung.",
   "qu": [
-   "Object Management Group: BPMN 2.0 Specification (2011)",
+   "OMG: Business Process Model and Notation (BPMN), Version 2.0 (2011)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Process Analysis»",
    "Dumas, M. u. a.: Fundamentals of Business Process Management (Springer, 2. Auflage 2018)"
   ],
@@ -3004,7 +3004,7 @@ const M = [
   "pr": "Der Wert liegt im Lernen, nicht in der Methode. Planen Sie die Schleifen kurz und wiederholen Sie sie, wenn der Test überrascht. Die Ergebnisse brauchen anschliessend den Weg in Anforderungen: Persona, Empathy Map und Story Map machen aus Erkenntnissen Backlog-Einträge.",
   "em": "Vorher klärt die Stakeholder-Analyse, wen Sie einbeziehen. Danach kommen Persona, Empathy Map und Prototyp. Für feste Anforderungen übernehmen Sie die Ergebnisse in User Stories und Story Map.",
   "qu": [
-   "Plattner, H.; Meinel, C.; Leifer, L.: Design Thinking Research (Springer, 2012)",
+   "Plattner, H., Meinel, C., Leifer, L.: Design Thinking Research (Springer, 2012)",
    "IDEO.org: The Field Guide to Human-Centered Design (2015)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Design Thinking»"
   ],
@@ -3486,7 +3486,7 @@ const M = [
   "pr": "Arbeiten Sie mit Beispielen: Ein konkreter Fall verrät mehr als eine allgemeine Regel. Ein Szenario testet eine Sache. Verwenden Sie die Sprache des Fachbereichs, keine Technik. Besonders wertvoll sind Grenz- und Fehlerfälle: «Was passiert bei Betrag null?». Halten Sie Kriterien so kurz, dass sie lesbar bleiben, meist drei bis sieben je Story.",
   "em": "Vorher steht die Story oder der Use Case, aus dem sie abgeleitet werden. Danach prüft das Team die Kriterien im Review, ergänzt sie in der Definition of Ready und nutzt sie für den Abnahmetest.",
   "qu": [
-   "North, D.: Introducing BDD (2006), dannorth.net",
+   "North, D.: Introducing BDD (dannorth.net, 2006)",
    "Adzic, G.: Specification by Example (Manning, 2011)",
    "Wynne, M., Hellesøy, A.: The Cucumber Book (Pragmatic Bookshelf, 2012)"
   ],
@@ -3798,7 +3798,7 @@ const M = [
   "pr": "Gehen Sie die Qualitätsmerkmale durch und fragen Sie je Merkmal: Wie viel genügt, woran messen wir es? «Antwortzeit unter zwei Sekunden bei 200 gleichzeitigen Nutzern» ist prüfbar, «schnell» nicht. Priorisieren Sie, denn Qualitäten stehen im Konflikt (Sicherheit gegen Bedienbarkeit). Halten Sie Annahmen fest.",
   "em": "Vorher sind die wichtigsten Stories und Nutzer bekannt. Danach nehmen Sie die Kriterien in die Definition of Done auf und ins Pflichtenheft. Kano hilft, Qualitätsmerkmale nach Wirkung auf die Zufriedenheit zu sortieren.",
   "qu": [
-   "ISO/IEC 25010:2011 – Systems and software quality models",
+   "ISO/IEC 25010:2011, Systems and software quality models",
    "Gilb, T.: Competitive Engineering (Elsevier, 2005), Technik «Planguage»",
    "Chung, L. u.a.: Non-Functional Requirements in Software Engineering (Springer, 2000)"
   ],
@@ -7497,7 +7497,7 @@ const M = [
   "em": "Vorher klärt die Persona, wer das Problem hat. Danach prüfen Sie die Annahmen mit Interview und Prototyp und leiten ein Minimalprodukt ab. Für ein bestehendes Geschäft ist das Business Model Canvas passender.",
   "qu": [
    "Maurya, A.: Running Lean (O'Reilly, 3. Auflage 2022)",
-   "Osterwalder, A.; Pigneur, Y.: Business Model Generation (Wiley, 2010)"
+   "Osterwalder, A., Pigneur, Y.: Business Model Generation (Wiley, 2010)"
   ],
   "io": {
    "lf": [
@@ -7648,7 +7648,7 @@ const M = [
   "pr": "Zeichnen Sie das fachliche Klassendiagramm zuerst ohne technische Details. Wenn alle Fachbegriffe stimmen, kann die technische Sicht folgen. Ein Diagramm mit mehr als etwa zehn Klassen wird unlesbar: schneiden Sie nach Themen.",
   "em": "Vorher sammeln Glossar und Domänenmodell die Begriffe. Danach folgt das Datenmodell mit technischen Details. Für nur Ablauf oder Verhalten sind Sequenz- oder Aktivitätsdiagramm besser.",
   "qu": [
-   "Object Management Group: UML Specification, Version 2.5.1 (2017)",
+   "OMG: Unified Modeling Language (UML), Version 2.5.1 (2017)",
    "Rupp, C., Queins, S.: UML 2 glasklar (Hanser, 4. Auflage 2012)"
   ],
   "io": {
@@ -8530,7 +8530,7 @@ const M = [
   "qu": [
    "Kano, N. u. a.: Attractive Quality and Must-be Quality (Journal of the Japanese Society for Quality Control 14(2), 1984)",
    "Berger, C. u. a.: Kano's Methods for Understanding Customer-defined Quality (Center for Quality of Management Journal 2(4), 1993)",
-   "Pichler, R.: Agile Product Management with Scrum (2010)"
+   "Pichler, R.: Agile Product Management with Scrum (Addison-Wesley, 2010)"
   ],
   "io": {
    "lf": [
@@ -8974,7 +8974,7 @@ const M = [
   "em": "Vorher schätzt das Team mit Planning Poker. Danach nutzen Sie die Punkte im Backlog und in der Sprintplanung und als Aufwand für WSJF.",
   "qu": [
    "Cohn, M.: Agile Estimating and Planning (Prentice Hall, 2005)",
-   "Beck, K., Fowler, M.: Planning Extreme Programming (Addison-Wesley, 2000)",
+   "Beck, K., Fowler, M.: Planning Extreme Programming (Addison-Wesley, 2001)",
    "Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)"
   ],
   "io": {
@@ -9601,7 +9601,7 @@ const M = [
   "qu": [
    "Boardman, A. E., Greenberg, D. H., Vining, A. R., Weimer, D. L.: Cost-Benefit Analysis (Cambridge University Press, 5. Auflage 2018)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Financial Analysis»",
-   "Project Management Institute: A Guide to the Project Management Body of Knowledge (PMBOK Guide), 7. Auflage 2021"
+   "PMI: A Guide to the Project Management Body of Knowledge (PMBOK Guide), 7. Auflage (2021)"
   ],
   "io": {
    "lf": [
@@ -10370,7 +10370,7 @@ const M = [
   "qu": [
    "Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)",
    "Rubin, K.: Essential Scrum (Addison-Wesley, 2012)",
-   "Pichler, R.: Agile Product Management with Scrum (2010)"
+   "Pichler, R.: Agile Product Management with Scrum (Addison-Wesley, 2010)"
   ],
   "io": {
    "lf": [
@@ -10520,7 +10520,7 @@ const M = [
   "em": "Vorher liefern Stories, Personas und Workshop die Zutaten. Danach übernehmen Sie die geschnittene Liste ins Backlog und planen Releases.",
   "qu": [
    "Patton, J.: User Story Mapping (O'Reilly, 2014)",
-   "Patton, J.: The New User Story Backlog is a Map (2008), agileproductdesign.com",
+   "Patton, J.: The New User Story Backlog is a Map (jpattonassociates.com, 2008)",
    "Cohn, M.: User Stories Applied (Addison-Wesley, 2004)"
   ],
   "io": {
@@ -10682,7 +10682,7 @@ const M = [
   "em": "Vorher klären Vision und Priorisierung die Richtung. Danach plant das Team im Sprint die Umsetzung kleinster Teile. Risiken sollten Sie in der Roadmap sichtbar machen.",
   "qu": [
    "Lombardo, C. T., McCarthy, B., Ryan, E., Connors, M.: Product Roadmaps Relaunched (O'Reilly, 2017)",
-   "Pichler, R.: Agile Product Management with Scrum (2010)",
+   "Pichler, R.: Agile Product Management with Scrum (Addison-Wesley, 2010)",
    "Cagan, M.: Inspired (Wiley, 2. Auflage 2018)"
   ],
   "io": {
@@ -12940,8 +12940,7 @@ const M = [
   "pr": "",
   "em": "",
   "qu": [
-   "PlantUML: Sprachreferenz (plantuml.com)",
-   "PlantUML: Sprachreferenzhandbuch (plantuml.com)"
+   "PlantUML: PlantUML Language Reference Guide (plantuml.com)"
   ],
   "io": null,
   "li": [],

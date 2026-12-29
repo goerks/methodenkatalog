@@ -96,4 +96,4 @@ Besser nicht: Das Treffen wird endlos: Zeitbox kürzen
 ## Quellen
 - Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)
 - Rubin, K.: Essential Scrum (Addison-Wesley, 2012)
-- Pichler, R.: Agile Product Management with Scrum (2010)
+- Pichler, R.: Agile Product Management with Scrum (Addison-Wesley, 2010)

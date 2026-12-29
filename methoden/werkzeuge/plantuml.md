@@ -43,5 +43,4 @@ Besser nicht: Fachleute ohne Technik sollen zeichnen
 - Klassen und Zustände darstellen
 
 ## Quellen
-- PlantUML: Sprachreferenz (plantuml.com)
-- PlantUML: Sprachreferenzhandbuch (plantuml.com)
+- PlantUML: PlantUML Language Reference Guide (plantuml.com)

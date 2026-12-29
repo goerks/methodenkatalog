@@ -97,6 +97,6 @@ Besser nicht: Rein technische Aufgaben ohne Verhalten
 - Grenz- und Fehlerfälle ergänzen
 
 ## Quellen
-- North, D.: Introducing BDD (2006), dannorth.net
+- North, D.: Introducing BDD (dannorth.net, 2006)
 - Adzic, G.: Specification by Example (Manning, 2011)
 - Wynne, M., Hellesøy, A.: The Cucumber Book (Pragmatic Bookshelf, 2012)

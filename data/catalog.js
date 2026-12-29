@@ -395,7 +395,7 @@ const M = [
   "qu": [
    "Beyer, H., Holtzblatt, K.: Contextual Design (Morgan Kaufmann, 1998)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Observation»",
-   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag)"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],
   "io": {
    "lf": [
@@ -539,9 +539,9 @@ const M = [
   "pr": "Fragen Sie sich je Gruppe: Wer nutzt, wer bezahlt, wer entscheidet, wer wird betroffen, wer kann blockieren? Bewerten Sie nach Einfluss und Interesse und leiten Sie daraus die Strategie ab: eng einbinden, informieren, zufriedenstellen oder beobachten. Die Analyse ist ein lebendes Dokument. Prüfen Sie sie bei jedem Meilenstein und gehen Sie vertraulich damit um.",
   "em": "Vorher ist ein Kontextdiagramm nützlich, weil es externe Parteien sichtbar macht. Danach folgen Interviews mit den Schlüsselpersonen und der Anforderungsworkshop. Aus den Gruppen entstehen später Personas, wenn Nutzer im Zentrum stehen.",
   "qu": [
-   "Mendelow, A.: Environmental Scanning – The Impact of the Stakeholder Concept (1981)",
+   "Mendelow, A.: Environmental Scanning – The Impact of the Stakeholder Concept (ICIS, 1981)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Stakeholder List, Map, or Personas»",
-   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag)"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],
   "io": {
    "lf": [
@@ -1308,7 +1308,7 @@ const M = [
   "em": "Vorher klären Sie mit den Stakeholdern, welche Dokumente gelten. Danach gehen Sie mit konkreten Fragen in Interviews und übernehmen Begriffe ins Glossar und Regeln in die Geschäftsregeln.",
   "qu": [
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Document Analysis»",
-   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag)",
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)",
    "Wiegers, K., Beatty, J.: Software Requirements, 3. Auflage (2013)"
   ],
   "io": {
@@ -2542,7 +2542,7 @@ const M = [
   "em": "Vorher klären Vision oder Zielmodell das Soll, Prozessanalyse oder Interviews liefern den Ist-Zustand. Danach bewerten Sie die Lücken, etwa mit Kosten-Nutzen oder MoSCoW. Für die Suche nach Ursachen hilft die Root-Cause-Analyse.",
   "qu": [
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Gap Analysis»",
-   "Pohl, K.; Rupp, C.: Basiswissen Requirements Engineering (dpunkt, 5. Auflage 2021)"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],
   "io": {
    "lf": [
@@ -3799,7 +3799,7 @@ const M = [
   "em": "Vorher sind die wichtigsten Stories und Nutzer bekannt. Danach nehmen Sie die Kriterien in die Definition of Done auf und ins Pflichtenheft. Kano hilft, Qualitätsmerkmale nach Wirkung auf die Zufriedenheit zu sortieren.",
   "qu": [
    "ISO/IEC 25010:2011 – Systems and software quality models",
-   "Gilb, T.: Competitive Engineering (Elsevier, 2005), Planguage",
+   "Gilb, T.: Competitive Engineering (Elsevier, 2005), Technik «Planguage»",
    "Chung, L. u.a.: Non-Functional Requirements in Software Engineering (Springer, 2000)"
   ],
   "io": {
@@ -3948,9 +3948,9 @@ const M = [
   "pr": "Jede Anforderung sollte eindeutig nummeriert, einzeln prüfbar und widerspruchsfrei sein. Trennen Sie Muss- und Kann-Anforderungen. Halten Sie den Umfang schlank: Was nicht gelesen wird, wird nicht geprüft. Pflegen Sie Änderungen über ein geregeltes Verfahren, sonst weichen Dokument und Realität auseinander.",
   "em": "Vorher müssen Use Cases, Qualitätsanforderungen und Kontext vorliegen. Danach prüfen Sie das Dokument im Review, halten Rückverfolgbarkeit zu Tests fest und steuern Änderungen im Änderungsmanagement.",
   "qu": [
-   "ISO/IEC/IEEE 29148:2018 – Requirements engineering",
+   "ISO/IEC/IEEE 29148:2018, Requirements engineering",
    "Rupp, C.: Requirements-Engineering und -Management (Hanser)",
-   "DIN 69901-5: Projektmanagement (Begriffe Lastenheft und Pflichtenheft)"
+   "DIN 69901-5:2009-01, Projektmanagement (Begriffe Lastenheft und Pflichtenheft)"
   ],
   "io": {
    "lf": [
@@ -4284,7 +4284,7 @@ const M = [
   "qu": [
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Glossary»",
    "Evans, E.: Domain-Driven Design (Addison-Wesley, 2003), Kapitel «Ubiquitous Language»",
-   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag)"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],
   "io": {
    "lf": [
@@ -5213,7 +5213,7 @@ const M = [
   "qu": [
    "ISO/IEC/IEEE 29148:2018, Requirements engineering",
    "IEEE 830-1998, Recommended Practice for Software Requirements Specifications",
-   "Pohl, K.; Rupp, C.: Basiswissen Requirements Engineering (dpunkt, 5. Auflage 2021)"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],
   "io": {
    "lf": [
@@ -5967,7 +5967,7 @@ const M = [
   "pr": "Das System ist genau ein Kasten, Details bleiben drinnen. Benennen Sie jeden Pfeil mit dem, was fliesst (Auftrag, Rechnung, Statusmeldung). Alles, was Sie nicht kontrollieren, liegt ausserhalb. Wenn die Grenze strittig ist, zeichnen Sie sie zweimal und diskutieren Sie die Differenz. Das ist oft der klärendste Teil.",
   "em": "Vorher sollten die Stakeholder bekannt sein. Danach folgt das Use-Case-Diagramm für die Funktionen aus Sicht der Akteure und eine BPMN-Sicht auf die Prozesse. Das Diagramm gehört später ins Pflichtenheft.",
   "qu": [
-   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag)",
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Scope Modelling»",
    "DeMarco, T.: Structured Analysis and System Specification (Yourdon Press, 1978)"
   ],
@@ -6730,7 +6730,7 @@ const M = [
   "pr": "Zählen Sie die Kombinationen: Bei drei Ja-Nein-Bedingungen sind es acht Spalten. Fehlt eine, ist eine Lücke gefunden. Fassen Sie Spalten mit gleicher Aktion zusammen und kennzeichnen Sie die egal-Fälle. Aus jeder Spalte ergibt sich ein Testfall. Wird die Tabelle über 10 Bedingungen gross, zerlegen Sie die Entscheidung.",
   "em": "Vorher sammeln Geschäftsregeln oder Interviews die Bedingungen. Danach liefert jede Regelspalte einen Testfall für den Abnahmetest. Für komplexe Entscheidungen im Prozess hilft die Notation DMN.",
   "qu": [
-   "OMG: Decision Model and Notation (DMN), Version 1.3 (2019)",
+   "OMG: Decision Model and Notation (DMN), Version 1.3 (2021)",
    "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Decision Modelling»"
   ],
@@ -7785,7 +7785,7 @@ const M = [
   "em": "Vorher liefern Stakeholder-Analyse und Produktvision die Ziele. Danach folgen Impact Mapping oder Anforderungen. Für ein reines Zielbild genügt die Produktvision.",
   "qu": [
    "van Lamsweerde, A.: Requirements Engineering: From System Goals to UML Models to Software Specifications (Wiley, 2009)",
-   "Pohl, K.; Rupp, C.: Basiswissen Requirements Engineering (dpunkt, 5. Auflage 2021)"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],
   "io": {
    "lf": [
@@ -8084,7 +8084,7 @@ const M = [
   "em": "Vorher liefern Interviews oder Story Map die Funktionen. Danach bilden Sie Releases in der Release-Planung. Für den zeitlichen Ablauf nutzen Sie Story Map.",
   "qu": [
    "Kang, K. u. a.: Feature-Oriented Domain Analysis (FODA) Feasibility Study (SEI, 1990)",
-   "Pohl, K.; Rupp, C.: Basiswissen Requirements Engineering (dpunkt, 5. Auflage 2021)"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],
   "io": {
    "lf": [
@@ -8528,8 +8528,8 @@ const M = [
   "pr": "Je Merkmal stellen Sie zwei Fragen und lassen aus den Antworten ablesen, ob es erwartet, linear oder begeisternd ist. Begeisterungsmerkmale von heute sind morgen Basis. Wiederholen Sie die Erhebung deshalb von Zeit zu Zeit. Mit mindestens 15 bis 20 Befragten je Zielgruppe sind Muster erkennbar.",
   "em": "Vorher helfen Personas, die richtigen Befragten zu wählen. Danach ordnen Sie die Merkmale im Backlog ein. Basismerkmale sind Pflicht und gehören zu den Qualitätsanforderungen.",
   "qu": [
-   "Kano, N., Seraku, N., Takahashi, F., Tsuji, S.: Attractive Quality and Must-be Quality (1984), Journal of the Japanese Society for Quality Control",
-   "Berger, C. u.a.: Kano's Methods for Understanding Customer-defined Quality (1993)",
+   "Kano, N. u. a.: Attractive Quality and Must-be Quality (Journal of the Japanese Society for Quality Control 14(2), 1984)",
+   "Berger, C. u. a.: Kano's Methods for Understanding Customer-defined Quality (Center for Quality of Management Journal 2(4), 1993)",
    "Pichler, R.: Agile Product Management with Scrum (2010)"
   ],
   "io": {
@@ -10844,7 +10844,7 @@ const M = [
   "qu": [
    "Schwaber, K., Sutherland, J.: The Scrum Guide (2020)",
    "Rubin, K.: Essential Scrum (Addison-Wesley, 2012)",
-   "Cohn, M.: Agile Estimating and Planning (2005)"
+   "Cohn, M.: Agile Estimating and Planning (Prentice Hall, 2005)"
   ],
   "io": {
    "lf": [
@@ -11308,7 +11308,7 @@ const M = [
   "pr": "Prüfende lesen vorab und notieren Befunde. Im Treffen werden Befunde gesammelt, nicht diskutiert, wie sie zu beheben sind. Bewerten Sie die Schwere und legen Sie Verantwortliche fest. Prüfen Sie Personen nicht, sondern das Dokument. Bei Mängeln folgt ein Nachreview.",
   "em": "Vorher müssen Akzeptanzkriterien oder ein Pflichtenheft vorliegen. Nachher fliessen Befunde in Änderungen, und die Definition of Done benennt, welche Reviews nötig sind. Prototypen sind eine Alternative, wenn Nutzer das Ergebnis erleben sollen.",
   "qu": [
-   "Fagan, M.: Design and code inspections to reduce errors in program development (1976), IBM Systems Journal 15(3)",
+   "Fagan, M.: Design and code inspections to reduce errors in program development (IBM Systems Journal 15(3), 1976)",
    "Gilb, T., Graham, D.: Software Inspection (Addison-Wesley, 1993)",
    "ISO/IEC 20246:2017 – Work product reviews"
   ],
@@ -11616,8 +11616,8 @@ const M = [
   "em": "Vorher brauchen Sie ein Pflichtenheft oder Stories mit eindeutigen IDs. Danach bildet die Matrix die Grundlage für die Änderungsbewertung und den Abnahmetest.",
   "qu": [
    "Gotel, O., Finkelstein, A.: An Analysis of the Requirements Traceability Problem (1994), ICRE",
-   "ISO/IEC/IEEE 29148:2018 – Requirements engineering",
-   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag)"
+   "ISO/IEC/IEEE 29148:2018, Requirements engineering",
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],
   "io": {
    "lf": [
@@ -11782,7 +11782,7 @@ const M = [
   "qu": [
    "IIBA: BABOK Guide, Version 3 (2015), Wissensgebiet «Requirements Life Cycle Management»",
    "Wiegers, K., Beatty, J.: Software Requirements, 3. Auflage (2013), Kapitel «Managing change»",
-   "ISO/IEC/IEEE 29148:2018 – Requirements engineering"
+   "ISO/IEC/IEEE 29148:2018, Requirements engineering"
   ],
   "io": {
    "lf": [
@@ -12389,9 +12389,9 @@ const M = [
   "pr": "Die Vorbereitung entscheidet über die Wirkung. Geben Sie jeder Rolle eine Sicht: Test prüft Prüfbarkeit, Fachbereich Richtigkeit, Entwicklung Machbarkeit. Prüfen Sie kleine Abschnitte von etwa zehn Seiten. Ein Prüfprotokoll mit Zahl der Befunde zeigt, ob die Qualität steigt.",
   "em": "Vorher entsteht das Dokument, zum Beispiel SRS oder Pflichtenheft. Danach folgen Freigabe und Abnahme. Für agile Teams übernehmen Refinement und Review diese Rolle.",
   "qu": [
-   "Fagan, M.: Design and Code Inspections to Reduce Errors in Program Development, IBM Systems Journal 15 (1976)",
+   "Fagan, M.: Design and code inspections to reduce errors in program development (IBM Systems Journal 15(3), 1976)",
    "ISO/IEC/IEEE 29148:2018, Requirements engineering",
-   "Pohl, K.; Rupp, C.: Basiswissen Requirements Engineering (dpunkt, 5. Auflage 2021)"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],
   "io": {
    "lf": [
@@ -12534,7 +12534,7 @@ const M = [
   "qu": [
    "Fisher, R.; Ury, W.; Patton, B.: Das Harvard-Konzept (Campus, 2013)",
    "Glasl, F.: Konfliktmanagement (Haupt, 11. Auflage 2013)",
-   "Pohl, K.; Rupp, C.: Basiswissen Requirements Engineering (dpunkt, 5. Auflage 2021)"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],
   "io": {
    "lf": [

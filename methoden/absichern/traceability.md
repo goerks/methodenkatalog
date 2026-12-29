@@ -96,5 +96,5 @@ Besser nicht: Kleines Vorhaben: Pflege lohnt nicht
 
 ## Quellen
 - Gotel, O., Finkelstein, A.: An Analysis of the Requirements Traceability Problem (1994), ICRE
-- ISO/IEC/IEEE 29148:2018 – Requirements engineering
-- Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag)
+- ISO/IEC/IEEE 29148:2018, Requirements engineering
+- Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)

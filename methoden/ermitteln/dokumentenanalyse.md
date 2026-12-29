@@ -94,5 +94,5 @@ Besser nicht: Dokumente sind veraltet und niemand merkt es
 
 ## Quellen
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Document Analysis»
-- Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag)
+- Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)
 - Wiegers, K., Beatty, J.: Software Requirements, 3. Auflage (2013)

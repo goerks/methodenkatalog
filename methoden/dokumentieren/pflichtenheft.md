@@ -95,6 +95,6 @@ Besser nicht: Ziele unklar, schnelles Lernen: agil
 - Änderungen geregelt führen
 
 ## Quellen
-- ISO/IEC/IEEE 29148:2018 – Requirements engineering
+- ISO/IEC/IEEE 29148:2018, Requirements engineering
 - Rupp, C.: Requirements-Engineering und -Management (Hanser)
-- DIN 69901-5: Projektmanagement (Begriffe Lastenheft und Pflichtenheft)
+- DIN 69901-5:2009-01, Projektmanagement (Begriffe Lastenheft und Pflichtenheft)

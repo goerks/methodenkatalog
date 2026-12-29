@@ -98,4 +98,4 @@ Regeln: Interessen statt Positionen | Entscheider von Anfang an dabei | Entschei
 ## Quellen
 - Fisher, R.; Ury, W.; Patton, B.: Das Harvard-Konzept (Campus, 2013)
 - Glasl, F.: Konfliktmanagement (Haupt, 11. Auflage 2013)
-- Pohl, K.; Rupp, C.: Basiswissen Requirements Engineering (dpunkt, 5. Auflage 2021)
+- Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)

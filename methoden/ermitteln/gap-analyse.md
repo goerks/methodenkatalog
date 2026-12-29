@@ -97,4 +97,4 @@ Regeln: Ist und Soll gleich gegliedert | Jede Lücke hat einen Besitzer | Lücke
 
 ## Quellen
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Gap Analysis»
-- Pohl, K.; Rupp, C.: Basiswissen Requirements Engineering (dpunkt, 5. Auflage 2021)
+- Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)

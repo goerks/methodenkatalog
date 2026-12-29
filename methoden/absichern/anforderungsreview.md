@@ -94,6 +94,6 @@ Regeln: Anforderung prüfen, nicht Person | Befunde sammeln, nicht lösen | Jede
 - Korrektur nachverfolgen
 
 ## Quellen
-- Fagan, M.: Design and Code Inspections to Reduce Errors in Program Development, IBM Systems Journal 15 (1976)
+- Fagan, M.: Design and code inspections to reduce errors in program development (IBM Systems Journal 15(3), 1976)
 - ISO/IEC/IEEE 29148:2018, Requirements engineering
-- Pohl, K.; Rupp, C.: Basiswissen Requirements Engineering (dpunkt, 5. Auflage 2021)
+- Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)

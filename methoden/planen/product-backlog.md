@@ -78,8 +78,8 @@ Vorher liefern Stories, Priorisierung und Story Map den Inhalt. Danach pflegen S
 ## Verknüpfungen
 - vorher: [[user-stories]] Einträge sind meist User Stories.
 - ergaenzt: [[refinement]] Das Refinement pflegt das Backlog.
-- ergaenzt: [[story-mapping]] Story Map gibt dem Backlog Struktur.
 - vorher: [[moscow]] Priorisierung bestimmt die Reihenfolge.
+- vorher: [[story-mapping]] Story Map gibt dem Backlog Struktur.
 - alternative: [[pflichtenheft]] Ersetzt das Pflichtenheft im agilen Vorgehen.
 - vorher: [[gap-analyse]] Davor liegt «Gap-Analyse».
 - danach: [[value-vs-effort]] Danach folgt «Wert-Aufwand-Matrix».
@@ -95,6 +95,6 @@ Besser nicht: Fester Vertrag: nur als Ergänzung
 - Regelmässig ausmisten
 
 ## Quellen
-- Schwaber, K., Sutherland, J.: The Scrum Guide (2020)
+- Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)
 - Pichler, R.: Agile Product Management with Scrum (Addison-Wesley, 2010)
 - Cohn, M.: Succeeding with Agile (Addison-Wesley, 2009)

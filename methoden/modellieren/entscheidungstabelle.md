@@ -96,6 +96,6 @@ Regeln: Jede Kombination genau einmal | Bedingungen eindeutig prüfbar | Gleiche
 - Lücken und Widersprüche prüfen
 
 ## Quellen
-- OMG: Decision Model and Notation (DMN), Version 1.3 (2019)
+- OMG: Decision Model and Notation (DMN), Version 1.3 (2021)
 - Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Decision Modelling»

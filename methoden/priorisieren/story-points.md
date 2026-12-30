@@ -96,5 +96,5 @@ Besser nicht: Kunde verlangt Festpreis nach Stunden
 
 ## Quellen
 - Cohn, M.: Agile Estimating and Planning (Prentice Hall, 2005)
-- Beck, K., Fowler, M.: Planning Extreme Programming (Addison-Wesley, 2000)
-- Schwaber, K., Sutherland, J.: The Scrum Guide (2020)
+- Beck, K., Fowler, M.: Planning Extreme Programming (Addison-Wesley, 2001)
+- Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)

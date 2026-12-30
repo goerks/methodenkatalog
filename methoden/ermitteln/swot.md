@@ -96,6 +96,6 @@ Besser nicht: Für Details der Umsetzung zu grob
 - 3 bis 5 Folgerungen ableiten
 
 ## Quellen
-- Gürel, E.: SWOT Analysis: A Theoretical Review, Journal of International Social Research 10 (2017)
+- Gürel, E., Tat, M.: SWOT Analysis: A Theoretical Review (Journal of International Social Research 10(51), 2017)
 - IIBA: BABOK Guide, Version 3 (2015), Technik «SWOT Analysis»
 - Pichler, R.: Agile Product Management with Scrum (Addison-Wesley, 2010)

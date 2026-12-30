@@ -89,6 +89,6 @@ Besser nicht: Objekt hat keine relevanten Zustände
 - Tests je Übergang ableiten
 
 ## Quellen
-- Harel, D.: Statecharts: A Visual Formalism for Complex Systems (1987)
+- Harel, D.: Statecharts: A Visual Formalism for Complex Systems (Science of Computer Programming 8(3), 1987)
 - OMG: Unified Modeling Language (UML), Version 2.5.1 (2017)
-- Fowler, M.: UML Distilled, 3. Auflage (2003)
+- Fowler, M.: UML Distilled (Addison-Wesley, 3. Auflage 2003)

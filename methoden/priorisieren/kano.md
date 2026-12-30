@@ -93,6 +93,6 @@ Besser nicht: Interne Pflichtsysteme ohne Wahl
 - Einordnen, später wiederholen
 
 ## Quellen
-- Kano, N., Seraku, N., Takahashi, F., Tsuji, S.: Attractive Quality and Must-be Quality (1984), Journal of the Japanese Society for Quality Control
-- Berger, C. u.a.: Kano's Methods for Understanding Customer-defined Quality (1993)
-- Pichler, R.: Agile Product Management with Scrum (2010)
+- Kano, N. u. a.: Attractive Quality and Must-be Quality (Journal of the Japanese Society for Quality Control 14(2), 1984)
+- Berger, C. u. a.: Kano's Methods for Understanding Customer-defined Quality (Center for Quality of Management Journal 2(4), 1993)
+- Pichler, R.: Agile Product Management with Scrum (Addison-Wesley, 2010)

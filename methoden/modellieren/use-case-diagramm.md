@@ -74,7 +74,7 @@ Vorher helfen Stakeholder-Analyse und Kontextdiagramm. Danach beschreiben Sie je
 
 ## Verknüpfungen
 - danach: [[use-cases]] Jeder Use Case wird einzeln beschrieben.
-- ergaenzt: [[kontextdiagramm]] Kontextdiagramm zeigt Nachbarsysteme.
+- vorher: [[kontextdiagramm]] Systemgrenze und Nachbarsysteme stehen fest.
 - vorher: [[stakeholder]] Akteure aus der Stakeholder-Analyse.
 - alternative: [[story-mapping]] Agile Teams nutzen oft die Story Map als Überblick.
 
@@ -92,4 +92,4 @@ Besser nicht: Details gefragt: besser Beschreibungen
 ## Quellen
 - OMG: Unified Modeling Language (UML), Version 2.5.1 (2017)
 - Cockburn, A.: Writing Effective Use Cases (Addison-Wesley, 2001)
-- Fowler, M.: UML Distilled, 3. Auflage (2003)
+- Fowler, M.: UML Distilled (Addison-Wesley, 3. Auflage 2003)

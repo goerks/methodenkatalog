@@ -94,5 +94,5 @@ Besser nicht: Zuständigkeiten im Vordergrund: BPMN
 
 ## Quellen
 - OMG: Unified Modeling Language (UML), Version 2.5.1 (2017)
-- Fowler, M.: UML Distilled, 3. Auflage (Addison-Wesley, 2003)
-- Rupp, C.: Requirements-Engineering und -Management (Hanser)
+- Fowler, M.: UML Distilled (Addison-Wesley, 3. Auflage 2003)
+- Rupp, C.: Requirements-Engineering und -Management (Hanser, 6. Auflage 2014)

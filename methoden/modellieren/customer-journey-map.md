@@ -80,7 +80,7 @@ Vorher liefern Persona und Interviews die Datenbasis. Danach leiten Sie aus den 
 - vorher: [[persona]] Die Persona legt fest, wessen Reise gezeigt wird.
 - vorher: [[interview]] Interviews liefern Handlungen, Gedanken und Zitate.
 - danach: [[story-mapping]] Die Phasen der Reise bilden die Achse der Story Map.
-- ergaenzt: [[empathy-map]] Die Empathy Map vertieft Denken und Fühlen einer Person.
+- vorher: [[empathy-map]] Die Empathy Map vertieft Denken und Fühlen einer Person.
 - alternative: [[event-storming]] Event Storming betrachtet den Ablauf aus Sicht der Fachlichkeit.
 
 ## Karte
@@ -96,6 +96,6 @@ Regeln: Eine Karte gehört zu einer Persona | Aussagen stützen sich auf echte D
 - Schmerzpunkte markieren
 
 ## Quellen
-- Kalbach, J.: Mapping Experiences (O'Reilly, 2. Auflage 2020)
+- Kalbach, J.: Mapping Experiences (O'Reilly, 2. Auflage 2021)
 - Gibbons, S.: Journey Mapping 101 (Nielsen Norman Group, 2018)
 - Lemon, K. N., Verhoef, P. C.: Understanding Customer Experience Throughout the Customer Journey (Journal of Marketing 80(6), 2016)

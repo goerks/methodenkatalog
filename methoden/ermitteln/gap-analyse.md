@@ -81,6 +81,7 @@ Vorher klären Vision oder Zielmodell das Soll, Prozessanalyse oder Interviews l
 - danach: [[product-backlog]] Massnahmen wandern in das Backlog.
 - danach: [[root-cause-analyse]] Sie sucht die Ursachen hinter den Lücken.
 - alternative: [[swot]] SWOT betrachtet Lage statt Abstand zum Ziel.
+- vorher: [[capability-map]] Schwache Fähigkeiten zeigen, wo Lücken liegen.
 
 ## Karte
 Teaser: Ist und Soll nebeneinander: Die Lücke dazwischen zeigt, was ein Vorhaben leisten muss.
@@ -96,4 +97,4 @@ Regeln: Ist und Soll gleich gegliedert | Jede Lücke hat einen Besitzer | Lücke
 
 ## Quellen
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Gap Analysis»
-- Pohl, K.; Rupp, C.: Basiswissen Requirements Engineering (dpunkt, 5. Auflage 2021)
+- Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)

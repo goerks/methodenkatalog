@@ -94,5 +94,5 @@ Besser nicht: Die Zahlen liefern nur Scheingenauigkeit
 
 ## Quellen
 - Reinertsen, D.: The Principles of Product Development Flow (Celeritas, 2009)
-- Scaled Agile, Inc.: SAFe – WSJF (scaledagileframework.com)
+- Scaled Agile, Inc.: SAFe – WSJF (framework.scaledagile.com)
 - Leffingwell, D.: Agile Software Requirements (Addison-Wesley, 2011)

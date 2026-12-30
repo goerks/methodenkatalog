@@ -72,9 +72,9 @@ const M = [
   "pr": "Offene Fragen («Erzählen Sie, wie der letzte Auftrag ablief») liefern mehr als Ja-Nein-Fragen. Wer Lösungen vorschlägt, lenkt das Gespräch: erst das Problem verstehen, dann über Lösungen reden. Bewährt hat sich, zu zweit zu gehen, eine Person fragt, die andere schreibt mit. Direkt nach dem Gespräch die Notizen ergänzen, solange die Erinnerung frisch ist, und der Person das Protokoll zur Bestätigung schicken.",
   "em": "Vorher sollten Sie wissen, wer die Beteiligten sind und wen Sie zuerst sprechen (Stakeholder-Analyse). Danach lohnt es sich, die Aussagen mehrerer Interviews zu Personas zu verdichten oder offene Streitpunkte in einem Workshop zu klären. Interviews allein bilden selten ein vollständiges Bild, kombinieren Sie sie mit Beobachtung oder Dokumentenanalyse.",
   "qu": [
-   "Wiegers, K., Beatty, J.: Software Requirements, 3. Auflage (Microsoft Press, 2013), Kapitel zu Interviews",
+   "Wiegers, K., Beatty, J.: Software Requirements (Microsoft Press, 3. Auflage 2013), Kapitel zu Interviews",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Interviews»",
-   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag), Ermittlungstechniken"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021), Kapitel «Arten von Ermittlungstechniken»"
   ],
   "io": {
    "lf": [
@@ -237,7 +237,7 @@ const M = [
   "qu": [
    "Gottesdiener, E.: Requirements by Collaboration (Addison-Wesley, 2002)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Workshops»",
-   "Wiegers, K., Beatty, J.: Software Requirements, 3. Auflage (2013)"
+   "Wiegers, K., Beatty, J.: Software Requirements (Microsoft Press, 3. Auflage 2013)"
   ],
   "io": {
    "lf": [
@@ -395,7 +395,7 @@ const M = [
   "qu": [
    "Beyer, H., Holtzblatt, K.: Contextual Design (Morgan Kaufmann, 1998)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Observation»",
-   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag)"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],
   "io": {
    "lf": [
@@ -539,9 +539,9 @@ const M = [
   "pr": "Fragen Sie sich je Gruppe: Wer nutzt, wer bezahlt, wer entscheidet, wer wird betroffen, wer kann blockieren? Bewerten Sie nach Einfluss und Interesse und leiten Sie daraus die Strategie ab: eng einbinden, informieren, zufriedenstellen oder beobachten. Die Analyse ist ein lebendes Dokument. Prüfen Sie sie bei jedem Meilenstein und gehen Sie vertraulich damit um.",
   "em": "Vorher ist ein Kontextdiagramm nützlich, weil es externe Parteien sichtbar macht. Danach folgen Interviews mit den Schlüsselpersonen und der Anforderungsworkshop. Aus den Gruppen entstehen später Personas, wenn Nutzer im Zentrum stehen.",
   "qu": [
-   "Mendelow, A.: Environmental Scanning – The Impact of the Stakeholder Concept (1981)",
+   "Mendelow, A.: Environmental Scanning – The Impact of the Stakeholder Concept (ICIS, 1981)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Stakeholder List, Map, or Personas»",
-   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag)"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],
   "io": {
    "lf": [
@@ -851,7 +851,7 @@ const M = [
   "qu": [
    "Dillman, D., Smyth, J., Christian, L.: Internet, Phone, Mail, and Mixed-Mode Surveys (Wiley, 2014)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Survey or Questionnaire»",
-   "Wiegers, K., Beatty, J.: Software Requirements, 3. Auflage (2013)"
+   "Wiegers, K., Beatty, J.: Software Requirements (Microsoft Press, 3. Auflage 2013)"
   ],
   "io": {
    "lf": [
@@ -1000,7 +1000,7 @@ const M = [
   "pr": "Erst sammeln, dann ordnen: Jeder schreibt still Punkte auf Zettel, danach gruppieren. Trennen Sie strikt zwischen innen (Stärken, Schwächen) und aussen (Chancen, Risiken). Die Analyse wird erst nützlich, wenn Sie Kombinationen betrachten: Welche Stärke nutzt welche Chance? Welche Schwäche verstärkt welches Risiko? Leiten Sie daraus drei bis fünf konkrete Folgerungen ab.",
   "em": "Vorher helfen Stakeholder-Analyse und Business Model Canvas für ein gemeinsames Bild der Lage. Danach schärfen Sie die Produktvision und vertiefen die wichtigsten Risiken in der Risikoanalyse.",
   "qu": [
-   "Gürel, E.: SWOT Analysis: A Theoretical Review, Journal of International Social Research 10 (2017)",
+   "Gürel, E., Tat, M.: SWOT Analysis: A Theoretical Review (Journal of International Social Research 10(51), 2017)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «SWOT Analysis»",
    "Pichler, R.: Agile Product Management with Scrum (Addison-Wesley, 2010)"
   ],
@@ -1308,8 +1308,8 @@ const M = [
   "em": "Vorher klären Sie mit den Stakeholdern, welche Dokumente gelten. Danach gehen Sie mit konkreten Fragen in Interviews und übernehmen Begriffe ins Glossar und Regeln in die Geschäftsregeln.",
   "qu": [
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Document Analysis»",
-   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag)",
-   "Wiegers, K., Beatty, J.: Software Requirements, 3. Auflage (2013)"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)",
+   "Wiegers, K., Beatty, J.: Software Requirements (Microsoft Press, 3. Auflage 2013)"
   ],
   "io": {
    "lf": [
@@ -2391,7 +2391,7 @@ const M = [
   "qu": [
    "Beck, K., Andres, C.: Extreme Programming Explained (Addison-Wesley, 2. Auflage 2004)",
    "Jeffries, R., Anderson, A., Hendrickson, C.: Extreme Programming Installed (Addison-Wesley, 2000), Kapitel «Spike Solution»",
-   "Scaled Agile Framework: Spikes (scaledagileframework.com)"
+   "Scaled Agile Framework: Spikes (framework.scaledagile.com)"
   ],
   "io": {
    "lf": [
@@ -2542,7 +2542,7 @@ const M = [
   "em": "Vorher klären Vision oder Zielmodell das Soll, Prozessanalyse oder Interviews liefern den Ist-Zustand. Danach bewerten Sie die Lücken, etwa mit Kosten-Nutzen oder MoSCoW. Für die Suche nach Ursachen hilft die Root-Cause-Analyse.",
   "qu": [
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Gap Analysis»",
-   "Pohl, K.; Rupp, C.: Basiswissen Requirements Engineering (dpunkt, 5. Auflage 2021)"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],
   "io": {
    "lf": [
@@ -2617,6 +2617,11 @@ const M = [
     "swot",
     "alternative",
     "SWOT betrachtet Lage statt Abstand zum Ziel."
+   ],
+   [
+    "capability-map",
+    "vorher",
+    "Schwache Fähigkeiten zeigen, wo Lücken liegen."
    ]
   ],
   "tools": [
@@ -2841,7 +2846,7 @@ const M = [
   "pr": "Zwischen dem dokumentierten und dem gelebten Prozess liegen oft Welten. Gehen Sie den Weg eines konkreten Vorgangs vom Anfang bis zum Ende nach und fragen Sie nach Umwegen. Zeichnen Sie grob und schnell, damit der Fachbereich korrigiert. Ein sauberes Modell folgt erst, wenn der Ablauf stimmt.",
   "em": "Vorher legen Kontextdiagramm oder Rich Picture die Grenzen fest. Danach modellieren Sie sauber, etwa mit BPMN, und vergleichen mit dem Soll in der Gap-Analyse. Für das Ausprobieren im Alltag hilft Beobachtung.",
   "qu": [
-   "Object Management Group: BPMN 2.0 Specification (2011)",
+   "OMG: Business Process Model and Notation (BPMN), Version 2.0 (2011)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Process Analysis»",
    "Dumas, M. u. a.: Fundamentals of Business Process Management (Springer, 2. Auflage 2018)"
   ],
@@ -2999,7 +3004,7 @@ const M = [
   "pr": "Der Wert liegt im Lernen, nicht in der Methode. Planen Sie die Schleifen kurz und wiederholen Sie sie, wenn der Test überrascht. Die Ergebnisse brauchen anschliessend den Weg in Anforderungen: Persona, Empathy Map und Story Map machen aus Erkenntnissen Backlog-Einträge.",
   "em": "Vorher klärt die Stakeholder-Analyse, wen Sie einbeziehen. Danach kommen Persona, Empathy Map und Prototyp. Für feste Anforderungen übernehmen Sie die Ergebnisse in User Stories und Story Map.",
   "qu": [
-   "Plattner, H.; Meinel, C.; Leifer, L.: Design Thinking Research (Springer, 2012)",
+   "Plattner, H., Meinel, C., Leifer, L.: Design Thinking Research (Springer, 2012)",
    "IDEO.org: The Field Guide to Human-Centered Design (2015)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Design Thinking»"
   ],
@@ -3330,7 +3335,7 @@ const M = [
   "em": "Vorher klären das Use-Case-Diagramm und das Kontextdiagramm, welche Akteure und Ziele es gibt. Danach leiten Sie Akzeptanzkriterien und Testfälle ab und nehmen den Use Case ins Pflichtenheft auf.",
   "qu": [
    "Cockburn, A.: Writing Effective Use Cases (Addison-Wesley, 2001)",
-   "Jacobson, I.: Object-Oriented Software Engineering (Addison-Wesley, 1992)",
+   "Jacobson, I. u. a.: Object-Oriented Software Engineering (Addison-Wesley, 1992)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Use Cases and Scenarios»"
   ],
   "io": {
@@ -3379,7 +3384,7 @@ const M = [
   "li": [
    [
     "use-case-diagramm",
-    "ergaenzt",
+    "vorher",
     "Das Diagramm gibt den Überblick, der Use Case die Details."
    ],
    [
@@ -3481,7 +3486,7 @@ const M = [
   "pr": "Arbeiten Sie mit Beispielen: Ein konkreter Fall verrät mehr als eine allgemeine Regel. Ein Szenario testet eine Sache. Verwenden Sie die Sprache des Fachbereichs, keine Technik. Besonders wertvoll sind Grenz- und Fehlerfälle: «Was passiert bei Betrag null?». Halten Sie Kriterien so kurz, dass sie lesbar bleiben, meist drei bis sieben je Story.",
   "em": "Vorher steht die Story oder der Use Case, aus dem sie abgeleitet werden. Danach prüft das Team die Kriterien im Review, ergänzt sie in der Definition of Ready und nutzt sie für den Abnahmetest.",
   "qu": [
-   "North, D.: Introducing BDD (2006), dannorth.net",
+   "North, D.: Introducing BDD (dannorth.net, 2006)",
    "Adzic, G.: Specification by Example (Manning, 2011)",
    "Wynne, M., Hellesøy, A.: The Cucumber Book (Pragmatic Bookshelf, 2012)"
   ],
@@ -3645,7 +3650,7 @@ const M = [
   "pr": "Starten Sie klein mit fünf bis acht Punkten und erweitern Sie nur, wenn Fehler auftreten. DoD-Beispiele: Code geprüft, Tests grün, Dokumentation aktualisiert, vom Product Owner angeschaut. DoR-Beispiele: Nutzen klar, Akzeptanzkriterien vorhanden, geschätzt, Abhängigkeiten bekannt. Behandeln Sie die DoD als verbindlich und die DoR als Leitplanke.",
   "em": "Vorher helfen Stories und Akzeptanzkriterien, damit die Kriterien konkret werden. Danach prüfen Sie im Refinement gegen die DoR und im Review gegen die DoD.",
   "qu": [
-   "Schwaber, K., Sutherland, J.: The Scrum Guide (2020), scrumguides.org",
+   "Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)",
    "Rubin, K.: Essential Scrum (Addison-Wesley, 2012)",
    "Cohn, M.: Succeeding with Agile (Addison-Wesley, 2009)"
   ],
@@ -3793,8 +3798,8 @@ const M = [
   "pr": "Gehen Sie die Qualitätsmerkmale durch und fragen Sie je Merkmal: Wie viel genügt, woran messen wir es? «Antwortzeit unter zwei Sekunden bei 200 gleichzeitigen Nutzern» ist prüfbar, «schnell» nicht. Priorisieren Sie, denn Qualitäten stehen im Konflikt (Sicherheit gegen Bedienbarkeit). Halten Sie Annahmen fest.",
   "em": "Vorher sind die wichtigsten Stories und Nutzer bekannt. Danach nehmen Sie die Kriterien in die Definition of Done auf und ins Pflichtenheft. Kano hilft, Qualitätsmerkmale nach Wirkung auf die Zufriedenheit zu sortieren.",
   "qu": [
-   "ISO/IEC 25010:2011 – Systems and software quality models",
-   "Gilb, T.: Competitive Engineering (Elsevier, 2005), Planguage",
+   "ISO/IEC 25010:2011, System and software quality models",
+   "Gilb, T.: Competitive Engineering (Elsevier, 2005), Technik «Planguage»",
    "Chung, L. u.a.: Non-Functional Requirements in Software Engineering (Springer, 2000)"
   ],
   "io": {
@@ -3943,9 +3948,9 @@ const M = [
   "pr": "Jede Anforderung sollte eindeutig nummeriert, einzeln prüfbar und widerspruchsfrei sein. Trennen Sie Muss- und Kann-Anforderungen. Halten Sie den Umfang schlank: Was nicht gelesen wird, wird nicht geprüft. Pflegen Sie Änderungen über ein geregeltes Verfahren, sonst weichen Dokument und Realität auseinander.",
   "em": "Vorher müssen Use Cases, Qualitätsanforderungen und Kontext vorliegen. Danach prüfen Sie das Dokument im Review, halten Rückverfolgbarkeit zu Tests fest und steuern Änderungen im Änderungsmanagement.",
   "qu": [
-   "ISO/IEC/IEEE 29148:2018 – Requirements engineering",
-   "Rupp, C.: Requirements-Engineering und -Management (Hanser)",
-   "DIN 69901-5: Projektmanagement (Begriffe Lastenheft und Pflichtenheft)"
+   "ISO/IEC/IEEE 29148:2018, Requirements engineering",
+   "Rupp, C.: Requirements-Engineering und -Management (Hanser, 6. Auflage 2014)",
+   "DIN 69901-5:2009-01, Projektmanagement (Begriffe Lastenheft und Pflichtenheft)"
   ],
   "io": {
    "lf": [
@@ -4009,7 +4014,7 @@ const M = [
    ],
    [
     "kontextdiagramm",
-    "ergaenzt",
+    "vorher",
     "Systemkontext als Diagramm einbinden."
    ],
    [
@@ -4279,7 +4284,7 @@ const M = [
   "qu": [
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Glossary»",
    "Evans, E.: Domain-Driven Design (Addison-Wesley, 2003), Kapitel «Ubiquitous Language»",
-   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag)"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],
   "io": {
    "lf": [
@@ -4440,7 +4445,7 @@ const M = [
   "pr": "Formulieren Sie Regeln atomar und im Aktiv («Eine Bestellung über 500 Franken braucht eine Freigabe»). Unterscheiden Sie Bedingungen, Berechnungen und Ableitungen. Nennen Sie je Regel die Quelle und den Eigner. Entscheidungstabellen helfen bei Kombinationen. Prüfen Sie Regeln auf Widersprüche.",
   "em": "Vorher liefern Dokumentenanalyse und Glossar die Grundlage. Danach werden Regeln in Akzeptanzkriterien umgesetzt und ins Pflichtenheft übernommen. Das Domänenmodell und BPMN zeigen, wo Regeln im Ablauf greifen.",
   "qu": [
-   "Ross, R.: Business Rule Concepts (Business Rule Solutions, 2013)",
+   "Ross, R.: Business Rule Concepts (Business Rule Solutions, 4. Auflage 2013)",
    "Business Rules Group: The Business Rules Manifesto (2003)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Business Rules Analysis»"
   ],
@@ -4753,7 +4758,7 @@ const M = [
   "em": "Vorher sammelt das Refinement die Stories. Danach schreiben Sie die Beispiele als Akzeptanzkriterien auf. Bei grossen Stories zuerst teilen.",
   "qu": [
    "Wynne, M.: Introducing Example Mapping (Cucumber Blog, 2015)",
-   "Smart, J. F.: BDD in Action (Manning, 2. Auflage 2023)",
+   "Smart, J. F., Molak, J.: BDD in Action (Manning, 2. Auflage 2023)",
    "Adzic, G.: Specification by Example (Manning, 2011)"
   ],
   "io": {
@@ -4908,7 +4913,7 @@ const M = [
   "em": "Vorher sammelt Example Mapping die Beispiele, die User Story liefert das Ziel. Danach laufen die Szenarien als Abnahmetest. Für kurze Kriterien reichen Akzeptanzkriterien in Listenform.",
   "qu": [
    "North, D.: Introducing BDD (dannorth.net, 2006)",
-   "Wynne, M.; Hellesøy, A.: The Cucumber Book (Pragmatic Bookshelf, 2. Auflage 2017)",
+   "Wynne, M., Hellesøy, A., Tooke, S.: The Cucumber Book (Pragmatic Bookshelf, 2. Auflage 2017)",
    "Adzic, G.: Specification by Example (Manning, 2011)"
   ],
   "io": {
@@ -5208,7 +5213,7 @@ const M = [
   "qu": [
    "ISO/IEC/IEEE 29148:2018, Requirements engineering",
    "IEEE 830-1998, Recommended Practice for Software Requirements Specifications",
-   "Pohl, K.; Rupp, C.: Basiswissen Requirements Engineering (dpunkt, 5. Auflage 2021)"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],
   "io": {
    "lf": [
@@ -5365,8 +5370,8 @@ const M = [
   "em": "Vorher liefern Beobachtung oder Interviews den Ablauf. Danach beschreiben Use Cases Details, und das Zustandsdiagramm hilft, wenn Objekte ihren Zustand wechseln. Bei organisationsübergreifenden Prozessen wechseln Sie zu BPMN.",
   "qu": [
    "OMG: Unified Modeling Language (UML), Version 2.5.1 (2017)",
-   "Fowler, M.: UML Distilled, 3. Auflage (Addison-Wesley, 2003)",
-   "Rupp, C.: Requirements-Engineering und -Management (Hanser)"
+   "Fowler, M.: UML Distilled (Addison-Wesley, 3. Auflage 2003)",
+   "Rupp, C.: Requirements-Engineering und -Management (Hanser, 6. Auflage 2014)"
   ],
   "io": {
    "lf": [
@@ -5519,7 +5524,7 @@ const M = [
   "qu": [
    "OMG: Unified Modeling Language (UML), Version 2.5.1 (2017)",
    "Cockburn, A.: Writing Effective Use Cases (Addison-Wesley, 2001)",
-   "Fowler, M.: UML Distilled, 3. Auflage (2003)"
+   "Fowler, M.: UML Distilled (Addison-Wesley, 3. Auflage 2003)"
   ],
   "io": {
    "lf": [
@@ -5562,8 +5567,8 @@ const M = [
    ],
    [
     "kontextdiagramm",
-    "ergaenzt",
-    "Kontextdiagramm zeigt Nachbarsysteme."
+    "vorher",
+    "Systemgrenze und Nachbarsysteme stehen fest."
    ],
    [
     "stakeholder",
@@ -5656,7 +5661,7 @@ const M = [
   "qu": [
    "OMG: Business Process Model and Notation (BPMN), Version 2.0 (2011)",
    "Freund, J., Rücker, B.: Praxishandbuch BPMN (Hanser)",
-   "Silver, B.: BPMN Method and Style (Cody-Cassidy Press, 2011)"
+   "Silver, B.: BPMN Method and Style (Cody-Cassidy Press, 2. Auflage 2011)"
   ],
   "io": {
    "lf": [
@@ -5962,7 +5967,7 @@ const M = [
   "pr": "Das System ist genau ein Kasten, Details bleiben drinnen. Benennen Sie jeden Pfeil mit dem, was fliesst (Auftrag, Rechnung, Statusmeldung). Alles, was Sie nicht kontrollieren, liegt ausserhalb. Wenn die Grenze strittig ist, zeichnen Sie sie zweimal und diskutieren Sie die Differenz. Das ist oft der klärendste Teil.",
   "em": "Vorher sollten die Stakeholder bekannt sein. Danach folgt das Use-Case-Diagramm für die Funktionen aus Sicht der Akteure und eine BPMN-Sicht auf die Prozesse. Das Diagramm gehört später ins Pflichtenheft.",
   "qu": [
-   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag)",
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Scope Modelling»",
    "DeMarco, T.: Structured Analysis and System Specification (Yourdon Press, 1978)"
   ],
@@ -6281,9 +6286,9 @@ const M = [
   "pr": "Zustände sind Substantive oder Adjektive («offen», «geprüft»), Übergänge benennen Sie mit Ereignis und Bedingung. Prüfen Sie: Gibt es Zustände ohne Ausgang? Sind Endzustände erreichbar? Gibt es unzulässige Übergänge? Gerade diese Fragen decken Fachlücken auf.",
   "em": "Vorher helfen Aktivitätsdiagramm und Use Cases, um Ereignisse zu finden. Danach leiten Sie Akzeptanzkriterien für jeden Übergang ab.",
   "qu": [
-   "Harel, D.: Statecharts: A Visual Formalism for Complex Systems (1987)",
+   "Harel, D.: Statecharts: A Visual Formalism for Complex Systems (Science of Computer Programming 8(3), 1987)",
    "OMG: Unified Modeling Language (UML), Version 2.5.1 (2017)",
-   "Fowler, M.: UML Distilled, 3. Auflage (2003)"
+   "Fowler, M.: UML Distilled (Addison-Wesley, 3. Auflage 2003)"
   ],
   "io": {
    "lf": [
@@ -6415,7 +6420,7 @@ const M = [
   "em": "Vorher liefern Glossar und Event Storming die Begriffe. Danach ergänzen Geschäftsregeln und Zustandsdiagramm das Modell. Es gehört ins Pflichtenheft.",
   "qu": [
    "Evans, E.: Domain-Driven Design (Addison-Wesley, 2003)",
-   "Larman, C.: Applying UML and Patterns, 3. Auflage (Prentice Hall, 2004)",
+   "Larman, C.: Applying UML and Patterns (Prentice Hall, 3. Auflage 2004)",
    "Fowler, M.: Analysis Patterns (Addison-Wesley, 1996)"
   ],
   "io": {
@@ -6574,7 +6579,7 @@ const M = [
   "pr": "Beginnen Sie mit dem heutigen Weg, nicht mit der Wunschlösung. Tragen Sie Zitate aus Interviews direkt in die Karte ein, das überzeugt Skeptiker besser als Zusammenfassungen. Eine Gefühlskurve genügt oft als einfachste Darstellung der Stimmung. Halten Sie die Karte auf einer Seite, sonst liest sie niemand, und hängen Sie sie sichtbar im Teamraum auf.",
   "em": "Vorher liefern Persona und Interviews die Datenbasis. Danach leiten Sie aus den Schmerzpunkten User Stories ab oder legen sie in einer Story Map nach Phasen der Reise ab.",
   "qu": [
-   "Kalbach, J.: Mapping Experiences (O'Reilly, 2. Auflage 2020)",
+   "Kalbach, J.: Mapping Experiences (O'Reilly, 2. Auflage 2021)",
    "Gibbons, S.: Journey Mapping 101 (Nielsen Norman Group, 2018)",
    "Lemon, K. N., Verhoef, P. C.: Understanding Customer Experience Throughout the Customer Journey (Journal of Marketing 80(6), 2016)"
   ],
@@ -6637,7 +6642,7 @@ const M = [
    ],
    [
     "empathy-map",
-    "ergaenzt",
+    "vorher",
     "Die Empathy Map vertieft Denken und Fühlen einer Person."
    ],
    [
@@ -6725,7 +6730,7 @@ const M = [
   "pr": "Zählen Sie die Kombinationen: Bei drei Ja-Nein-Bedingungen sind es acht Spalten. Fehlt eine, ist eine Lücke gefunden. Fassen Sie Spalten mit gleicher Aktion zusammen und kennzeichnen Sie die egal-Fälle. Aus jeder Spalte ergibt sich ein Testfall. Wird die Tabelle über 10 Bedingungen gross, zerlegen Sie die Entscheidung.",
   "em": "Vorher sammeln Geschäftsregeln oder Interviews die Bedingungen. Danach liefert jede Regelspalte einen Testfall für den Abnahmetest. Für komplexe Entscheidungen im Prozess hilft die Notation DMN.",
   "qu": [
-   "OMG: Decision Model and Notation (DMN), Version 1.3 (2019)",
+   "OMG: Decision Model and Notation (DMN), Version 1.3 (2021)",
    "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Decision Modelling»"
   ],
@@ -7492,7 +7497,7 @@ const M = [
   "em": "Vorher klärt die Persona, wer das Problem hat. Danach prüfen Sie die Annahmen mit Interview und Prototyp und leiten ein Minimalprodukt ab. Für ein bestehendes Geschäft ist das Business Model Canvas passender.",
   "qu": [
    "Maurya, A.: Running Lean (O'Reilly, 3. Auflage 2022)",
-   "Osterwalder, A.; Pigneur, Y.: Business Model Generation (Wiley, 2010)"
+   "Osterwalder, A., Pigneur, Y.: Business Model Generation (Wiley, 2010)"
   ],
   "io": {
    "lf": [
@@ -7643,8 +7648,8 @@ const M = [
   "pr": "Zeichnen Sie das fachliche Klassendiagramm zuerst ohne technische Details. Wenn alle Fachbegriffe stimmen, kann die technische Sicht folgen. Ein Diagramm mit mehr als etwa zehn Klassen wird unlesbar: schneiden Sie nach Themen.",
   "em": "Vorher sammeln Glossar und Domänenmodell die Begriffe. Danach folgt das Datenmodell mit technischen Details. Für nur Ablauf oder Verhalten sind Sequenz- oder Aktivitätsdiagramm besser.",
   "qu": [
-   "Object Management Group: UML Specification, Version 2.5.1 (2017)",
-   "Rupp, C.; Queins, S.: UML 2 glasklar (Hanser, 4. Auflage 2012)"
+   "OMG: Unified Modeling Language (UML), Version 2.5.1 (2017)",
+   "Rupp, C., Queins, S.: UML 2 glasklar (Hanser, 4. Auflage 2012)"
   ],
   "io": {
    "lf": [
@@ -7780,7 +7785,7 @@ const M = [
   "em": "Vorher liefern Stakeholder-Analyse und Produktvision die Ziele. Danach folgen Impact Mapping oder Anforderungen. Für ein reines Zielbild genügt die Produktvision.",
   "qu": [
    "van Lamsweerde, A.: Requirements Engineering: From System Goals to UML Models to Software Specifications (Wiley, 2009)",
-   "Pohl, K.; Rupp, C.: Basiswissen Requirements Engineering (dpunkt, 5. Auflage 2021)"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],
   "io": {
    "lf": [
@@ -7846,6 +7851,11 @@ const M = [
     "traceability",
     "ergaenzt",
     "Rückverfolgung zu den Zielen."
+   ],
+   [
+    "konfliktloesung",
+    "vorher",
+    "Geklärte Konflikte ändern Ziele."
    ]
   ],
   "tools": [
@@ -8074,7 +8084,7 @@ const M = [
   "em": "Vorher liefern Interviews oder Story Map die Funktionen. Danach bilden Sie Releases in der Release-Planung. Für den zeitlichen Ablauf nutzen Sie Story Map.",
   "qu": [
    "Kang, K. u. a.: Feature-Oriented Domain Analysis (FODA) Feasibility Study (SEI, 1990)",
-   "Pohl, K.; Rupp, C.: Basiswissen Requirements Engineering (dpunkt, 5. Auflage 2021)"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],
   "io": {
    "lf": [
@@ -8518,9 +8528,9 @@ const M = [
   "pr": "Je Merkmal stellen Sie zwei Fragen und lassen aus den Antworten ablesen, ob es erwartet, linear oder begeisternd ist. Begeisterungsmerkmale von heute sind morgen Basis. Wiederholen Sie die Erhebung deshalb von Zeit zu Zeit. Mit mindestens 15 bis 20 Befragten je Zielgruppe sind Muster erkennbar.",
   "em": "Vorher helfen Personas, die richtigen Befragten zu wählen. Danach ordnen Sie die Merkmale im Backlog ein. Basismerkmale sind Pflicht und gehören zu den Qualitätsanforderungen.",
   "qu": [
-   "Kano, N., Seraku, N., Takahashi, F., Tsuji, S.: Attractive Quality and Must-be Quality (1984), Journal of the Japanese Society for Quality Control",
-   "Berger, C. u.a.: Kano's Methods for Understanding Customer-defined Quality (1993)",
-   "Pichler, R.: Agile Product Management with Scrum (2010)"
+   "Kano, N. u. a.: Attractive Quality and Must-be Quality (Journal of the Japanese Society for Quality Control 14(2), 1984)",
+   "Berger, C. u. a.: Kano's Methods for Understanding Customer-defined Quality (Center for Quality of Management Journal 2(4), 1993)",
+   "Pichler, R.: Agile Product Management with Scrum (Addison-Wesley, 2010)"
   ],
   "io": {
    "lf": [
@@ -8664,7 +8674,7 @@ const M = [
   "em": "Vorher brauchen Sie Aufwandsschätzungen aus Planning Poker oder Story Points. Danach fliesst die Reihenfolge ins Backlog und die Roadmap. Als Alternative zu MoSCoW, wenn feinere Unterscheidung nötig ist.",
   "qu": [
    "Reinertsen, D.: The Principles of Product Development Flow (Celeritas, 2009)",
-   "Scaled Agile, Inc.: SAFe – WSJF (scaledagileframework.com)",
+   "Scaled Agile, Inc.: SAFe – WSJF (framework.scaledagile.com)",
    "Leffingwell, D.: Agile Software Requirements (Addison-Wesley, 2011)"
   ],
   "io": {
@@ -8818,7 +8828,7 @@ const M = [
   "qu": [
    "Grenning, J.: Planning Poker or How to Avoid Analysis Paralysis while Release Planning (2002)",
    "Cohn, M.: Agile Estimating and Planning (Prentice Hall, 2005)",
-   "Schwaber, K., Sutherland, J.: The Scrum Guide (2020)"
+   "Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)"
   ],
   "io": {
    "lf": [
@@ -8869,7 +8879,7 @@ const M = [
    ],
    [
     "story-points",
-    "ergaenzt",
+    "danach",
     "Das Ergebnis sind Story Points."
    ],
    [
@@ -8964,8 +8974,8 @@ const M = [
   "em": "Vorher schätzt das Team mit Planning Poker. Danach nutzen Sie die Punkte im Backlog und in der Sprintplanung und als Aufwand für WSJF.",
   "qu": [
    "Cohn, M.: Agile Estimating and Planning (Prentice Hall, 2005)",
-   "Beck, K., Fowler, M.: Planning Extreme Programming (Addison-Wesley, 2000)",
-   "Schwaber, K., Sutherland, J.: The Scrum Guide (2020)"
+   "Beck, K., Fowler, M.: Planning Extreme Programming (Addison-Wesley, 2001)",
+   "Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)"
   ],
   "io": {
    "lf": [
@@ -9120,7 +9130,7 @@ const M = [
   "pr": "Formulieren Sie Risiken als Ursache-Wirkung-Satz («Wenn der Partner spät liefert, verschiebt sich der Start»). Bewerten Sie in einer Matrix und konzentrieren Sie sich auf die obersten. Jede Massnahme hat eine verantwortliche Person und ein Datum. Prüfen Sie die Liste regelmässig, zum Beispiel in jedem Sprint.",
   "em": "Vorher liefern SWOT oder die 5-Whys-Analyse Kandidaten. Danach fliessen die Risiken in die Priorisierung (WSJF) und das Backlog, etwa als Spike-Stories.",
   "qu": [
-   "ISO 31000:2018 – Risk management guidelines",
+   "ISO 31000:2018, Risk management guidelines",
    "PMI: A Guide to the Project Management Body of Knowledge (PMBOK Guide), Risikomanagement",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Risk Analysis and Management»"
   ],
@@ -9591,7 +9601,7 @@ const M = [
   "qu": [
    "Boardman, A. E., Greenberg, D. H., Vining, A. R., Weimer, D. L.: Cost-Benefit Analysis (Cambridge University Press, 5. Auflage 2018)",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Financial Analysis»",
-   "Project Management Institute: A Guide to the Project Management Body of Knowledge (PMBOK Guide), 7. Auflage 2021"
+   "PMI: A Guide to the Project Management Body of Knowledge (PMBOK Guide), 7. Auflage (2021)"
   ],
   "io": {
    "lf": [
@@ -9894,7 +9904,7 @@ const M = [
   "pr": "Fragen Sie bei Karten am Rand, welche Annahme sie dorthin bringt. Schnelle Gewinne zuerst erzeugen Vertrauen. Grosse Wetten brauchen oft eine Aufteilung. Prüfen Sie nach einigen Wochen, ob die Schätzung stimmte, und kalibrieren Sie die Matrix.",
   "em": "Vorher sammelt das Backlog die Kandidaten, Story Points liefern den Aufwand. Danach kommt die Reihenfolge in Roadmap oder Backlog. Für genauere Entscheidungen sind RICE und WSJF besser.",
   "qu": [
-   "Gothelf, J.; Seiden, J.: Lean UX (O'Reilly, 3. Auflage 2021)",
+   "Gothelf, J., Seiden, J.: Lean UX (O'Reilly, 3. Auflage 2021)",
    "Atlassian: Prioritization frameworks (atlassian.com)"
   ],
   "io": {
@@ -9961,6 +9971,11 @@ const M = [
     "moscow",
     "alternative",
     "Keine Matrix, dafür Kategorien."
+   ],
+   [
+    "mvp-poc",
+    "danach",
+    "Die lohnendste Idee wird erprobt."
    ]
   ],
   "tools": [
@@ -10185,7 +10200,7 @@ const M = [
   "pr": "Oben stehen kleine, klare, bereite Einträge, unten grobe Ideen. Der Product Owner ordnet nach Wert, Risiko und Abhängigkeiten. Halten Sie die Liste schlank: Einträge, die Sie in einem halben Jahr nicht angehen, löschen Sie. Das Backlog ist ein Gesprächsmittel, kein Vertrag.",
   "em": "Vorher liefern Stories, Priorisierung und Story Map den Inhalt. Danach pflegen Sie es im Refinement und entnehmen die Sprint-Einträge in der Sprintplanung. Die Roadmap zeigt den grossen Bogen.",
   "qu": [
-   "Schwaber, K., Sutherland, J.: The Scrum Guide (2020)",
+   "Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)",
    "Pichler, R.: Agile Product Management with Scrum (Addison-Wesley, 2010)",
    "Cohn, M.: Succeeding with Agile (Addison-Wesley, 2009)"
   ],
@@ -10250,14 +10265,14 @@ const M = [
     "Das Refinement pflegt das Backlog."
    ],
    [
-    "story-mapping",
-    "ergaenzt",
-    "Story Map gibt dem Backlog Struktur."
-   ],
-   [
     "moscow",
     "vorher",
     "Priorisierung bestimmt die Reihenfolge."
+   ],
+   [
+    "story-mapping",
+    "vorher",
+    "Story Map gibt dem Backlog Struktur."
    ],
    [
     "pflichtenheft",
@@ -10353,9 +10368,9 @@ const M = [
   "pr": "Nehmen Sie sich so viele Einträge vor, wie in zwei Sprints gebraucht werden, nicht mehr. Je Eintrag: Nutzen verstehen, Kriterien ergänzen, grosse Teile teilen, schätzen. Was nicht klar wird, geht mit einer Frage an Fachleute zurück. Prüfen Sie am Ende gegen die Definition of Ready.",
   "em": "Vorher hat der Product Owner das Backlog vorsortiert. Danach ist das Team bereit für die Sprintplanung. Bei Bedarf hilft Story Splitting.",
   "qu": [
-   "Schwaber, K., Sutherland, J.: The Scrum Guide (2020)",
+   "Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)",
    "Rubin, K.: Essential Scrum (Addison-Wesley, 2012)",
-   "Pichler, R.: Agile Product Management with Scrum (2010)"
+   "Pichler, R.: Agile Product Management with Scrum (Addison-Wesley, 2010)"
   ],
   "io": {
    "lf": [
@@ -10505,8 +10520,8 @@ const M = [
   "em": "Vorher liefern Stories, Personas und Workshop die Zutaten. Danach übernehmen Sie die geschnittene Liste ins Backlog und planen Releases.",
   "qu": [
    "Patton, J.: User Story Mapping (O'Reilly, 2014)",
-   "Patton, J.: The New User Story Backlog is a Map (2008), agileproductdesign.com",
-   "Cohn, M.: User Stories Applied (2004)"
+   "Patton, J.: The New User Story Backlog is a Map (jpattonassociates.com, 2008)",
+   "Cohn, M.: User Stories Applied (Addison-Wesley, 2004)"
   ],
   "io": {
    "lf": [
@@ -10667,7 +10682,7 @@ const M = [
   "em": "Vorher klären Vision und Priorisierung die Richtung. Danach plant das Team im Sprint die Umsetzung kleinster Teile. Risiken sollten Sie in der Roadmap sichtbar machen.",
   "qu": [
    "Lombardo, C. T., McCarthy, B., Ryan, E., Connors, M.: Product Roadmaps Relaunched (O'Reilly, 2017)",
-   "Pichler, R.: Agile Product Management with Scrum (2010)",
+   "Pichler, R.: Agile Product Management with Scrum (Addison-Wesley, 2010)",
    "Cagan, M.: Inspired (Wiley, 2. Auflage 2018)"
   ],
   "io": {
@@ -10827,9 +10842,9 @@ const M = [
   "pr": "Drei Fragen strukturieren das Treffen: Warum ist der Sprint wertvoll (Sprintziel)? Was kann fertig werden (Auswahl)? Wie wird die Arbeit erledigt (Plan)? Wählen Sie so viel aus, wie das Team nach eigener Einschätzung schafft, nicht mehr. Das Sprintziel gibt Orientierung, wenn sich Details ändern.",
   "em": "Vorher steht ein verfeinertes Backlog mit geschätzten Stories. Danach arbeitet das Team im Sprint, und das Review am Ende prüft das Ergebnis.",
   "qu": [
-   "Schwaber, K., Sutherland, J.: The Scrum Guide (2020)",
+   "Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)",
    "Rubin, K.: Essential Scrum (Addison-Wesley, 2012)",
-   "Cohn, M.: Agile Estimating and Planning (2005)"
+   "Cohn, M.: Agile Estimating and Planning (Prentice Hall, 2005)"
   ],
   "io": {
    "lf": [
@@ -11293,7 +11308,7 @@ const M = [
   "pr": "Prüfende lesen vorab und notieren Befunde. Im Treffen werden Befunde gesammelt, nicht diskutiert, wie sie zu beheben sind. Bewerten Sie die Schwere und legen Sie Verantwortliche fest. Prüfen Sie Personen nicht, sondern das Dokument. Bei Mängeln folgt ein Nachreview.",
   "em": "Vorher müssen Akzeptanzkriterien oder ein Pflichtenheft vorliegen. Nachher fliessen Befunde in Änderungen, und die Definition of Done benennt, welche Reviews nötig sind. Prototypen sind eine Alternative, wenn Nutzer das Ergebnis erleben sollen.",
   "qu": [
-   "Fagan, M.: Design and code inspections to reduce errors in program development (1976), IBM Systems Journal 15(3)",
+   "Fagan, M.: Design and code inspections to reduce errors in program development (IBM Systems Journal 15(3), 1976)",
    "Gilb, T., Graham, D.: Software Inspection (Addison-Wesley, 1993)",
    "ISO/IEC 20246:2017 – Work product reviews"
   ],
@@ -11350,8 +11365,8 @@ const M = [
    ],
    [
     "dor-dod",
-    "ergaenzt",
-    "Done verlangt ein Review."
+    "vorher",
+    "Done liefert den Prüfmassstab."
    ],
    [
     "prototyping",
@@ -11443,7 +11458,7 @@ const M = [
   "pr": "Bauen Sie so wenig wie nötig, um die Frage zu beantworten. Lassen Sie Testpersonen Aufgaben lösen und beobachten Sie still, anstatt zu erklären. Notieren Sie, wo sie stocken. Fünf Personen decken die meisten Probleme auf. Machen Sie deutlich, dass der Prototyp getestet wird, nicht die Person.",
   "em": "Vorher helfen Personas bei der Auswahl der Testpersonen. Danach schreiben Sie User Stories mit den gelernten Details, und Aktivitätsdiagramme klären Abläufe dahinter.",
   "qu": [
-   "Rubin, J., Chisnell, D.: Handbook of Usability Testing, 2. Auflage (Wiley, 2008)",
+   "Rubin, J., Chisnell, D.: Handbook of Usability Testing (Wiley, 2. Auflage 2008)",
    "Nielsen, J.: Why You Only Need to Test with 5 Users (2000), nngroup.com",
    "IIBA: BABOK Guide, Version 3 (2015), Technik «Prototyping»"
   ],
@@ -11601,8 +11616,8 @@ const M = [
   "em": "Vorher brauchen Sie ein Pflichtenheft oder Stories mit eindeutigen IDs. Danach bildet die Matrix die Grundlage für die Änderungsbewertung und den Abnahmetest.",
   "qu": [
    "Gotel, O., Finkelstein, A.: An Analysis of the Requirements Traceability Problem (1994), ICRE",
-   "ISO/IEC/IEEE 29148:2018 – Requirements engineering",
-   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag)"
+   "ISO/IEC/IEEE 29148:2018, Requirements engineering",
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],
   "io": {
    "lf": [
@@ -11766,8 +11781,8 @@ const M = [
   "em": "Vorher braucht es ein freigegebenes Pflichtenheft und eine Traceability-Matrix. Im agilen Umfeld übernimmt die Pflege des Backlogs diese Aufgabe.",
   "qu": [
    "IIBA: BABOK Guide, Version 3 (2015), Wissensgebiet «Requirements Life Cycle Management»",
-   "Wiegers, K., Beatty, J.: Software Requirements, 3. Auflage (2013), Kapitel «Managing change»",
-   "ISO/IEC/IEEE 29148:2018 – Requirements engineering"
+   "Wiegers, K., Beatty, J.: Software Requirements (Microsoft Press, 3. Auflage 2013), Kapitel «Change happens»",
+   "ISO/IEC/IEEE 29148:2018, Requirements engineering"
   ],
   "io": {
    "lf": [
@@ -11811,13 +11826,13 @@ const M = [
   "li": [
    [
     "traceability",
-    "vorher",
+    "ergaenzt",
     "Auswirkungen zeigt die Matrix."
    ],
    [
     "pflichtenheft",
-    "ergaenzt",
-    "Verbindliche Basis."
+    "vorher",
+    "Die freigegebene Fassung ist die Basis."
    ],
    [
     "product-backlog",
@@ -12227,7 +12242,7 @@ const M = [
   "em": "Vorher sammeln Punkte oder Notizen die Eindrücke. Danach wählt Dot Voting die Themen aus, und das Backlog nimmt die Massnahmen auf. Retrospektiven gehören zu jedem Sprint.",
   "qu": [
    "Derby, E., Larsen, D.: Agile Retrospectives (Pragmatic Bookshelf, 2006)",
-   "Schwaber, K., Sutherland, J.: The Scrum Guide (2020)",
+   "Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)",
    "Kerth, N. L.: Project Retrospectives (Dorset House, 2001)"
   ],
   "io": {
@@ -12374,9 +12389,9 @@ const M = [
   "pr": "Die Vorbereitung entscheidet über die Wirkung. Geben Sie jeder Rolle eine Sicht: Test prüft Prüfbarkeit, Fachbereich Richtigkeit, Entwicklung Machbarkeit. Prüfen Sie kleine Abschnitte von etwa zehn Seiten. Ein Prüfprotokoll mit Zahl der Befunde zeigt, ob die Qualität steigt.",
   "em": "Vorher entsteht das Dokument, zum Beispiel SRS oder Pflichtenheft. Danach folgen Freigabe und Abnahme. Für agile Teams übernehmen Refinement und Review diese Rolle.",
   "qu": [
-   "Fagan, M.: Design and Code Inspections to Reduce Errors in Program Development, IBM Systems Journal 15 (1976)",
+   "Fagan, M.: Design and code inspections to reduce errors in program development (IBM Systems Journal 15(3), 1976)",
    "ISO/IEC/IEEE 29148:2018, Requirements engineering",
-   "Pohl, K.; Rupp, C.: Basiswissen Requirements Engineering (dpunkt, 5. Auflage 2021)"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],
   "io": {
    "lf": [
@@ -12517,9 +12532,9 @@ const M = [
   "pr": "Fragen Sie nach dem Warum hinter der Forderung: «Wozu brauchen Sie das?» Oft lässt sich ein Interesse mit einer dritten Lösung erfüllen. Wenn kein Konsens entsteht, entscheidet die dafür bestimmte Person, und die anderen tragen den Entscheid, weil er transparent begründet ist.",
   "em": "Vorher decken Review, Stakeholder-Analyse oder Zielmodell die Konflikte auf. Danach aktualisieren Sie Anforderungen und Zielmodell. Für Einigungen in der Gruppe eignet sich ein Workshop.",
   "qu": [
-   "Fisher, R.; Ury, W.; Patton, B.: Das Harvard-Konzept (Campus, 2013)",
+   "Fisher, R., Ury, W., Patton, B.: Das Harvard-Konzept (Campus, 2013)",
    "Glasl, F.: Konfliktmanagement (Haupt, 11. Auflage 2013)",
-   "Pohl, K.; Rupp, C.: Basiswissen Requirements Engineering (dpunkt, 5. Auflage 2021)"
+   "Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)"
   ],
   "io": {
    "lf": [
@@ -12846,8 +12861,8 @@ const M = [
   "pr": "",
   "em": "",
   "qu": [
-   "diagrams.net: Dokumentation (diagrams.net)",
-   "JGraph Ltd.: draw.io Handbuch (drawio.com)"
+   "draw.io Ltd: draw.io Dokumentation (drawio.com)",
+   "draw.io Ltd: draw.io Handbuch (drawio.com)"
   ],
   "io": null,
   "li": [],
@@ -12925,8 +12940,7 @@ const M = [
   "pr": "",
   "em": "",
   "qu": [
-   "PlantUML: Sprachreferenz (plantuml.com)",
-   "PlantUML: Sprachreferenzhandbuch (plantuml.com)"
+   "PlantUML: PlantUML Language Reference Guide (plantuml.com)"
   ],
   "io": null,
   "li": [],

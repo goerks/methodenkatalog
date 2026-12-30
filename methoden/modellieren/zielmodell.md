@@ -80,6 +80,7 @@ Vorher liefern Stakeholder-Analyse und Produktvision die Ziele. Danach folgen Im
 - danach: [[impact-mapping]] Wirkungen und Hebel werden konkret.
 - danach: [[user-stories]] Anforderungen führen auf Ziele zurück.
 - ergänzt: [[traceability]] Rückverfolgung zu den Zielen.
+- vorher: [[konfliktloesung]] Geklärte Konflikte ändern Ziele.
 
 ## Karte
 Teaser: Ziele von oben nach unten zerlegen, Konflikte zeigen und Anforderungen auf Ziele zurückführen.
@@ -95,4 +96,4 @@ Regeln: Ziele sind prüfbar formuliert | Wie nach unten, wozu nach oben | Konfli
 
 ## Quellen
 - van Lamsweerde, A.: Requirements Engineering: From System Goals to UML Models to Software Specifications (Wiley, 2009)
-- Pohl, K.; Rupp, C.: Basiswissen Requirements Engineering (dpunkt, 5. Auflage 2021)
+- Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)

@@ -95,6 +95,6 @@ Regeln: Liste regelmässig aktualisieren | Einfluss und Interesse getrennt bewer
 - Bei Meilensteinen aktualisieren
 
 ## Quellen
-- Mendelow, A.: Environmental Scanning – The Impact of the Stakeholder Concept (1981)
+- Mendelow, A.: Environmental Scanning – The Impact of the Stakeholder Concept (ICIS, 1981)
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Stakeholder List, Map, or Personas»
-- Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag)
+- Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)

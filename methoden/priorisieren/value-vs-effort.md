@@ -81,6 +81,7 @@ Vorher sammelt das Backlog die Kandidaten, Story Points liefern den Aufwand. Dan
 - danach: [[roadmap]] Schwerpunkte fliessen in die Roadmap.
 - alternative: [[rice]] Rechnet mit Zahlen.
 - alternative: [[moscow]] Keine Matrix, dafür Kategorien.
+- danach: [[mvp-poc]] Die lohnendste Idee wird erprobt.
 
 ## Karte
 Teaser: Ideen nach Wert und Aufwand in vier Felder legen: schnelle Gewinne zuerst, Zeitfresser streichen.
@@ -95,5 +96,5 @@ Regeln: Relativ schätzen | Fachbereich: Wert, Team: Aufwand | Alle Karten bekom
 - Reihenfolge festlegen
 
 ## Quellen
-- Gothelf, J.; Seiden, J.: Lean UX (O'Reilly, 3. Auflage 2021)
+- Gothelf, J., Seiden, J.: Lean UX (O'Reilly, 3. Auflage 2021)
 - Atlassian: Prioritization frameworks (atlassian.com)

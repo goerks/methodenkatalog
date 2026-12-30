@@ -78,7 +78,7 @@ Vorher müssen Use Cases, Qualitätsanforderungen und Kontext vorliegen. Danach 
 ## Verknüpfungen
 - vorher: [[use-cases]] Funktionale Anforderungen als Use Cases.
 - vorher: [[nfr]] Qualitätsanforderungen als eigenes Kapitel.
-- ergaenzt: [[kontextdiagramm]] Systemkontext als Diagramm einbinden.
+- vorher: [[kontextdiagramm]] Systemkontext als Diagramm einbinden.
 - ergaenzt: [[traceability]] Rückverfolgbarkeit der IDs sicherstellen.
 - danach: [[change-management]] Änderungen kontrolliert abwickeln.
 - alternative: [[product-backlog]] Agile Teams ersetzen das Dokument durch ein lebendes Backlog.
@@ -95,6 +95,6 @@ Besser nicht: Ziele unklar, schnelles Lernen: agil
 - Änderungen geregelt führen
 
 ## Quellen
-- ISO/IEC/IEEE 29148:2018 – Requirements engineering
-- Rupp, C.: Requirements-Engineering und -Management (Hanser)
-- DIN 69901-5: Projektmanagement (Begriffe Lastenheft und Pflichtenheft)
+- ISO/IEC/IEEE 29148:2018, Requirements engineering
+- Rupp, C.: Requirements-Engineering und -Management (Hanser, 6. Auflage 2014)
+- DIN 69901-5:2009-01, Projektmanagement (Begriffe Lastenheft und Pflichtenheft)

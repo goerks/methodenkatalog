@@ -78,7 +78,7 @@ Vorher müssen Stories verstanden und annähernd gleich gross sein, etwa nach St
 
 ## Verknüpfungen
 - vorher: [[user-stories]] Geschätzt werden Stories.
-- ergaenzt: [[story-points]] Das Ergebnis sind Story Points.
+- danach: [[story-points]] Das Ergebnis sind Story Points.
 - ergaenzt: [[refinement]] Findet oft im Refinement statt.
 - danach: [[product-backlog]] Schätzung im Backlog festhalten.
 
@@ -96,4 +96,4 @@ Besser nicht: Stories sind unklar: erst klären
 ## Quellen
 - Grenning, J.: Planning Poker or How to Avoid Analysis Paralysis while Release Planning (2002)
 - Cohn, M.: Agile Estimating and Planning (Prentice Hall, 2005)
-- Schwaber, K., Sutherland, J.: The Scrum Guide (2020)
+- Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)

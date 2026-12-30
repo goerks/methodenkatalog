@@ -96,6 +96,6 @@ Regeln: Mit echten Nutzern sprechen | Viele Ideen vor der Wahl | Früh und güns
 - Mit Nutzern testen
 
 ## Quellen
-- Plattner, H.; Meinel, C.; Leifer, L.: Design Thinking Research (Springer, 2012)
+- Plattner, H., Meinel, C., Leifer, L.: Design Thinking Research (Springer, 2012)
 - IDEO.org: The Field Guide to Human-Centered Design (2015)
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Design Thinking»

@@ -25,3 +25,10 @@ Stand 2026-11-09. Reihenfolge ungefähr chronologisch.
 ## Inhalt
 - 82 Methoden, 10 Werkzeuge. Zuletzt neu (2026-11-02): Gap-Analyse, Root-Cause-Analyse, Prozessanalyse, Design Thinking, Lean Canvas, Klassendiagramm, Zielmodell, Capability Map, Feature Tree (statt «Stakeholder-Map», die es schon gibt), Wireframes, Gherkin/BDD, Anforderungsschablonen, SRS, Wert-Aufwand-Matrix, Cost of Delay, Anforderungsreview, Konfliktlösung, MVP/PoC; Werkzeuge Azure DevOps und Balsamiq. Werkzeuge bewusst klein halten.
 - Kartensets: Workshop-Koffer, Backlog aufbauen, Schätzen und Planen, Spezifikation klassisch, Prozesse verstehen.
+
+## Schaufenster mit Vergleich (2026-12-30, Zweig `claude/schaufenster`)
+Von Michael gewählt nach drei Runden mit sechs Varianten. Verworfen: Phasenregister, Werkbank, Es klemmt, Ein Fall, Pistenplan (eignet sich als Plakat).
+- **Ersetzt frühere Entscheide:** Startseite ist die Wand mit Beispielen statt der Wissenslandkarte. Auf der Webseite gilt Kobaltblau, Weiss und Orange statt «Linie und Schatten». Kein dunkles Thema.
+- **Ein Fall für alle:** Jede Methode zeigt ihr ausgefülltes Ergebnis am erfundenen Skiverleih Arvenboden. Die Tourenplanung bleibt vorerst auf den Factsheets und im Feld «Beispiel».
+- **Verknüpfungen tragen eine Aussage:** 49 Platzhalter sind durch Begründungen ersetzt, 24 Paare haben einen Entscheidungssatz.
+- **Unverändert:** Karten und Factsheets im Druck, Kartennummern, Phasenfarben, Grafikstil «Dezent».

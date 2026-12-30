@@ -70,16 +70,27 @@ const icon = (form, ph, size) => { const s = size || 16, c = s / 2; return `<svg
 const chip = (id, big) => { const m = BY[id]; return `<button class="chip${big ? ' big' : ''}" ${cc(m)} data-m="${id}">${icon(m.f, phk(m))}${esc(plain(m.n))}</button>`; };
 
 // Filter, gemeinsam für Karte und Liste
-const F = {q: '', cat: new Set(), ph: new Set(), form: new Set(), mode: 'alle'};
+const F = {q: '', cat: new Set(), ph: new Set(), form: new Set(), zeit: new Set(), mode: 'alle'};
+// Dauer aus dem freien Feld «aufwand» in drei Stufen. Laufendes, Tage und Wochen zählen als länger.
+const ZEIT = {kurz: 'Bis 1 Stunde', halb: 'Bis halber Tag', lang: 'Länger oder laufend'};
+function zeit(m) {
+  const s = (m.aufwand || '').toLowerCase().split(', vorbereitung')[0];
+  if (/tag|woche|laufend/.test(s)) return 'lang';
+  const x = [...s.matchAll(/(\d+(?:,\d+)?)\s*(min|stunde)?/g)], last = x[x.length - 1];
+  if (!last) return 'lang';
+  const h = Number(last[1].replace(',', '.')) / (last[2] === 'min' ? 60 : 1);
+  return h <= 1 ? 'kurz' : h <= 4 ? 'halb' : 'lang';
+}
 function pass(m) {
   if (F.q && !SR.has(m.id)) return false;
   if (F.cat.size && !F.cat.has(m.c)) return false;
   if (F.ph.size && !F.ph.has(phk(m))) return false;
   if (F.form.size && !F.form.has(m.f)) return false;
+  if (F.zeit.size && (isTool(m) || !F.zeit.has(zeit(m)))) return false;
   if (F.mode !== 'alle' && m.m !== F.mode && m.m !== 'beide') return false;
   return true;
 }
-const filtered = () => F.q || F.cat.size || F.ph.size || F.form.size || F.mode !== 'alle';
+const filtered = () => F.q || F.cat.size || F.ph.size || F.form.size || F.zeit.size || F.mode !== 'alle';
 
 // Lernpfade
 const PFADE = [
@@ -88,7 +99,10 @@ const PFADE = [
   {n:'Klassisch spezifizieren', d:'Vom Kontext zum abgenommenen Pflichtenheft.', s:['kontextdiagramm','use-cases','aktivitaetsdiagramm','nfr','pflichtenheft','review','change-management']},
   {n:'Prozesse verstehen', d:'Von der Beobachtung zu Regeln und Tests.', s:['beobachtung','event-storming','aktivitaetsdiagramm','bpmn','geschaeftsregeln','akzeptanzkriterien']}
 ];
-const START = [['Anforderungen sammeln','workshop'],['Anforderungen aufschreiben','user-stories'],['Ablauf zeichnen','aktivitaetsdiagramm'],['Prioritäten setzen','moscow'],['Aufwand schätzen','planning-poker'],['Backlog aufbauen','story-mapping']];
+const PZ = {
+  verstehen: 'Kontext, Ziele und Beteiligte klären', ermitteln: 'Bedarf bei Menschen und in Unterlagen erheben', spezifizieren: 'Anforderungen festhalten und modellieren',
+  bewerten: 'Priorisieren und Aufwand schätzen', planen: 'Backlog, Releases und Sprints ordnen', absichern: 'Prüfen, testen und Änderungen steuern'
+};
 
 // Volltextsuche: alle Wörter müssen vorkommen (UND), Umlaute und Gross-/Kleinschreibung egal, gewichtet nach Feld
 const fold = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 's');
@@ -98,6 +112,7 @@ const FIELDS = [
   ['Wann sinnvoll', 2, m => m.wa.join(' ')], ['Wann besser nicht', 2, m => m.wn.join(' ')], ['Vorbereitung', 2, m => m.vb.join(' ')],
   ['In der Praxis', 1.5, m => m.pr], ['Empfehlung', 1.5, m => m.em], ['Beispiel', 1.5, m => m.bsp ? m.bsp.t + ' ' + m.bsp.x : ''],
   ['Eingaben und Ergebnisse', 1.5, m => m.io ? [...m.io.in, ...m.io.out].map(x => x.t).concat(m.io.lf, m.io.ko).join(' ') : ''],
+  ['Am Skiverleih', 1.5, m => m.sb ? JSON.stringify(m.sb).replace(/[\[\]"{}!]/g, ' ') : ''],
   ['Quellen', 1, m => m.qu.join(' ')]
 ];
 const SIDX = M.map(m => ({m, f: FIELDS.map(([n, w, g]) => { const t = g(m); return {n, w, t, l: fold(t)}; })}));

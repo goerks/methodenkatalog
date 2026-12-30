@@ -1,0 +1,9 @@
+# Render Blueprint: statische Seite, Vorschau je Pull Request. Anleitung: README, Abschnitt «Render».
+services:
+  - type: web
+    name: methodenkatalog
+    runtime: static
+    buildCommand: node tools/build.mjs && node tools/dist.mjs
+    staticPublishPath: ./dist
+    previews:
+      generation: automatic

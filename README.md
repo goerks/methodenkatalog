@@ -10,7 +10,8 @@ Statische Webseite für Requirements Engineering und Business Analyse (klassisch
 - `methoden/<kategorie>/<id>.md` eine Datei pro Methode (hier wird gearbeitet)
 - `tools/build.mjs` liest die Methoden, prüft sie und erzeugt `data/catalog.js`
 - `data/catalog.js` erzeugt, nicht von Hand bearbeiten
-- `js/app.js` Ansichten (Kategorien, Phasen-Landkarte, Alle Methoden) und Methodenseite
+- `js/app.js` Ansichten (Beispiele, Vergleichen, Landkarte, Karten drucken) und Artikel
+- `js/schaustueck.js` zeichnet die ausgefüllten Beispiele, `methoden/vergleiche.json` enthält die Entscheidungssätze
 - `js/visuals.js` kleine Grafiken zu einzelnen Methoden (Feld `grafik`)
 - `css/style.css` Design mit hellem und dunklem Thema
 
@@ -92,3 +93,41 @@ Alternativ ohne Workflow: Source «Deploy from a branch», Branch `main`, Ordner
 
 - 82 Methoden, 10 Werkzeuge, 92 Karten. Grafikstil «Dezent», Design «Linie und Schatten», Canvas-Grafiken mit benannten Teilbereichen, Factsheet je Methode (A4), Responsive-Skala.
 - Prüfwerkzeuge in `tools/test/`, Vorschau-Build `tools/preview.py`, Dokumentation der Zusammenarbeit in `docs/`.
+
+## Stand 0.6: Schaufenster
+
+- **Beispiele** ist die Startseite: Die Wand zeigt ausgefüllte Ergebnisse, gefiltert nach Art des Ergebnisses, Phase und Zeit. Zuerst erscheinen zwölf, der Rest auf Knopfdruck oder über die Suche.
+- **Artikel** beginnen mit dem Schaustück, dann folgen Ablauf, Vergleich, Ergebnisse davor und danach. Alles Weitere steht aufklappbar unter «Mehr dazu».
+- **Vergleichen** stellt zwei Methoden nebeneinander (`#vergleich-moscow--wsjf`). `methoden/vergleiche.json` enthält die Paare mit Entscheidungssatz: `{"a": "id", "b": "id", "satz": "…"}`.
+- Alte Adressen und die QR-Codes der gedruckten Karten gelten weiter. Kein dunkles Thema mehr.
+
+### Abschnitt «Schaustück» (Pflicht für Methoden)
+Alle Beispiele spielen im selben erfundenen Skiverleih. Der Abschnitt steht vor «Quellen»:
+
+```markdown
+## Schaustück
+Lage: Zwölf Wochen bis zum Saisonstart.
+Form: felder
+Gelungen weil: Das Bezahlen liegt draussen, weil Gäste ohnehin zur Bindungsprüfung kommen müssen.
+
+- Must :: Reservieren, Grössen, Rüstliste
+- Won’t :: Online bezahlen, diese Saison
+```
+
+| Form | Schreibweise |
+| --- | --- |
+| `liste`, `ablauf`, `bildschirm` | `- Zeile` (Ablauf: `?` für eine Entscheidung) |
+| `felder`, `gespraech` | `- Feld :: Text` |
+| `tabelle` | Markdown-Tabelle |
+| `vierfelder`, `baum` | `- Titel`, darunter eingerückt `  - Punkt` (Baum zuerst `Wurzel: …`) |
+| `balken` | `- Name :: Wert 0 bis 100 :: Beschriftung` |
+| `sequenz` | `Beteiligte: A \| B`, dann `- A > B :: Nachricht` |
+| `stern` | `Mitte: …`, dann `- Name :: Text` |
+| `klassen` | `- Name :: Feld \| Feld`, dann `Beziehung: …` |
+| `zustaende` | `- von > nach :: Ereignis` |
+| `code` | Block zwischen ``` |
+
+Ein `!` am Anfang eines Textes hebt ihn hervor.
+
+### Render
+`render.yaml` beschreibt die Seite als statischen Dienst mit Vorschau je Pull Request. Einmalig in Render: New, Blueprint, dieses Repo wählen. `node tools/dist.mjs` stellt die Webseite im Ordner `dist/` zusammen.

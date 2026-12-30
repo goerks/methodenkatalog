@@ -6,6 +6,6 @@ const URL = 'file://' + path.resolve(__dirname, '../../index.html'); const tag =
   const b = await chromium.launch();
   for (const [k, [w, h]] of Object.entries({m: [390, 844], t: [820, 1100], d: [1440, 900]})) {
     const p = await b.newPage({viewport: {width: w, height: h}});
-    for (const [n, hash] of [['start', ''], ['methode', '#' + id], ['kategorien', '#kategorien'], ['karten', '#karten']]) { await p.goto(URL + hash); await p.waitForTimeout(500); await p.screenshot({path: `${tag}-${k}-${n}.png`, fullPage: true}); }
+    for (const [n, hash] of [['start', ''], ['methode', '#' + id], ['vergleich', '#vergleich'], ['landkarte', '#karte'], ['karten', '#karten']]) { await p.goto(URL + hash); await p.waitForTimeout(500); await p.screenshot({path: `${tag}-${k}-${n}.png`, fullPage: true}); }
   } await b.close();
 })();

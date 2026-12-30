@@ -162,3 +162,8 @@ ul.ck li::before{content:"✓";color:var(--c);font-weight:700}
 .fsheet h2{border-bottom:0}.fsheet h2::after{content:"";display:block;width:8mm;height:.8mm;background:var(--cc);margin-top:.8mm}
 .fsheet .ex{border:.3mm solid #C9D1DE;border-left:.3mm solid #C9D1DE;box-shadow:.8mm .8mm 0 #D3D8E1;background:#fff}
 .kchk{right:-8px!important;top:-8px!important}
+
+/* Factsheet unabhängig von der Webseite: diese Werte kamen früher aus style.css und gehören zum Druckbild */
+.fsheet h1{letter-spacing:normal}.fsheet .meta{margin-top:10px}.fsheet .meta b{font-weight:600}.fsheet .src{display:grid;gap:5px}.fsheet .lead{max-width:62ch;line-height:1.5}
+/* Druckbogen und Karten unabhängig von Schrift und Farbe der Webseite */
+.pg,.kcard,.fsheet{--ink:#142033}.pg{color:#142033;font-family:'Source Sans 3','Segoe UI',system-ui,sans-serif;line-height:1.55}

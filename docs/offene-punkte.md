@@ -11,7 +11,10 @@ Stand 2026-12-29.
 - Weitere strukturierte Grafiken prüfen: Lean Canvas ist neu, Stakeholder Map, Impact Mapping, User Story Map, Persona auf benannte Teilbereiche kontrollieren.
 
 ## Darstellung
-- **Neue Webseite** («Schaufenster» mit Vergleich) entsteht auf dem Zweig `claude/schaufenster`. Der erste Entwurf vom 29.12.2026 (Zweig `schicht/2026-12-29`) ist verworfen.
+- **Schaustücke gegenlesen:** 82 Beispiele, 24 Entscheidungssätze und 49 Begründungen sind Entwürfe. Michael liest in Etappen zu etwa 15, danach Übernahme auf `main` (Zweig `claude/schaufenster`).
+- **Zwei Beispielwelten:** Webseite zeigt den Skiverleih, die Factsheets noch die Tourenplanung. Entscheiden, ob der Druck nachzieht.
+- **Pistenplan als Plakat** für Schulungen, eigener Auftrag.
+- Der erste Entwurf der Webseite vom 29.12.2026 (Zweig `schicht/2026-12-29`) ist verworfen.
 - Wissenslandkarte auf dem Handy: Beschriftungen nur etwa 9 px, weil die Karte eingepasst wird; Idee: Beschriftung erst beim Antippen.
 - BMC und Lean Canvas auf der gedruckten Karte klein; Probedruck auf Papier steht aus (macht Michael).
 - Echter Duplex-Testdruck nach den letzten Änderungen steht aus (Michael).

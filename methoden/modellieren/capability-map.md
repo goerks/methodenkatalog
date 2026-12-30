@@ -93,6 +93,19 @@ Regeln: Fähigkeit, nicht Abteilung | Jede Fähigkeit nur einmal | Höchstens dr
 - Reife und Wichtigkeit
 - Lücken markieren
 
+## Schaustück
+Lage: Was muss der Verleih können, egal mit welchem System?
+Form: tabelle
+Gelungen weil: Schwach und wichtig trifft genau einmal zu. Dorthin geht das Geld.
+
+| Fähigkeit | Reife | Wichtig |
+| --- | --- | --- |
+| Material beschaffen | gut | mittel |
+| Material rüsten | gut | hoch |
+| Nachfrage kennen | !fehlt | !hoch |
+| Ausgeben | mittel | hoch |
+| Abrechnen | gut | tief |
+
 ## Quellen
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Business Capability Analysis»
 - Open Group: TOGAF Standard, Version 10 (2022), Business Capabilities

@@ -82,7 +82,7 @@ Vorher sammelt das Refinement die Stories. Danach schreiben Sie die Beispiele al
 - danach: [[akzeptanzkriterien]] Die Beispiele werden zu Akzeptanzkriterien.
 - alternative: [[story-splitting]] Zu grosse Stories werden zuerst geteilt.
 - ergaenzt: [[geschaeftsregeln]] Die Regeln lassen sich in einem Regelkatalog sammeln.
-- danach: [[gherkin-bdd]] Danach folgt «Gherkin und BDD».
+- danach: [[gherkin-bdd]] Die Beispiele werden zu ausführbaren Szenarien.
 ## Karte
 Teaser: 25 Minuten, vier Kartenfarben: Story, Regeln, Beispiele, Fragen. Zeigt, ob eine Story bereit ist.
 Gut wenn: Im Refinement vor dem Sprint | Regeln einer Story sind unklar | Beispiele statt Prosa-Kriterien
@@ -94,6 +94,17 @@ Regeln: Höchstens 25 Minuten je Story | Beispiele sind konkret | Viele Fragen: 
 - Beispiele je Regel notieren
 - Offene Fragen festhalten
 - Bereit, klären oder teilen
+
+## Schaustück
+Lage: 25 Minuten zur Absage-Regel.
+Form: felder
+Gelungen weil: Die Sturmfrage fällt vor dem Programmieren und nicht am ersten Sturmtag.
+
+- Story :: Reservation absagen
+- Regel :: Bis 18 Uhr am Vortag kostenlos
+- Beispiel :: Absage Freitag 17:55: kostenlos
+- Beispiel :: Absage Freitag 18:05: halber Preis
+- !Frage :: Was gilt, wenn die Bahn wegen Sturm schliesst?
 
 ## Quellen
 - Wynne, M.: Introducing Example Mapping (Cucumber Blog, 2015)

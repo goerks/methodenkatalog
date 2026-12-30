@@ -81,8 +81,8 @@ Vorher klären Sie Beteiligte und, wenn nötig, die Lage mit einer SWOT-Analyse.
 - vorher: [[workshop]] Im Workshop gemeinsam füllen.
 - danach: [[produktvision]] Das Modell schärft die Vision.
 - danach: [[impact-mapping]] Ziele des Modells in eine Impact Map überführen.
-- alternative: [[lean-canvas]] Alternative: «Lean Canvas».
-- alternative: [[capability-map]] Alternative: «Capability Map».
+- alternative: [[lean-canvas]] Das Lean Canvas passt, wenn noch alles Annahme ist.
+- alternative: [[capability-map]] Die Capability Map zeigt, was man können muss, nicht womit man verdient.
 ## Karte
 Teaser: Neun Bausteine: wie eine Organisation Wert schafft, liefert und einnimmt.
 Gut wenn: Geschäftlicher Zusammenhang ist unklar | Neue Produkte oder Geschäftsfelder | Gemeinsames Bild für Fachbereich und Technik
@@ -93,6 +93,21 @@ Besser nicht: Interne Systeme ohne Erlösmodell
 - Einnahmen und Kosten
 - Ressourcen, Aktivitäten, Partner
 - Ist und Ziel vergleichen
+
+## Schaustück
+Lage: Wovon lebt der Verleih, wenn man online reserviert?
+Form: felder
+Gelungen weil: Der Engpass wird sichtbar: Nicht die Webseite, sondern das Rüsten am Vorabend.
+
+- Kundinnen und Kunden :: Familien, Skischule
+- Nutzen :: Um neun auf der Piste
+- Kanäle :: Webseite, Hotels
+- Beziehung :: Grössen bleiben gespeichert
+- Einnahmen :: Miete, Versicherung
+- Schlüssel :: 1200 Paar Ski, Werkstatt
+- Tätigkeiten :: Rüsten, Ausgeben
+- Partner :: Skischule, Hotels
+- Kosten :: Ersatz, Löhne, Unterhalt
 
 ## Quellen
 - Osterwalder, A., Pigneur, Y.: Business Model Generation (Wiley, 2010)

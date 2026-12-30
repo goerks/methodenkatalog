@@ -94,6 +94,15 @@ Besser nicht: Fragen noch unklar: erst Interviews
 - Verschicken, Rücklauf verfolgen
 - Auswerten, Verzerrung prüfen
 
+## Schaustück
+Lage: 120 Gäste antworten an der Rückgabe.
+Form: balken
+Gelungen weil: Die kleine Zahl ist die wichtige: Ohne Messhilfe scheitert das Profil.
+
+- Würde am Vorabend reservieren :: 78 :: 78 %
+- Kennt die eigene Schuhgrösse in cm :: 31 :: 31 %
+- Würde online bezahlen :: 54 :: 54 %
+
 ## Quellen
 - Dillman, D., Smyth, J., Christian, L.: Internet, Phone, Mail, and Mixed-Mode Surveys (Wiley, 2014)
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Survey or Questionnaire»

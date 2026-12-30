@@ -90,6 +90,19 @@ Regeln: Klassennamen aus der Fachsprache | Kardinalität an jeder Beziehung | Ei
 - Vererbung prüfen
 - Mit Fachbereich lesen
 
+## Schaustück
+Lage: Die Struktur für das Team, das programmiert.
+Form: klassen
+Gelungen weil: Der Zustand sitzt beim Material. Ski und Schuh erben ihn beide.
+
+- Reservation :: datum | bestaetigen() | absagen()
+- Position :: person | satz
+- Material :: nummer | zustand
+- Ski :: laenge
+- Schuh :: laengeCm
+Beziehung: Reservation besteht aus Positionen.
+Beziehung: Ski und Schuh sind Material.
+
 ## Quellen
 - OMG: Unified Modeling Language (UML), Version 2.5.1 (2017)
 - Rupp, C., Queins, S.: UML 2 glasklar (Hanser, 4. Auflage 2012)

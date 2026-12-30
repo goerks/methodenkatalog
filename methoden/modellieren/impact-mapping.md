@@ -81,7 +81,7 @@ Vorher sollten Vision oder Geschäftsmodell vorliegen. Danach entwickeln Sie aus
 - ergaenzt: [[stakeholder]] Akteure der Map sind Stakeholder.
 - danach: [[user-stories]] Lieferobjekte werden zu User Stories.
 - alternative: [[story-mapping]] Story Map ordnet Stories, Impact Map begründet sie.
-- vorher: [[zielmodell]] Davor liegt «Zielmodell».
+- vorher: [[zielmodell]] Das oberste Ziel steht am Anfang der Karte.
 ## Karte
 Teaser: Ziel, Akteure, Wirkungen, Lieferungen: Funktionen mit Nutzen verbinden.
 Gut wenn: Wunschliste ohne erkennbares Ziel | Start einer agilen Entwicklung | Wenn Stakeholder verschiedene Ziele verfolgen
@@ -92,6 +92,20 @@ Besser nicht: Das Ziel darf nicht diskutiert werden
 - Wie ändert sich ihr Verhalten?
 - Was liefern wir dafür?
 - Wirksamste Pfade wählen
+
+## Schaustück
+Lage: Vom Ziel rückwärts zu den Funktionen.
+Form: baum
+Gelungen weil: Jede Funktion hängt an einem Verhalten. Was nirgends hängt, wird nicht gebaut.
+
+Wurzel: Samstags höchstens 15 Minuten warten
+- Gäste messen zu Hause
+  - Grössen speichern
+  - Messhilfe mit Bild
+- Gäste kommen verteilt
+  - Zeitfenster wählen
+- Werkstatt rüstet am Vorabend
+  - Liste für 17 Uhr
 
 ## Quellen
 - Adzic, G.: Impact Mapping (Provoking Thoughts, 2012)

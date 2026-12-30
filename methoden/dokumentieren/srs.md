@@ -97,6 +97,18 @@ Regeln: Jede Anforderung nummeriert | Jede Anforderung prüfbar | Änderungen nu
 - Qualität und Grenzen
 - Prüfen und freigeben
 
+## Schaustück
+Lage: Das Dokument, auf das sich alle beziehen.
+Form: liste
+Gelungen weil: Kapitel 6 erspart die Diskussion im November.
+
+- 1 Zweck: Wartezeit am Samstag unter 15 Minuten
+- 2 Umfang: Reservation und Rüstliste, ohne Kasse
+- 3 Begriffe: siehe Glossar
+- 4 Funktionen: F-01 bis F-23
+- 5 Qualität: Q-01 bis Q-08
+- !6 Ausdrücklich nicht enthalten: Verkauf, Hotel-Lieferung
+
 ## Quellen
 - ISO/IEC/IEEE 29148:2018, Requirements engineering
 - IEEE 830-1998, Recommended Practice for Software Requirements Specifications

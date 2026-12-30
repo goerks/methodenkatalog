@@ -91,6 +91,18 @@ Besser nicht: Zahlen sind nur geraten: erst messen
 - Konflikte gewichten
 - Annahmen notieren
 
+## Schaustück
+Lage: «Es muss halt schnell sein.» Daraus wird eine Zahl.
+Form: tabelle
+Gelungen weil: Die Rüstliste ohne Internet rettet den Betrieb, nicht die Ladezeit.
+
+| Merkmal | Anforderung | Messen |
+| --- | --- | --- |
+| Leistung | Reservation laden in 1 Sekunde, 95 % der Fälle | Samstag 08:30 |
+| Verfügbarkeit | !Rüstliste auch ohne Internet | Stecker ziehen |
+| Bedienung | Reservieren mit Handschuhen möglich | Test an der Talstation |
+| Datenschutz | Gewicht nach der Saison löschen | Stichprobe im Mai |
+
 ## Quellen
 - ISO/IEC 25010:2011, System and software quality models
 - Gilb, T.: Competitive Engineering (Elsevier, 2005), Technik «Planguage»

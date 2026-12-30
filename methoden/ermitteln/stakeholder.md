@@ -79,9 +79,9 @@ Vorher ist ein Kontextdiagramm nützlich, weil es externe Parteien sichtbar mach
 - danach: [[interview]] Schlüsselpersonen einzeln befragen.
 - danach: [[workshop]] Teilnehmer für Workshops auswählen.
 - danach: [[persona]] Nutzergruppen zu Personas verdichten.
-- danach: [[design-thinking]] Danach folgt «Design Thinking».
-- danach: [[zielmodell]] Danach folgt «Zielmodell».
-- danach: [[capability-map]] Danach folgt «Capability Map».
+- danach: [[design-thinking]] Die Liste zeigt, mit wem man zuerst spricht.
+- danach: [[zielmodell]] Jede Gruppe bringt eigene Ziele ein.
+- danach: [[capability-map]] Die Fachverantwortlichen beurteilen die Reife.
 ## Karte
 Teaser: Wer ist betroffen, wer entscheidet, wer kann blockieren? Einfluss und Interesse sichtbar machen.
 Gut wenn: Ganz am Anfang, vor der Erhebung | Viele Bereiche oder externe Parteien | Bei Konflikten über Ziele oder Prioritäten
@@ -93,6 +93,19 @@ Regeln: Liste regelmässig aktualisieren | Einfluss und Interesse getrennt bewer
 - Einbindung je Gruppe festlegen
 - Vertraulich dokumentieren
 - Bei Meilensteinen aktualisieren
+
+## Schaustück
+Lage: Rita, die Inhaberin, will online reservieren lassen. Wen betrifft das?
+Form: tabelle
+Gelungen weil: Die Werkstatt fehlte auf jeder Liste. Ohne sie sind reservierte Ski nicht eingestellt.
+
+| Wer | Einfluss | Will | Einbinden |
+| --- | --- | --- | --- |
+| Rita, Inhaberin | hoch | kürzere Schlange | wöchentlich entscheiden |
+| Beni, Schalter | mittel | weniger Hektik | jede Demo |
+| Nadja, Werkstatt | !hoch | Ski am Vorabend bereit | !bisher vergessen |
+| Skischule | mittel | Gruppen vor neun | einmal im Monat |
+| Gäste | tief | schnell auf die Piste | Tests am Samstag |
 
 ## Quellen
 - Mendelow, A.: Environmental Scanning – The Impact of the Stakeholder Concept (ICIS, 1981)

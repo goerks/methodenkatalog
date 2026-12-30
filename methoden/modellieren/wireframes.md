@@ -94,6 +94,18 @@ Regeln: Erst Struktur, dann Gestaltung | Echte Inhalte statt Platzhalter | Skizz
 - Mit Nutzern durchspielen
 - Rückmeldung einarbeiten
 
+## Schaustück
+Lage: Reservieren am Handy, grau in grau.
+Form: bildschirm
+Gelungen weil: Ohne Farben und Bilder spricht man über Reihenfolge und Inhalt statt über Blautöne.
+
+- Samstag, 14. Dezember
+- #Mia, 128 cm, Schuh 21
+- #Leo, 141 cm, Schuh 23
+- + Person hinzufügen
+- Abholen: 08:00  08:15  [08:30]
+- [Reservieren]
+
 ## Quellen
 - Garrett, J. J.: The Elements of User Experience (New Riders, 2. Auflage 2010)
 - Krug, S.: Don't Make Me Think (New Riders, 3. Auflage 2014)

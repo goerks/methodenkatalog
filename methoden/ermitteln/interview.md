@@ -81,9 +81,9 @@ Vorher sollten Sie wissen, wer die Beteiligten sind und wen Sie zuerst sprechen 
 - alternative: [[workshop]] Bei vielen Beteiligten und Konflikten ist ein Workshop effizienter.
 - danach: [[persona]] Aus mehreren Interviews lassen sich Personas verdichten.
 - danach: [[user-stories]] Erkenntnisse werden als User Stories festgehalten.
-- danach: [[prozessanalyse]] Danach folgt «Prozessanalyse (Ist-Aufnahme)».
-- vorher: [[lean-canvas]] Davor liegt «Lean Canvas».
-- danach: [[feature-tree]] Danach folgt «Feature Tree».
+- danach: [[prozessanalyse]] Die Aussagen werden am echten Ablauf gemessen.
+- vorher: [[lean-canvas]] Die riskantesten Annahmen liefern die Fragen.
+- danach: [[feature-tree]] Genannte Bedürfnisse werden zu Ästen im Baum.
 ## Karte
 Teaser: Gespräch mit einer Person: was sie braucht, tut und stört.
 Gut wenn: Der Bereich ist neu, Hintergrund fehlt | Heikle Themen, die nicht in die Gruppe gehören | Mit Schlüsselpersonen, die in Gruppen schweigen
@@ -94,6 +94,16 @@ Besser nicht: Viele gleiche Fragen: besser Fragebogen
 - Zu zweit: fragen und mitschreiben
 - Notizen gleich ergänzen
 - Protokoll bestätigen lassen
+
+## Schaustück
+Lage: Du fragst Beni nicht nach Wünschen, sondern nach dem letzten Samstag.
+Form: gespraech
+Gelungen weil: Eine Geschichte mit Zeit, Ort und Folge. Daraus wird eine Anforderung.
+
+- Du :: Wann ist es das letzte Mal schiefgegangen?
+- Beni :: Letzten Samstag. Eine Mutter ging ohne Ski, der Kurs hatte schon begonnen.
+- Du :: Was hast du da gerade gemacht?
+- Beni :: !Einen Mietzettel vom Vorjahr gesucht. Zehn Minuten.
 
 ## Quellen
 - Wiegers, K., Beatty, J.: Software Requirements (Microsoft Press, 3. Auflage 2013), Kapitel zu Interviews

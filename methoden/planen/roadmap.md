@@ -82,7 +82,7 @@ Vorher klären Vision und Priorisierung die Richtung. Danach plant das Team im S
 - ergaenzt: [[story-mapping]] Releases der Story Map.
 - danach: [[sprint-planning]] Etappen werden in Sprints umgesetzt.
 - ergaenzt: [[risikoanalyse]] Risiken beeinflussen die Reihenfolge.
-- vorher: [[capability-map]] Davor liegt «Capability Map».
+- vorher: [[capability-map]] Schwache, wichtige Fähigkeiten setzen die Etappen.
 ## Karte
 Teaser: Grobe Etappen und Ziele über die Zeit: Orientierung, kein Terminversprechen.
 Gut wenn: Management braucht Orientierung | Mehrere Teams abstimmen | Wenn die Vision in Etappen gehört
@@ -93,6 +93,17 @@ Besser nicht: Sie wird als Terminversprechen gelesen
 - Nach Zielen gliedern
 - Jetzt, Nächstes, Später
 - Änderungen begründen
+
+## Schaustück
+Lage: Ziele statt Funktionen.
+Form: tabelle
+Gelungen weil: Wie das Ziel erreicht wird, bleibt offen. Der Termin für den Saisonstart nicht.
+
+| Bis | Ziel | Woran wir es merken |
+| --- | --- | --- |
+| 12. Dezember | Einzelgäste stehen nicht mehr an | 100 Reservationen pro Woche |
+| Ende Januar | Familien sind um neun auf der Piste | Wartezeit unter 15 Minuten |
+| Nächster Winter | Skischule reserviert selbst | kein Fax mehr |
 
 ## Quellen
 - Lombardo, C. T., McCarthy, B., Ryan, E., Connors, M.: Product Roadmaps Relaunched (O'Reilly, 2017)

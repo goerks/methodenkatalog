@@ -83,7 +83,7 @@ Vorher helfen Stakeholder-Analyse und Business Model Canvas für ein gemeinsames
 - ergaenzt: [[business-model-canvas]] Das Geschäftsmodell zeigt, wo Stärken wirken.
 - danach: [[produktvision]] Aus der Lage ergibt sich die Vision.
 - danach: [[risikoanalyse]] Bedrohungen werden als Risiken weiterverfolgt.
-- alternative: [[gap-analyse]] Alternative: «Gap-Analyse».
+- alternative: [[gap-analyse]] Die Gap-Analyse misst den Abstand, SWOT ordnet nur ein.
 ## Karte
 Teaser: Stärken, Schwächen, Chancen, Risiken in vier Feldern: die Ausgangslage klären.
 Gut wenn: Zu Beginn, um die Lage zu klären | Die Lagebilder gehen auseinander | Vor Vision oder Strategiediskussion
@@ -94,6 +94,22 @@ Besser nicht: Für Details der Umsetzung zu grob
 - In vier Felder ordnen
 - Stärken und Chancen kombinieren
 - 3 bis 5 Folgerungen ableiten
+
+## Schaustück
+Lage: Rita fragt sich, ob sich der Aufwand lohnt.
+Form: vierfelder
+Gelungen weil: Die Folgerung steht dabei: Mit Werkstatt und Skischule zuerst Gruppen gewinnen.
+
+- Stärken
+  - Werkstatt im Haus
+  - Stammgäste seit 20 Jahren
+- Schwächen
+  - Alles auf Papier
+  - Samstags zu wenig Leute
+- Chancen
+  - Skischule sucht einen Partner
+- Gefahren
+  - Kette eröffnet an der Talstation
 
 ## Quellen
 - Gürel, E., Tat, M.: SWOT Analysis: A Theoretical Review (Journal of International Social Research 10(51), 2017)

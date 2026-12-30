@@ -93,6 +93,21 @@ Regeln: Problem messbar am Kopf | Erst sammeln, dann bewerten | Ursachen sind Ve
 - Mit Warum vertiefen
 - Wahrscheinliche prüfen
 
+## Schaustück
+Lage: Warum passen jedes fünfte Mal die Schuhe nicht?
+Form: baum
+Gelungen weil: Geprüft statt geraten: Bei 14 von 20 Fällen war es die Reihenfolge der Anprobe.
+
+Wurzel: Schuhe passen nicht
+- Mensch
+  - Gäste nennen die Strassenschuhgrösse
+- Material
+  - Zwei Marken fallen verschieden aus
+- Ablauf
+  - !Anprobe erst nach dem Bezahlen
+- Umfeld
+  - Zu wenig Sitzbänke
+
 ## Quellen
 - Ishikawa, K.: Guide to Quality Control (Asian Productivity Organization, 1976)
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Root Cause Analysis»

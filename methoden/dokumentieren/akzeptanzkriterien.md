@@ -96,6 +96,16 @@ Besser nicht: Rein technische Aufgaben ohne Verhalten
 - Dann: erwartetes Ergebnis
 - Grenz- und Fehlerfälle ergänzen
 
+## Schaustück
+Lage: Wann ist die Reservation fertig?
+Form: liste
+Gelungen weil: Jeder Satz lässt sich mit Ja oder Nein beantworten.
+
+- Reservieren ist bis 20 Uhr am Vorabend möglich.
+- Für jede Person sind Grösse, Gewicht und Schuhgrösse Pflicht.
+- !Fehlt eine Angabe, nennt die Meldung die Person beim Namen.
+- Die Werkstatt sieht die Reservation spätestens nach einer Minute.
+
 ## Quellen
 - North, D.: Introducing BDD (dannorth.net, 2006)
 - Adzic, G.: Specification by Example (Manning, 2011)

@@ -80,7 +80,7 @@ Vorher brauchen Sie Aufwandsschätzungen aus Planning Poker oder Story Points. D
 - vorher: [[planning-poker]] Aufwand per Planning Poker schätzen.
 - alternative: [[moscow]] Einfacher, aber ohne Rechnung.
 - danach: [[product-backlog]] Reihenfolge ins Backlog.
-- alternative: [[cost-of-delay]] Alternative: «Cost of Delay (CD3)».
+- alternative: [[cost-of-delay]] CD3 rechnet mit Franken statt mit relativen Punkten.
 ## Karte
 Teaser: Priorisieren nach Verzögerungskosten geteilt durch Aufwand. Was zuerst?
 Gut wenn: Viele Anfragen, knappe Kapazität | Wert und Dringlichkeit begründen | In skalierten agilen Umgebungen
@@ -91,6 +91,17 @@ Besser nicht: Die Zahlen liefern nur Scheingenauigkeit
 - Summe durch Aufwand teilen
 - Rangliste bilden
 - Ausreisser besprechen
+
+## Schaustück
+Lage: Drei Vorhaben, ein Team.
+Form: tabelle
+Gelungen weil: Das Bezahlen wirkt wichtig, ist aber gross und kann warten.
+
+| Vorhaben | Wert + Dringlichkeit + Risiko | Grösse | WSJF |
+| --- | --- | --- | --- |
+| Grössen vorab | 8 + 13 + 5 = 26 | 5 | !5,2 |
+| Zeitfenster | 5 + 8 + 2 = 15 | 3 | 5,0 |
+| Online bezahlen | 5 + 3 + 8 = 16 | 8 | 2,0 |
 
 ## Quellen
 - Reinertsen, D.: The Principles of Product Development Flow (Celeritas, 2009)

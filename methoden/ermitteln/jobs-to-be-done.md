@@ -82,7 +82,7 @@ Vorher klärt die Persona, wen Sie befragen. Danach schreiben Sie Stories aus de
 - danach: [[user-stories]] Jobs werden zu Stories mit Nutzen.
 - alternative: [[five-whys]] Fünf Whys fragen nach der Ursache, Jobs nach dem Ziel.
 - ergaenzt: [[kano]] Kano zeigt, wie wichtig ein Job den Nutzern ist.
-- alternative: [[design-thinking]] Alternative: «Design Thinking».
+- alternative: [[design-thinking]] Design Thinking führt vom Bedürfnis bis zum getesteten Entwurf.
 ## Karte
 Teaser: Welchen Fortschritt will jemand in einer Situation erreichen? Ziel zuerst, Lösung später.
 Gut wenn: Funktionswünsche, aber unklares Ziel | Neue Produkte oder abwandernde Nutzer | Segmente erklären das Verhalten nicht
@@ -94,6 +94,17 @@ Regeln: Ein Job nennt ein Ziel, keine Lösung | Die Situation gehört zum Job | 
 - Jobs in einem Satz formulieren
 - Jobs nach Wichtigkeit ordnen
 - Anforderungen ableiten
+
+## Schaustück
+Lage: Warum mieten Leute eigentlich Ski?
+Form: felder
+Gelungen weil: Der wahre Konkurrent ist das Kellerabteil der Schwester, nicht die Kette im Tal.
+
+- Wenn :: der Kurs um neun beginnt
+- will ich :: alles am Vorabend erledigt haben
+- damit :: ich am Morgen nur noch anziehen muss.
+- Heute angestellt :: Schwester mit Kellerabteil voller alter Ski
+- Entlassen, weil :: die Schuhe drücken
 
 ## Quellen
 - Christensen, C. M., Hall, T., Dillon, K., Duncan, D. S.: Competing Against Luck (Harper Business, 2016)

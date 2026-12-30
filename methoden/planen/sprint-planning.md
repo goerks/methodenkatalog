@@ -93,6 +93,17 @@ Besser nicht: Backlog nicht vorbereitet: erst Refinement
 - Aufgaben herunterbrechen
 - Sprint-Backlog festhalten
 
+## Schaustück
+Lage: Sprint 4, zwei Wochen.
+Form: felder
+Gelungen weil: Das Ziel lässt sich am Samstag am Schalter überprüfen.
+
+- Ziel :: Beni gibt am Samstag 20 reservierte Sätze ohne Papier aus.
+- Dabei :: Rüstliste, Abholung, Grösse ändern
+- Platz für :: 18 Punkte, geplant 16
+- Risiko :: Testgerät am Schalter fehlt noch
+- Nicht dabei :: Absagen
+
 ## Quellen
 - Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)
 - Rubin, K.: Essential Scrum (Addison-Wesley, 2012)

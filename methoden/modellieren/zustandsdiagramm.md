@@ -88,6 +88,18 @@ Besser nicht: Objekt hat keine relevanten Zustände
 - Sackgassen prüfen
 - Tests je Übergang ableiten
 
+## Schaustück
+Lage: Was kann ein Paar Ski alles sein?
+Form: zustaende
+Gelungen weil: Zwischen Rückgabe und frei liegt die Kontrolle. Ohne sie wird zu früh wieder vermietet.
+
+- frei > gerüstet :: reserviert
+- gerüstet > unterwegs :: abgeholt
+- unterwegs > in Kontrolle :: zurückgegeben
+- in Kontrolle > frei :: in Ordnung
+- in Kontrolle > in Reparatur :: !Kante stumpf
+- in Reparatur > frei :: geschliffen
+
 ## Quellen
 - Harel, D.: Statecharts: A Visual Formalism for Complex Systems (Science of Computer Programming 8(3), 1987)
 - OMG: Unified Modeling Language (UML), Version 2.5.1 (2017)

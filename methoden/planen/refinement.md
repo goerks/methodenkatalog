@@ -93,6 +93,18 @@ Besser nicht: Das Treffen wird endlos: Zeitbox kürzen
 - Schätzen
 - Gegen DoR prüfen
 
+## Schaustück
+Lage: Eine Stunde am Mittwoch.
+Form: tabelle
+Gelungen weil: Die Story ist danach kleiner, und die offene Frage hat einen Namen.
+
+| Vorher | Nachher |
+| --- | --- |
+| «Absagen» | «Bis 18 Uhr am Vortag kostenlos absagen» |
+| Grösse unbekannt | 8, davon 5 für die Rückzahlung |
+| Eine Story | !Zwei: Absagen, Rückzahlen |
+| Frage zum Sturm | Rita klärt bis Freitag |
+
 ## Quellen
 - Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)
 - Rubin, K.: Essential Scrum (Addison-Wesley, 2012)

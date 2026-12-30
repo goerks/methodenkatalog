@@ -90,6 +90,22 @@ Besser nicht: Die Story ist schon klein und klar
 - Teile gegen INVEST prüfen
 - Neu schätzen
 
+## Schaustück
+Lage: «Online reservieren» ist zu gross für einen Sprint.
+Form: baum
+Gelungen weil: Schon das erste Stück hilft jemandem: Einzelgäste können reservieren.
+
+Wurzel: Online reservieren
+- Zuerst
+  - Eine Person, ein Tag, ohne Zahlung
+- Dann
+  - Mehrere Personen
+- Dann
+  - Zeitfenster wählen
+- Später
+  - Online bezahlen
+  - Gruppen der Skischule
+
 ## Quellen
 - Lawrence, R., Green, P.: The Humanizing Work Guide to Splitting User Stories (humanizingwork.com)
 - Cohn, M.: User Stories Applied (Addison-Wesley, 2004)

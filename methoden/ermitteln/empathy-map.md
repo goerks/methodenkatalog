@@ -95,6 +95,21 @@ Regeln: Eine Person in einer Situation | Aussagen stützen sich auf Daten | Zita
 - Schmerzpunkte und Gewinne
 - Erkenntnisse besprechen
 
+## Schaustück
+Lage: Sandra am Schalter, Samstag 08:50.
+Form: vierfelder
+Gelungen weil: Sagen und Fühlen gehen auseinander. Sie ist nicht ungeduldig, sie schämt sich.
+
+- Sagt
+  - «Wie lange noch?»
+- Denkt
+  - «Hätte ich doch die alten Ski genommen.»
+- Tut
+  - Schaut alle zwei Minuten auf die Uhr
+  - Zieht den Kindern die Jacken aus
+- Fühlt
+  - Scham vor den anderen Eltern
+
 ## Quellen
 - Gray, D., Brown, S., Macanufo, J.: Gamestorming (O'Reilly, 2010)
 - Gibbons, S.: Empathy Mapping: The First Step in Design Thinking (Nielsen Norman Group, 2018)

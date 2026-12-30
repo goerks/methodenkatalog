@@ -81,8 +81,8 @@ Vorher sollten die Stakeholder bekannt sein. Danach folgt das Use-Case-Diagramm 
 - danach: [[use-case-diagramm]] Funktionen pro Akteur aufschlüsseln.
 - danach: [[bpmn]] Prozesse innerhalb der Grenze modellieren.
 - danach: [[pflichtenheft]] Als Kapitel Systemkontext.
-- danach: [[prozessanalyse]] Danach folgt «Prozessanalyse (Ist-Aufnahme)».
-- danach: [[srs]] Danach folgt «Anforderungsspezifikation (SRS)».
+- danach: [[prozessanalyse]] Die Systemgrenze zeigt, welche Abläufe zählen.
+- danach: [[srs]] Der Kontext ist das erste Kapitel.
 ## Karte
 Teaser: Das System als ein Kasten, umgeben von Akteuren und Fremdsystemen.
 Gut wenn: Zu Beginn: Umfang und Schnittstellen | Viele Nachbarsysteme | Wenn der Umfang diskutiert wird
@@ -93,6 +93,19 @@ Besser nicht: Für Details: Prozess- und Datenmodelle
 - Datenflüsse benennen
 - Grenze mit allen klären
 - In die Spezifikation
+
+## Schaustück
+Lage: Was gehört zum neuen System und was nicht?
+Form: stern
+Gelungen weil: Jeder Pfeil trägt, was fliesst. Die Kasse bleibt bewusst draussen.
+
+Mitte: Reservation Arvenboden
+- Gast :: Grössen, Zeitfenster
+- Schalter :: Abholung, Rückgabe
+- Werkstatt :: Rüstliste
+- Skischule :: Kurslisten
+- Zahlungsanbieter :: Zahlung
+- Buchhaltung :: Tagesabschluss
 
 ## Quellen
 - Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)

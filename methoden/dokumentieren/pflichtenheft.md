@@ -82,7 +82,7 @@ Vorher müssen Use Cases, Qualitätsanforderungen und Kontext vorliegen. Danach 
 - ergaenzt: [[traceability]] Rückverfolgbarkeit der IDs sicherstellen.
 - danach: [[change-management]] Änderungen kontrolliert abwickeln.
 - alternative: [[product-backlog]] Agile Teams ersetzen das Dokument durch ein lebendes Backlog.
-- vorher: [[anforderungsschablonen]] Davor liegt «Anforderungsschablonen (EARS)».
+- vorher: [[anforderungsschablonen]] Die Schablone macht jede Anforderung eindeutig.
 ## Karte
 Teaser: Vertragliche Beschreibung, wie die Anforderungen umgesetzt werden. Klassisch.
 Gut wenn: Festpreis oder Ausschreibung | Hohe regulatorische Anforderungen | Auftraggeber und Auftragnehmer sind getrennt
@@ -93,6 +93,17 @@ Besser nicht: Ziele unklar, schnelles Lernen: agil
 - Muss und Kann trennen
 - Im Review prüfen
 - Änderungen geregelt führen
+
+## Schaustück
+Lage: Rita beauftragt eine Firma. Was liefert sie genau?
+Form: tabelle
+Gelungen weil: Links spricht Rita, rechts die Firma. Jede Zeile hat beide Seiten.
+
+| Lastenheft: was | Pflichtenheft: wie |
+| --- | --- |
+| Gäste reservieren am Vorabend | Webformular, Frist 20 Uhr, Bestätigung per Mail |
+| Werkstatt weiss, was zu rüsten ist | Liste nach Zeitfenster, druckbar um 17 Uhr |
+| Skischule meldet Gruppen | Import einer Tabelle, höchstens 40 Personen |
 
 ## Quellen
 - ISO/IEC/IEEE 29148:2018, Requirements engineering

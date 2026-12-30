@@ -79,7 +79,7 @@ Vorher klären Kontextdiagramm und Workshop den Umfang. Danach leiten Sie aus de
 - vorher: [[workshop]] Prozess im Workshop erheben.
 - vorher: [[kontextdiagramm]] Systemgrenze zuerst klären.
 - danach: [[user-stories]] Aus Prozessschritten Stories ableiten.
-- vorher: [[prozessanalyse]] Davor liegt «Prozessanalyse (Ist-Aufnahme)».
+- vorher: [[prozessanalyse]] Der erhobene Ablauf wird als Modell gezeichnet.
 ## Karte
 Teaser: Standardnotation für Geschäftsprozesse mit Ereignissen, Aufgaben und Rollen.
 Gut wenn: Prozesse über mehrere Rollen | Verbessern oder automatisieren | Wenn eine Prozessengine im Einsatz ist
@@ -90,6 +90,19 @@ Besser nicht: Kleiner Ablauf: eine Liste genügt
 - Ereignisse und Aufgaben setzen
 - Entscheidungen ergänzen
 - Mit Beteiligten prüfen
+
+## Schaustück
+Lage: Reservation über drei Bahnen.
+Form: tabelle
+Gelungen weil: Man sieht, wo Arbeit die Bahn wechselt. Dort entstehen Wartezeiten.
+
+| Gast | System | Werkstatt |
+| --- | --- | --- |
+| reserviert bis 20 Uhr | prüft Bestand |  |
+|  | bestätigt |  |
+|  | druckt Rüstliste | rüstet und beschriftet |
+| holt ab |  | !prüft die Bindung vor Ort |
+| gibt zurück | bucht aus | kontrolliert Kanten |
 
 ## Quellen
 - OMG: Business Process Model and Notation (BPMN), Version 2.0 (2011)

@@ -95,6 +95,23 @@ Regeln: Relativ schätzen | Fachbereich: Wert, Team: Aufwand | Alle Karten bekom
 - Ausreisser besprechen
 - Reihenfolge festlegen
 
+## Schaustück
+Lage: Zwölf Ideen, vier Felder.
+Form: vierfelder
+Gelungen weil: Die Foto-Vermessung war die Lieblingsidee. Jetzt liegt sie sichtbar bei «Lassen».
+
+- Sofort machen
+  - Grössen speichern
+  - Name auf dem Ski
+- Planen
+  - Zeitfenster
+  - Import Skischule
+- Nebenbei
+  - Bestätigung per SMS
+- Lassen
+  - Foto-Vermessung
+  - Schneebericht
+
 ## Quellen
 - Gothelf, J., Seiden, J.: Lean UX (O'Reilly, 3. Auflage 2021)
 - Atlassian: Prioritization frameworks (atlassian.com)

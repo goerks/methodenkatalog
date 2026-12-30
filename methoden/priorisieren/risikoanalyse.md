@@ -94,6 +94,17 @@ Besser nicht: Die Liste wird nie angeschaut
 - Massnahme und Eigner
 - Regelmässig überprüfen
 
+## Schaustück
+Lage: Was könnte den 12. Dezember verderben?
+Form: tabelle
+Gelungen weil: Zu jedem Risiko gibt es eine Massnahme, die vor dem Start erledigt sein kann.
+
+| Risiko | Wahrsch. | Schaden | Massnahme |
+| --- | --- | --- | --- |
+| Gäste messen falsch | hoch | mittel | Messhilfe, Reservepaare |
+| Kein Internet am Schalter | mittel | hoch | !Liste um 17 Uhr drucken |
+| Beni fällt aus | tief | hoch | zweite Person einarbeiten |
+
 ## Quellen
 - ISO 31000:2018, Risk management guidelines
 - PMI: A Guide to the Project Management Body of Knowledge (PMBOK Guide), Risikomanagement

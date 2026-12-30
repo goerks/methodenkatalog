@@ -82,8 +82,8 @@ Vorher sammeln Backlog und Daten die Kandidaten. Danach ordnen Sie das Backlog n
 - danach: [[roadmap]] Die Rangliste prägt die Reihenfolge der Roadmap.
 - alternative: [[wsjf]] WSJF bewertet mit Kosten der Verzögerung.
 - alternative: [[moscow]] MoSCoW kommt ohne Rechnen aus.
-- alternative: [[value-vs-effort]] Alternative: «Wert-Aufwand-Matrix».
-- alternative: [[cost-of-delay]] Alternative: «Cost of Delay (CD3)».
+- alternative: [[value-vs-effort]] Die Matrix reicht, wenn Zahlen zu Reichweite und Wirkung fehlen.
+- alternative: [[cost-of-delay]] Cost of Delay passt besser, wenn die Zeit den Wert bestimmt.
 ## Karte
 Teaser: Reichweite mal Wirkung mal Zuversicht, geteilt durch Aufwand: vergleichbare Zahl für jede Idee.
 Gut wenn: Viele Ideen, knappe Kapazität | Nutzerzahlen liegen vor | Die Reihenfolge soll begründbar sein
@@ -95,6 +95,17 @@ Regeln: Gleiche Skalen für alle Kandidaten | Reichweite stützt sich auf Zahlen
 - Wirkung und Zuversicht bewerten
 - Aufwand schätzen
 - Wert berechnen, Rangliste prüfen
+
+## Schaustück
+Lage: Reichweite, Wirkung, Sicherheit, Aufwand.
+Form: tabelle
+Gelungen weil: Beim Zeitfenster ist die Sicherheit tief. Ein Test am Samstag würde sie erhöhen.
+
+| Idee | R × I × C | Aufwand | RICE |
+| --- | --- | --- | --- |
+| Grössen vorab | 3000 × 2 × 80 % | 2 | !2400 |
+| Zeitfenster | 3000 × 1 × 50 % | 1 | 1500 |
+| Import Skischule | 600 × 3 × 80 % | 1,5 | 960 |
 
 ## Quellen
 - McBride, S.: RICE: Simple prioritization for product managers (Intercom Blog, 2016)

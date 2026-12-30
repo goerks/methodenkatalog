@@ -96,6 +96,19 @@ Regeln: Ist-Zustand, nicht Wunschbild | Mit den Ausführenden sprechen | Ausnahm
 - Zeiten messen
 - Schwachstellen markieren
 
+## Schaustück
+Lage: Beni stoppt an einem Samstag die Zeit.
+Form: tabelle
+Gelungen weil: 14 Minuten Arbeit, 47 Minuten Warten. Schneller arbeiten hilft fast nichts.
+
+| Schritt | Dauer | Warten davor |
+| --- | --- | --- |
+| Personalien | 2 Min. | !38 Min. |
+| Messen | 4 Min. | 0 |
+| Ski holen | 3 Min. | 5 Min. |
+| Bindung einstellen | 3 Min. | 4 Min. |
+| Bezahlen | 2 Min. | 0 |
+
 ## Quellen
 - OMG: Business Process Model and Notation (BPMN), Version 2.0 (2011)
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Process Analysis»

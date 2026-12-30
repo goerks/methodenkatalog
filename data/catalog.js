@@ -1,4 +1,4 @@
-// Erzeugt von tools/build.mjs aus methoden/*/*.md und methoden/sets.json. Nicht von Hand bearbeiten.
+// Erzeugt von tools/build.mjs aus methoden/*/*.md, methoden/sets.json und methoden/vergleiche.json. Nicht von Hand bearbeiten.
 const M = [
  {
   "id": "interview",
@@ -142,17 +142,17 @@ const M = [
    [
     "prozessanalyse",
     "danach",
-    "Danach folgt «Prozessanalyse (Ist-Aufnahme)»."
+    "Die Aussagen werden am echten Ablauf gemessen."
    ],
    [
     "lean-canvas",
     "vorher",
-    "Davor liegt «Lean Canvas»."
+    "Die riskantesten Annahmen liefern die Fragen."
    ],
    [
     "feature-tree",
     "danach",
-    "Danach folgt «Feature Tree»."
+    "Genannte Bedürfnisse werden zu Ästen im Baum."
    ]
   ],
   "tools": [
@@ -160,7 +160,30 @@ const M = [
    "Aufnahmegerät (mit Einverständnis)",
    "Miro"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Du fragst Beni nicht nach Wünschen, sondern nach dem letzten Samstag.",
+   "q",
+   [
+    [
+     "Du",
+     "Wann ist es das letzte Mal schiefgegangen?"
+    ],
+    [
+     "Beni",
+     "Letzten Samstag. Eine Mutter ging ohne Ski, der Kurs hatte schon begonnen."
+    ],
+    [
+     "Du",
+     "Was hast du da gerade gemacht?"
+    ],
+    [
+     "Beni",
+     "!Einen Mietzettel vom Vorjahr gesucht. Zehn Minuten."
+    ]
+   ],
+   "Eine Geschichte mit Zeit, Ort und Folge. Daraus wird eine Anforderung."
+  ]
  },
  {
   "id": "workshop",
@@ -319,7 +342,39 @@ const M = [
    "Haftnotizen",
    "Flipchart"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Drei Stunden, sechs Leute, ein Ziel.",
+   "t",
+   [
+    [
+     "Zeit",
+     "Was",
+     "Ergebnis"
+    ],
+    [
+     "13:00",
+     "Samstag nachspielen, mit echten Ski",
+     "Liste der Engpässe"
+    ],
+    [
+     "13:50",
+     "Einzeln Ideen notieren",
+     "24 Zettel"
+    ],
+    [
+     "14:30",
+     "Punkte kleben",
+     "3 Favoriten"
+    ],
+    [
+     "15:10",
+     "Entscheiden und verteilen",
+     "!Wer macht was bis Freitag"
+    ]
+   ],
+   "Jeder Block endet mit etwas, das man fotografieren kann."
+  ]
  },
  {
   "id": "beobachtung",
@@ -455,7 +510,7 @@ const M = [
    [
     "root-cause-analyse",
     "danach",
-    "Danach folgt «Root-Cause-Analyse (Ishikawa)»."
+    "Beobachtete Störungen sind der Kopf des Fischs."
    ],
    [
     "prozessanalyse",
@@ -468,7 +523,18 @@ const M = [
    "Foto (mit Einverständnis)",
    "Beobachtungsbogen"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Eine Stunde neben dem Schalter, nur schauen.",
+   "l",
+   [
+    "08:31 Beni misst ein Kind und schreibt auf den Handrücken.",
+    "08:36 Nadja ruft eine Nummer, niemand hört sie.",
+    "!08:44 Drei Familien ziehen die Schuhe selbst aus dem Regal.",
+    "08:52 Beni räumt falsche Grössen zurück."
+   ],
+   "Dass Gäste sich selbst bedienen, hat in keinem Gespräch jemand erwähnt."
+  ]
  },
  {
   "id": "stakeholder",
@@ -605,17 +671,17 @@ const M = [
    [
     "design-thinking",
     "danach",
-    "Danach folgt «Design Thinking»."
+    "Die Liste zeigt, mit wem man zuerst spricht."
    ],
    [
     "zielmodell",
     "danach",
-    "Danach folgt «Zielmodell»."
+    "Jede Gruppe bringt eigene Ziele ein."
    ],
    [
     "capability-map",
     "danach",
-    "Danach folgt «Capability Map»."
+    "Die Fachverantwortlichen beurteilen die Reife."
    ]
   ],
   "tools": [
@@ -624,7 +690,50 @@ const M = [
    "Excel"
   ],
   "s": "entwurf",
-  "vis": "stakeholder"
+  "vis": "stakeholder",
+  "sb": [
+   "Rita, die Inhaberin, will online reservieren lassen. Wen betrifft das?",
+   "t",
+   [
+    [
+     "Wer",
+     "Einfluss",
+     "Will",
+     "Einbinden"
+    ],
+    [
+     "Rita, Inhaberin",
+     "hoch",
+     "kürzere Schlange",
+     "wöchentlich entscheiden"
+    ],
+    [
+     "Beni, Schalter",
+     "mittel",
+     "weniger Hektik",
+     "jede Demo"
+    ],
+    [
+     "Nadja, Werkstatt",
+     "!hoch",
+     "Ski am Vorabend bereit",
+     "!bisher vergessen"
+    ],
+    [
+     "Skischule",
+     "mittel",
+     "Gruppen vor neun",
+     "einmal im Monat"
+    ],
+    [
+     "Gäste",
+     "tief",
+     "schnell auf die Piste",
+     "Tests am Samstag"
+    ]
+   ],
+   "Die Werkstatt fehlte auf jeder Liste. Ohne sie sind reservierte Ski nicht eingestellt."
+  ]
  },
  {
   "id": "persona",
@@ -762,12 +871,12 @@ const M = [
    [
     "lean-canvas",
     "danach",
-    "Danach folgt «Lean Canvas»."
+    "Die Rolle füllt das Feld Kundensegment."
    ],
    [
     "wireframes",
     "danach",
-    "Danach folgt «Wireframes und Mockups»."
+    "Die Rolle bestimmt, was zuerst auf dem Bildschirm steht."
    ]
   ],
   "tools": [
@@ -775,7 +884,34 @@ const M = [
    "Miro",
    "Figma"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Aus acht Gesprächen am Schalter entsteht eine Rolle.",
+   "f",
+   [
+    [
+     "Name",
+     "Sandra Keller, mit zwei Kindern"
+    ],
+    [
+     "Ziel",
+     "Um neun stehen die Kinder bei der Skilehrerin."
+    ],
+    [
+     "Hindernis",
+     "Sie weiss die Schuhgrössen nicht auswendig."
+    ],
+    [
+     "Verhalten",
+     "Bucht am Vorabend im Bett, am Handy."
+    ],
+    [
+     "Zitat",
+     "«Der Kurs wartet nicht auf unsere Schuhe.»"
+    ]
+   ],
+   "Jede Zeile verändert einen Entscheid: Handy zuerst, Grössen speichern, Termin um neun."
+  ]
  },
  {
   "id": "fragebogen",
@@ -926,7 +1062,29 @@ const M = [
    "Umfrage-Tool",
    "Excel"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "120 Gäste antworten an der Rückgabe.",
+   "r",
+   [
+    [
+     "Würde am Vorabend reservieren",
+     78,
+     "78 %"
+    ],
+    [
+     "Kennt die eigene Schuhgrösse in cm",
+     31,
+     "31 %"
+    ],
+    [
+     "Würde online bezahlen",
+     54,
+     "54 %"
+    ]
+   ],
+   "Die kleine Zahl ist die wichtige: Ohne Messhilfe scheitert das Profil."
+  ]
  },
  {
   "id": "swot",
@@ -1073,7 +1231,7 @@ const M = [
    [
     "gap-analyse",
     "alternative",
-    "Alternative: «Gap-Analyse»."
+    "Die Gap-Analyse misst den Abstand, SWOT ordnet nur ein."
    ]
   ],
   "tools": [
@@ -1081,7 +1239,40 @@ const M = [
    "Excel"
   ],
   "s": "entwurf",
-  "vis": "swot"
+  "vis": "swot",
+  "sb": [
+   "Rita fragt sich, ob sich der Aufwand lohnt.",
+   "m",
+   [
+    [
+     "Stärken",
+     [
+      "Werkstatt im Haus",
+      "Stammgäste seit 20 Jahren"
+     ]
+    ],
+    [
+     "Schwächen",
+     [
+      "Alles auf Papier",
+      "Samstags zu wenig Leute"
+     ]
+    ],
+    [
+     "Chancen",
+     [
+      "Skischule sucht einen Partner"
+     ]
+    ],
+    [
+     "Gefahren",
+     [
+      "Kette eröffnet an der Talstation"
+     ]
+    ]
+   ],
+   "Die Folgerung steht dabei: Mit Werkstatt und Skischule zuerst Gruppen gewinnen."
+  ]
  },
  {
   "id": "five-whys",
@@ -1228,14 +1419,26 @@ const M = [
    [
     "root-cause-analyse",
     "alternative",
-    "Alternative: «Root-Cause-Analyse (Ishikawa)»."
+    "Ishikawa hilft, wenn mehrere Ursachen zusammenwirken."
    ]
   ],
   "tools": [
    "Miro"
   ],
   "s": "entwurf",
-  "vis": "fivewhys"
+  "vis": "fivewhys",
+  "sb": [
+   "«Die Schlange ist zu lang.» Fünfmal nachfragen.",
+   "w",
+   [
+    "Die Schlange reicht bis zur Tür.",
+    "Jede Person braucht am Schalter sechs Minuten.",
+    "Beni misst und notiert Grösse, Gewicht und Schuh.",
+    "Die Angaben vom letzten Jahr sind nicht auffindbar.",
+    "!Mietzettel werden nach dem Datum abgelegt, nicht nach dem Namen."
+   ],
+   "Am Ende steht etwas, das man ändern kann, und keine Person, die schuld ist."
+  ]
  },
  {
   "id": "dokumentenanalyse",
@@ -1382,7 +1585,18 @@ const M = [
    "Confluence",
    "Excel"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Vier Ordner Mietzettel aus der letzten Saison.",
+   "l",
+   [
+    "Auf 9 von 10 Zetteln fehlt das Gewicht.",
+    "«Gr. 27» heisst mal Zentimeter, mal Marke.",
+    "!Rückseite: handschriftlich «Stammgast, 10 %». Die Regel kennt nur Beni.",
+    "Preisliste 2019 und 2023 hängen beide aus."
+   ],
+   "Gefunden ist eine Regel, die niemand genannt hätte."
+  ]
  },
  {
   "id": "event-storming",
@@ -1544,7 +1758,21 @@ const M = [
    "Haftnotizen"
   ],
   "s": "entwurf",
-  "vis": "event"
+  "vis": "event",
+  "sb": [
+   "Schalter, Werkstatt und Skischule kleben den Samstag an die Wand.",
+   "w",
+   [
+    "Ski reserviert",
+    "Grössen angegeben",
+    "Rüstliste gedruckt",
+    "!Was, wenn die Ski noch nicht zurück sind?",
+    "Bindung geprüft",
+    "Ski abgeholt",
+    "Ski zurückgegeben"
+   ],
+   "Der rote Zettel ist das wertvollste Ergebnis. Er wird zur nächsten Story."
+  ]
  },
  {
   "id": "fokusgruppe",
@@ -1695,7 +1923,30 @@ const M = [
    "Miro",
    "Excel"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Sieben Eltern, ein Tisch, 90 Minuten.",
+   "q",
+   [
+    [
+     "Vater",
+     "Ich messe doch meine Kinder nicht am Abend."
+    ],
+    [
+     "Mutter",
+     "Ich schon, wenn ich dafür nicht anstehen muss."
+    ],
+    [
+     "Grossmutter",
+     "!Können die Ski ins Hotel kommen?"
+    ],
+    [
+     "Vater",
+     "Dann würde ich sogar bezahlen."
+    ]
+   ],
+   "Die Meinung kippt im Gespräch. Das zeigt keine Umfrage."
+  ]
  },
  {
   "id": "jobs-to-be-done",
@@ -1846,14 +2097,41 @@ const M = [
    [
     "design-thinking",
     "alternative",
-    "Alternative: «Design Thinking»."
+    "Design Thinking führt vom Bedürfnis bis zum getesteten Entwurf."
    ]
   ],
   "tools": [
    "Miro",
    "Excel"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Warum mieten Leute eigentlich Ski?",
+   "f",
+   [
+    [
+     "Wenn",
+     "der Kurs um neun beginnt"
+    ],
+    [
+     "will ich",
+     "alles am Vorabend erledigt haben"
+    ],
+    [
+     "damit",
+     "ich am Morgen nur noch anziehen muss."
+    ],
+    [
+     "Heute angestellt",
+     "Schwester mit Kellerabteil voller alter Ski"
+    ],
+    [
+     "Entlassen, weil",
+     "die Schuhe drücken"
+    ]
+   ],
+   "Der wahre Konkurrent ist das Kellerabteil der Schwester, nicht die Kette im Tal."
+  ]
  },
  {
   "id": "brainstorming",
@@ -2008,7 +2286,19 @@ const M = [
    "Miro",
    "Confluence"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Zehn Minuten, still, jede Idee auf einen Zettel.",
+   "l",
+   [
+    "Grössen vom letzten Jahr anzeigen",
+    "Schuhe im Hotel anprobieren",
+    "Schalter nur für Reservierte",
+    "!Schlange abschaffen: Ski stehen beschriftet im Regal",
+    "Glühwein für Wartende"
+   ],
+   "Auch der Glühwein bleibt hängen. Aus ihm wurde der warme Warteplatz für Kinder."
+  ]
  },
  {
   "id": "contextual-inquiry",
@@ -2158,7 +2448,30 @@ const M = [
    "Excel",
    "Miro"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Du begleitest Nadja beim Rüsten und fragst dazwischen.",
+   "q",
+   [
+    [
+     "Du",
+     "Warum legst du dieses Paar zur Seite?"
+    ],
+    [
+     "Nadja",
+     "Die Kante ist stumpf. Das sehe ich am Licht."
+    ],
+    [
+     "Du",
+     "Steht das irgendwo?"
+    ],
+    [
+     "Nadja",
+     "!Nein. Ich binde ein rotes Band darum."
+    ]
+   ],
+   "Das rote Band ist ein Zustand, den das System kennen muss: «in Reparatur»."
+  ]
  },
  {
   "id": "empathy-map",
@@ -2314,7 +2627,39 @@ const M = [
    "Miro",
    "Figma"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Sandra am Schalter, Samstag 08:50.",
+   "m",
+   [
+    [
+     "Sagt",
+     [
+      "«Wie lange noch?»"
+     ]
+    ],
+    [
+     "Denkt",
+     [
+      "«Hätte ich doch die alten Ski genommen.»"
+     ]
+    ],
+    [
+     "Tut",
+     [
+      "Schaut alle zwei Minuten auf die Uhr",
+      "Zieht den Kindern die Jacken aus"
+     ]
+    ],
+    [
+     "Fühlt",
+     [
+      "Scham vor den anderen Eltern"
+     ]
+    ]
+   ],
+   "Sagen und Fühlen gehen auseinander. Sie ist nicht ungeduldig, sie schämt sich."
+  ]
  },
  {
   "id": "spike",
@@ -2467,7 +2812,34 @@ const M = [
    "Jira",
    "Confluence"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Können wir die Schuhgrösse aus einem Foto lesen? Ein Tag, eine Person.",
+   "f",
+   [
+    [
+     "Frage",
+     "Reicht ein Foto auf einem A4-Blatt?"
+    ],
+    [
+     "Frist",
+     "Donnerstag, 17 Uhr"
+    ],
+    [
+     "Versuch",
+     "20 Füsse aus dem Team und der Skischule"
+    ],
+    [
+     "Ergebnis",
+     "Bei 13 von 20 stimmt die Grösse"
+    ],
+    [
+     "Entscheid",
+     "Nein. Messhilfe zum Ausdrucken."
+    ]
+   ],
+   "Ein Nein nach einem Tag statt nach drei Monaten."
+  ]
  },
  {
   "id": "gap-analyse",
@@ -2628,7 +3000,38 @@ const M = [
    "Miro",
    "Excel"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Wo stehen wir, wo wollen wir am 12. Dezember stehen?",
+   "t",
+   [
+    [
+     "Thema",
+     "Heute",
+     "Soll",
+     "Lücke"
+    ],
+    [
+     "Wartezeit Samstag",
+     "47 Minuten",
+     "15 Minuten",
+     "!32 Minuten"
+    ],
+    [
+     "Grössen bekannt",
+     "keine",
+     "bei 60 % der Gäste",
+     "Profil fehlt"
+    ],
+    [
+     "Rüsten",
+     "ab 08:00",
+     "am Vorabend",
+     "Rüstliste fehlt"
+    ]
+   ],
+   "Alle drei Zeilen sind messbar. Nach dem Start weiss man, ob die Lücke zu ist."
+  ]
  },
  {
   "id": "root-cause-analyse",
@@ -2772,7 +3175,41 @@ const M = [
    "Miro",
    "Haftnotizen"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Warum passen jedes fünfte Mal die Schuhe nicht?",
+   "b",
+   [
+    "Schuhe passen nicht",
+    [
+     [
+      "Mensch",
+      [
+       "Gäste nennen die Strassenschuhgrösse"
+      ]
+     ],
+     [
+      "Material",
+      [
+       "Zwei Marken fallen verschieden aus"
+      ]
+     ],
+     [
+      "Ablauf",
+      [
+       "!Anprobe erst nach dem Bezahlen"
+      ]
+     ],
+     [
+      "Umfeld",
+      [
+       "Zu wenig Sitzbänke"
+      ]
+     ]
+    ]
+   ],
+   "Geprüft statt geraten: Bei 14 von 20 Fällen war es die Reihenfolge der Anprobe."
+  ]
  },
  {
   "id": "prozessanalyse",
@@ -2930,7 +3367,44 @@ const M = [
    "Miro",
    "draw.io"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Beni stoppt an einem Samstag die Zeit.",
+   "t",
+   [
+    [
+     "Schritt",
+     "Dauer",
+     "Warten davor"
+    ],
+    [
+     "Personalien",
+     "2 Min.",
+     "!38 Min."
+    ],
+    [
+     "Messen",
+     "4 Min.",
+     "0"
+    ],
+    [
+     "Ski holen",
+     "3 Min.",
+     "5 Min."
+    ],
+    [
+     "Bindung einstellen",
+     "3 Min.",
+     "4 Min."
+    ],
+    [
+     "Bezahlen",
+     "2 Min.",
+     "0"
+    ]
+   ],
+   "14 Minuten Arbeit, 47 Minuten Warten. Schneller arbeiten hilft fast nichts."
+  ]
  },
  {
   "id": "design-thinking",
@@ -3090,7 +3564,19 @@ const M = [
    "Miro",
    "Haftnotizen"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "In drei Tagen von der Schlange zum getesteten Entwurf.",
+   "w",
+   [
+    "Zuhören: acht Familien am Schalter",
+    "Festlegen: «Der Vorabend entscheidet»",
+    "Ideen: 30 Skizzen, zwei gewählt",
+    "Bauen: Reservation aus Papier",
+    "!Testen: Niemand findet die Schuhgrösse"
+   ],
+   "Der Test widerlegt den schönsten Entwurf, bevor er etwas kostet."
+  ]
  },
  {
   "id": "user-stories",
@@ -3261,7 +3747,30 @@ const M = [
    "Haftnotizen"
   ],
   "s": "entwurf",
-  "vis": "story"
+  "vis": "story",
+  "sb": [
+   "Sandra reserviert am Vorabend.",
+   "f",
+   [
+    [
+     "Als",
+     "Mutter von zwei Kindern"
+    ],
+    [
+     "möchte ich",
+     "am Vorabend Ski mit gespeicherten Grössen reservieren,"
+    ],
+    [
+     "damit",
+     "wir um neun beim Kurs sind."
+    ],
+    [
+     "Noch offen",
+     "Was gilt, wenn ein Kind gewachsen ist?"
+    ]
+   ],
+   "Der Nutzen ist nachprüfbar, und die offene Frage steht gleich dabei."
+  ]
  },
  {
   "id": "use-cases",
@@ -3414,7 +3923,42 @@ const M = [
    "Confluence"
   ],
   "s": "entwurf",
-  "vis": "usecase-text"
+  "vis": "usecase-text",
+  "sb": [
+   "Das Abholen, mit allem, was schiefgehen kann.",
+   "f",
+   [
+    [
+     "Akteur",
+     "Gast"
+    ],
+    [
+     "Auslöser",
+     "Gast kommt im Zeitfenster"
+    ],
+    [
+     "1",
+     "Beni ruft die Reservation auf."
+    ],
+    [
+     "2",
+     "Gast probiert die Schuhe."
+    ],
+    [
+     "3",
+     "Beni prüft die Bindung und übergibt."
+    ],
+    [
+     "2a",
+     "Schuh passt nicht: andere Grösse holen, Profil ändern."
+    ],
+    [
+     "3a",
+     "Bindung defekt: Ersatzpaar, Meldung an die Werkstatt."
+    ]
+   ],
+   "Die Abweichungen sind länger als der gute Tag. So ist es am Samstag auch."
+  ]
  },
  {
   "id": "akzeptanzkriterien",
@@ -3578,7 +4122,18 @@ const M = [
    "Jira"
   ],
   "s": "entwurf",
-  "vis": "gherkin"
+  "vis": "gherkin",
+  "sb": [
+   "Wann ist die Reservation fertig?",
+   "l",
+   [
+    "Reservieren ist bis 20 Uhr am Vorabend möglich.",
+    "Für jede Person sind Grösse, Gewicht und Schuhgrösse Pflicht.",
+    "!Fehlt eine Angabe, nennt die Meldung die Person beim Namen.",
+    "Die Werkstatt sieht die Reservation spätestens nach einer Minute."
+   ],
+   "Jeder Satz lässt sich mit Ja oder Nein beantworten."
+  ]
  },
  {
   "id": "dor-dod",
@@ -3726,7 +4281,34 @@ const M = [
    "Jira-Workflow",
    "Wiki"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Zwei Listen am Teamboard.",
+   "t",
+   [
+    [
+     "Bereit, wenn",
+     "Fertig, wenn"
+    ],
+    [
+     "Nutzen in einem Satz",
+     "Kriterien geprüft"
+    ],
+    [
+     "Beispiel vom Schalter liegt vor",
+     "Beni hat es ausprobiert"
+    ],
+    [
+     "Grösse höchstens 8",
+     "Läuft auf Ritas altem Handy"
+    ],
+    [
+     "Offene Fragen haben einen Namen",
+     "Hilfetext geschrieben"
+    ]
+   ],
+   "«Beni hat es ausprobiert» ist konkreter als jedes «getestet»."
+  ]
  },
  {
   "id": "nfr",
@@ -3876,7 +4458,39 @@ const M = [
    "Planguage",
    "Quality Attribute Workshop"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "«Es muss halt schnell sein.» Daraus wird eine Zahl.",
+   "t",
+   [
+    [
+     "Merkmal",
+     "Anforderung",
+     "Messen"
+    ],
+    [
+     "Leistung",
+     "Reservation laden in 1 Sekunde, 95 % der Fälle",
+     "Samstag 08:30"
+    ],
+    [
+     "Verfügbarkeit",
+     "!Rüstliste auch ohne Internet",
+     "Stecker ziehen"
+    ],
+    [
+     "Bedienung",
+     "Reservieren mit Handschuhen möglich",
+     "Test an der Talstation"
+    ],
+    [
+     "Datenschutz",
+     "Gewicht nach der Saison löschen",
+     "Stichprobe im Mai"
+    ]
+   ],
+   "Die Rüstliste ohne Internet rettet den Betrieb, nicht die Ladezeit."
+  ]
  },
  {
   "id": "pflichtenheft",
@@ -4035,7 +4649,7 @@ const M = [
    [
     "anforderungsschablonen",
     "vorher",
-    "Davor liegt «Anforderungsschablonen (EARS)»."
+    "Die Schablone macht jede Anforderung eindeutig."
    ]
   ],
   "tools": [
@@ -4044,7 +4658,30 @@ const M = [
    "Doors",
    "Polarion"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Rita beauftragt eine Firma. Was liefert sie genau?",
+   "t",
+   [
+    [
+     "Lastenheft: was",
+     "Pflichtenheft: wie"
+    ],
+    [
+     "Gäste reservieren am Vorabend",
+     "Webformular, Frist 20 Uhr, Bestätigung per Mail"
+    ],
+    [
+     "Werkstatt weiss, was zu rüsten ist",
+     "Liste nach Zeitfenster, druckbar um 17 Uhr"
+    ],
+    [
+     "Skischule meldet Gruppen",
+     "Import einer Tabelle, höchstens 40 Personen"
+    ]
+   ],
+   "Links spricht Rita, rechts die Firma. Jede Zeile hat beide Seiten."
+  ]
  },
  {
   "id": "produktvision",
@@ -4203,14 +4840,45 @@ const M = [
    [
     "gap-analyse",
     "danach",
-    "Danach folgt «Gap-Analyse»."
+    "Die Vision beschreibt den Sollzustand."
    ]
   ],
   "tools": [
    "Miro",
    "Confluence"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Ein Satz, an dem das Team Ideen messen kann.",
+   "f",
+   [
+    [
+     "Für",
+     "Familien mit Kursbeginn um neun"
+    ],
+    [
+     "die",
+     "samstags in der Schlange stehen"
+    ],
+    [
+     "ist",
+     "die Reservation Arvenboden"
+    ],
+    [
+     "ein",
+     "Abholen ohne Anprobe-Chaos"
+    ],
+    [
+     "anders als",
+     "ein Kontaktformular"
+    ],
+    [
+     "weiss sie",
+     "die Grössen vom letzten Jahr."
+    ]
+   ],
+   "Eine Idee lässt sich damit ablehnen: Ein Wetterbericht verkürzt keine Schlange."
+  ]
  },
  {
   "id": "glossar",
@@ -4366,14 +5034,46 @@ const M = [
    [
     "klassendiagramm",
     "danach",
-    "Danach folgt «Klassendiagramm»."
+    "Geklärte Begriffe werden zu Klassen."
    ]
   ],
   "tools": [
    "Confluence",
    "Wiki"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Drei Leute, drei Bedeutungen.",
+   "t",
+   [
+    [
+     "Begriff",
+     "Bedeutung hier",
+     "Nicht gemeint"
+    ],
+    [
+     "Reservation",
+     "Material ist für ein Zeitfenster zugesagt",
+     "Anfrage ohne Zusage"
+    ],
+    [
+     "Satz",
+     "Ski, Schuhe und Stöcke für eine Person",
+     "ein Paar Ski"
+    ],
+    [
+     "Grösse",
+     "Schuhlänge in Zentimetern",
+     "Strassenschuhgrösse"
+    ],
+    [
+     "Rückgabe",
+     "Material geprüft im Regal",
+     "auf den Tresen gelegt"
+    ]
+   ],
+   "Die dritte Spalte verhindert die Missverständnisse."
+  ]
  },
  {
   "id": "geschaeftsregeln",
@@ -4533,7 +5233,18 @@ const M = [
    "Confluence",
    "Excel"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Regeln, die gelten, auch wenn es kein System gäbe.",
+   "l",
+   [
+    "R1 Kinder unter 12 erhalten einen Helm ohne Aufpreis.",
+    "R2 Wer bis 18 Uhr am Vortag absagt, zahlt nichts.",
+    "R3 Ohne geprüfte Bindung verlässt kein Ski das Haus.",
+    "!R4 Stammgäste zahlen 10 % weniger. Stammgast ist, wer drei Saisons gemietet hat."
+   ],
+   "R4 stand nur auf Zettelrückseiten. Jetzt ist definiert, wer Stammgast ist."
+  ]
  },
  {
   "id": "story-splitting",
@@ -4682,7 +5393,42 @@ const M = [
    "Jira",
    "Miro"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "«Online reservieren» ist zu gross für einen Sprint.",
+   "b",
+   [
+    "Online reservieren",
+    [
+     [
+      "Zuerst",
+      [
+       "Eine Person, ein Tag, ohne Zahlung"
+      ]
+     ],
+     [
+      "Dann",
+      [
+       "Mehrere Personen"
+      ]
+     ],
+     [
+      "Dann",
+      [
+       "Zeitfenster wählen"
+      ]
+     ],
+     [
+      "Später",
+      [
+       "Online bezahlen",
+       "Gruppen der Skischule"
+      ]
+     ]
+    ]
+   ],
+   "Schon das erste Stück hilft jemandem: Einzelgäste können reservieren."
+  ]
  },
  {
   "id": "example-mapping",
@@ -4831,14 +5577,41 @@ const M = [
    [
     "gherkin-bdd",
     "danach",
-    "Danach folgt «Gherkin und BDD»."
+    "Die Beispiele werden zu ausführbaren Szenarien."
    ]
   ],
   "tools": [
    "Miro",
    "Cucumber"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "25 Minuten zur Absage-Regel.",
+   "f",
+   [
+    [
+     "Story",
+     "Reservation absagen"
+    ],
+    [
+     "Regel",
+     "Bis 18 Uhr am Vortag kostenlos"
+    ],
+    [
+     "Beispiel",
+     "Absage Freitag 17:55: kostenlos"
+    ],
+    [
+     "Beispiel",
+     "Absage Freitag 18:05: halber Preis"
+    ],
+    [
+     "!Frage",
+     "Was gilt, wenn die Bahn wegen Sturm schliesst?"
+    ]
+   ],
+   "Die Sturmfrage fällt vor dem Programmieren und nicht am ersten Sturmtag."
+  ]
  },
  {
   "id": "gherkin-bdd",
@@ -4987,7 +5760,13 @@ const M = [
    "Azure DevOps",
    "Jira"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Die Absage-Regel als ausführbares Beispiel.",
+   "c",
+   "Szenario: Absage kurz nach der Frist\n  Angenommen Sandra hat für Samstag reserviert\n  Und es ist Freitag, 18:05 Uhr\n  Wenn sie die Reservation absagt\n  Dann zahlt sie 50 % der Miete\n  Und die Ski sind wieder frei",
+   "Rita versteht jede Zeile, und der Computer prüft sie jede Nacht."
+  ]
  },
  {
   "id": "anforderungsschablonen",
@@ -5137,7 +5916,34 @@ const M = [
    "Word",
    "Excel"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Aus «Das System sollte Ski sperren» wird ein eindeutiger Satz.",
+   "f",
+   [
+    [
+     "Wann",
+     "Sobald ein Ski als defekt gemeldet ist,"
+    ],
+    [
+     "muss",
+     "muss"
+    ],
+    [
+     "wer",
+     "das System"
+    ],
+    [
+     "was",
+     "den Ski für neue Reservationen sperren"
+    ],
+    [
+     "Grenze",
+     "innerhalb von 10 Sekunden."
+    ]
+   ],
+   "Aus «sollte» wurde «muss», und die Bedingung steht am Anfang."
+  ]
  },
  {
   "id": "srs",
@@ -5296,7 +6102,20 @@ const M = [
    "Word",
    "Confluence"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Das Dokument, auf das sich alle beziehen.",
+   "l",
+   [
+    "1 Zweck: Wartezeit am Samstag unter 15 Minuten",
+    "2 Umfang: Reservation und Rüstliste, ohne Kasse",
+    "3 Begriffe: siehe Glossar",
+    "4 Funktionen: F-01 bis F-23",
+    "5 Qualität: Q-01 bis Q-08",
+    "!6 Ausdrücklich nicht enthalten: Verkauf, Hotel-Lieferung"
+   ],
+   "Kapitel 6 erspart die Diskussion im November."
+  ]
  },
  {
   "id": "aktivitaetsdiagramm",
@@ -5440,7 +6259,7 @@ const M = [
    [
     "prozessanalyse",
     "alternative",
-    "Alternative: «Prozessanalyse (Ist-Aufnahme)»."
+    "Die Prozessanalyse misst zusätzlich Zeiten und Wartezeiten."
    ]
   ],
   "tools": [
@@ -5450,7 +6269,20 @@ const M = [
    "Miro"
   ],
   "s": "entwurf",
-  "vis": "activity"
+  "vis": "activity",
+  "sb": [
+   "Der Weg einer Reservation mit Verzweigung.",
+   "w",
+   [
+    "Grössen eingeben",
+    "Zeitfenster wählen",
+    "?Genug Material frei?",
+    "Ja: Reservation bestätigen",
+    "!Nein: anderes Zeitfenster vorschlagen",
+    "Werkstatt informieren"
+   ],
+   "Der Nein-Zweig endet mit einem Angebot und nicht in einer Sackgasse."
+  ]
  },
  {
   "id": "use-case-diagramm",
@@ -5587,7 +6419,41 @@ const M = [
    "Enterprise Architect"
   ],
   "s": "entwurf",
-  "vis": "usecase"
+  "vis": "usecase",
+  "sb": [
+   "Wer macht was mit dem System?",
+   "o",
+   {
+    "c": "Reservation Arvenboden",
+    "r": [
+     [
+      "Gast",
+      "Material reservieren"
+     ],
+     [
+      "Gast",
+      "Reservation absagen"
+     ],
+     [
+      "Beni",
+      "Material ausgeben"
+     ],
+     [
+      "Beni",
+      "Rückgabe prüfen"
+     ],
+     [
+      "Nadja",
+      "Rüstliste abrufen"
+     ],
+     [
+      "Skischule",
+      "Gruppe anmelden"
+     ]
+    ]
+   },
+   "Sechs Anwendungsfälle auf einen Blick. Details stehen in den Use Cases."
+  ]
  },
  {
   "id": "bpmn",
@@ -5730,7 +6596,7 @@ const M = [
    [
     "prozessanalyse",
     "vorher",
-    "Davor liegt «Prozessanalyse (Ist-Aufnahme)»."
+    "Der erhobene Ablauf wird als Modell gezeichnet."
    ]
   ],
   "tools": [
@@ -5740,7 +6606,44 @@ const M = [
    "Bizagi"
   ],
   "s": "entwurf",
-  "vis": "bpmn"
+  "vis": "bpmn",
+  "sb": [
+   "Reservation über drei Bahnen.",
+   "t",
+   [
+    [
+     "Gast",
+     "System",
+     "Werkstatt"
+    ],
+    [
+     "reserviert bis 20 Uhr",
+     "prüft Bestand",
+     ""
+    ],
+    [
+     "",
+     "bestätigt",
+     ""
+    ],
+    [
+     "",
+     "druckt Rüstliste",
+     "rüstet und beschriftet"
+    ],
+    [
+     "holt ab",
+     "",
+     "!prüft die Bindung vor Ort"
+    ],
+    [
+     "gibt zurück",
+     "bucht aus",
+     "kontrolliert Kanten"
+    ]
+   ],
+   "Man sieht, wo Arbeit die Bahn wechselt. Dort entstehen Wartezeiten."
+  ]
  },
  {
   "id": "impact-mapping",
@@ -5886,7 +6789,7 @@ const M = [
    [
     "zielmodell",
     "vorher",
-    "Davor liegt «Zielmodell»."
+    "Das oberste Ziel steht am Anfang der Karte."
    ]
   ],
   "tools": [
@@ -5894,7 +6797,36 @@ const M = [
    "draw.io"
   ],
   "s": "entwurf",
-  "vis": "impact"
+  "vis": "impact",
+  "sb": [
+   "Vom Ziel rückwärts zu den Funktionen.",
+   "b",
+   [
+    "Samstags höchstens 15 Minuten warten",
+    [
+     [
+      "Gäste messen zu Hause",
+      [
+       "Grössen speichern",
+       "Messhilfe mit Bild"
+      ]
+     ],
+     [
+      "Gäste kommen verteilt",
+      [
+       "Zeitfenster wählen"
+      ]
+     ],
+     [
+      "Werkstatt rüstet am Vorabend",
+      [
+       "Liste für 17 Uhr"
+      ]
+     ]
+    ]
+   ],
+   "Jede Funktion hängt an einem Verhalten. Was nirgends hängt, wird nicht gebaut."
+  ]
  },
  {
   "id": "kontextdiagramm",
@@ -6039,12 +6971,12 @@ const M = [
    [
     "prozessanalyse",
     "danach",
-    "Danach folgt «Prozessanalyse (Ist-Aufnahme)»."
+    "Die Systemgrenze zeigt, welche Abläufe zählen."
    ],
    [
     "srs",
     "danach",
-    "Danach folgt «Anforderungsspezifikation (SRS)»."
+    "Der Kontext ist das erste Kapitel."
    ]
   ],
   "tools": [
@@ -6053,7 +6985,41 @@ const M = [
    "PlantUML"
   ],
   "s": "entwurf",
-  "vis": "context"
+  "vis": "context",
+  "sb": [
+   "Was gehört zum neuen System und was nicht?",
+   "o",
+   {
+    "c": "Reservation Arvenboden",
+    "r": [
+     [
+      "Gast",
+      "Grössen, Zeitfenster"
+     ],
+     [
+      "Schalter",
+      "Abholung, Rückgabe"
+     ],
+     [
+      "Werkstatt",
+      "Rüstliste"
+     ],
+     [
+      "Skischule",
+      "Kurslisten"
+     ],
+     [
+      "Zahlungsanbieter",
+      "Zahlung"
+     ],
+     [
+      "Buchhaltung",
+      "Tagesabschluss"
+     ]
+    ]
+   },
+   "Jeder Pfeil trägt, was fliesst. Die Kasse bleibt bewusst draussen."
+  ]
  },
  {
   "id": "business-model-canvas",
@@ -6201,12 +7167,12 @@ const M = [
    [
     "lean-canvas",
     "alternative",
-    "Alternative: «Lean Canvas»."
+    "Das Lean Canvas passt, wenn noch alles Annahme ist."
    ],
    [
     "capability-map",
     "alternative",
-    "Alternative: «Capability Map»."
+    "Die Capability Map zeigt, was man können muss, nicht womit man verdient."
    ]
   ],
   "tools": [
@@ -6214,7 +7180,50 @@ const M = [
    "Confluence"
   ],
   "s": "entwurf",
-  "vis": "bmc"
+  "vis": "bmc",
+  "sb": [
+   "Wovon lebt der Verleih, wenn man online reserviert?",
+   "f",
+   [
+    [
+     "Kundinnen und Kunden",
+     "Familien, Skischule"
+    ],
+    [
+     "Nutzen",
+     "Um neun auf der Piste"
+    ],
+    [
+     "Kanäle",
+     "Webseite, Hotels"
+    ],
+    [
+     "Beziehung",
+     "Grössen bleiben gespeichert"
+    ],
+    [
+     "Einnahmen",
+     "Miete, Versicherung"
+    ],
+    [
+     "Schlüssel",
+     "1200 Paar Ski, Werkstatt"
+    ],
+    [
+     "Tätigkeiten",
+     "Rüsten, Ausgeben"
+    ],
+    [
+     "Partner",
+     "Skischule, Hotels"
+    ],
+    [
+     "Kosten",
+     "Ersatz, Löhne, Unterhalt"
+    ]
+   ],
+   "Der Engpass wird sichtbar: Nicht die Webseite, sondern das Rüsten am Vorabend."
+  ]
  },
  {
   "id": "zustandsdiagramm",
@@ -6346,7 +7355,44 @@ const M = [
    "Enterprise Architect"
   ],
   "s": "entwurf",
-  "vis": "zustand"
+  "vis": "zustand",
+  "sb": [
+   "Was kann ein Paar Ski alles sein?",
+   "z",
+   [
+    [
+     "frei",
+     "reserviert",
+     "gerüstet"
+    ],
+    [
+     "gerüstet",
+     "abgeholt",
+     "unterwegs"
+    ],
+    [
+     "unterwegs",
+     "zurückgegeben",
+     "in Kontrolle"
+    ],
+    [
+     "in Kontrolle",
+     "in Ordnung",
+     "frei"
+    ],
+    [
+     "in Kontrolle",
+     "!Kante stumpf",
+     "in Reparatur"
+    ],
+    [
+     "in Reparatur",
+     "geschliffen",
+     "frei"
+    ]
+   ],
+   "Zwischen Rückgabe und frei liegt die Kontrolle. Ohne sie wird zu früh wieder vermietet."
+  ]
  },
  {
   "id": "domaenenmodell",
@@ -6495,7 +7541,7 @@ const M = [
    [
     "klassendiagramm",
     "danach",
-    "Danach folgt «Klassendiagramm»."
+    "Aus Fachbegriffen werden Klassen mit Verhalten."
    ]
   ],
   "tools": [
@@ -6504,7 +7550,49 @@ const M = [
    "Enterprise Architect"
   ],
   "s": "entwurf",
-  "vis": "domaene"
+  "vis": "domaene",
+  "sb": [
+   "Die Begriffe des Verleihs und ihre Beziehungen.",
+   "k",
+   {
+    "k": [
+     [
+      "Gast",
+      [
+       "Name"
+      ]
+     ],
+     [
+      "Person",
+      [
+       "Grösse",
+       "Gewicht",
+       "Schuhlänge"
+      ]
+     ],
+     [
+      "Reservation",
+      [
+       "Datum",
+       "Zeitfenster"
+      ]
+     ],
+     [
+      "Satz",
+      [
+       "Ski",
+       "Schuhe",
+       "Stöcke"
+      ]
+     ]
+    ],
+    "r": [
+     "Ein Gast reserviert für eine bis viele Personen.",
+     "Eine Reservation enthält je Person einen Satz."
+    ]
+   },
+   "Gast und Person sind getrennt: Sandra bezahlt, drei Leute fahren."
+  ]
  },
  {
   "id": "customer-journey-map",
@@ -6655,7 +7743,44 @@ const M = [
    "Miro",
    "Figma"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Ein Samstag aus Sicht von Sandra Keller.",
+   "t",
+   [
+    [
+     "Zeit",
+     "Was geschieht",
+     "Gefühl"
+    ],
+    [
+     "Fr 21:00",
+     "sucht Schuhgrössen",
+     "unsicher"
+    ],
+    [
+     "Sa 08:15",
+     "findet keinen Parkplatz",
+     "gehetzt"
+    ],
+    [
+     "Sa 08:30",
+     "!steht 50 Minuten an",
+     "!verzweifelt"
+    ],
+    [
+     "Sa 09:20",
+     "Kinder verpassen den Anfang",
+     "wütend"
+    ],
+    [
+     "Sa 16:00",
+     "gibt in zwei Minuten zurück",
+     "versöhnt"
+    ]
+   ],
+   "Der tiefste Punkt hat eine Uhrzeit. Dort setzt die erste Version an."
+  ]
  },
  {
   "id": "entscheidungstabelle",
@@ -6806,7 +7931,49 @@ const M = [
    "Excel",
    "Confluence"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Was zahlt, wer absagt?",
+   "t",
+   [
+    [
+     "",
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    [
+     "Bis 18 Uhr am Vortag",
+     "ja",
+     "nein",
+     "nein",
+     "–"
+    ],
+    [
+     "Krank mit Zeugnis",
+     "–",
+     "ja",
+     "nein",
+     "–"
+    ],
+    [
+     "Bergbahn geschlossen",
+     "nein",
+     "nein",
+     "nein",
+     "!ja"
+    ],
+    [
+     "Zu zahlen",
+     "0 %",
+     "0 %",
+     "50 %",
+     "!0 %"
+    ]
+   ],
+   "Alle Fälle sind abgedeckt, auch die geschlossene Bahn."
+  ]
  },
  {
   "id": "datenmodell",
@@ -6948,7 +8115,7 @@ const M = [
    [
     "klassendiagramm",
     "vorher",
-    "Davor liegt «Klassendiagramm»."
+    "Klassen geben Tabellen und Beziehungen vor."
    ]
   ],
   "tools": [
@@ -6956,7 +8123,56 @@ const M = [
    "Enterprise Architect",
    "PlantUML"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Was muss gespeichert werden?",
+   "k",
+   {
+    "k": [
+     [
+      "gast",
+      [
+       "gast_id",
+       "name",
+       "mail"
+      ]
+     ],
+     [
+      "person",
+      [
+       "person_id",
+       "gast_id",
+       "groesse_cm",
+       "gewicht_kg",
+       "schuh_cm"
+      ]
+     ],
+     [
+      "reservation",
+      [
+       "res_id",
+       "gast_id",
+       "datum",
+       "fenster"
+      ]
+     ],
+     [
+      "position",
+      [
+       "res_id",
+       "person_id",
+       "ski_nr"
+      ]
+     ]
+    ],
+    "r": [
+     "gast 1 zu n person",
+     "reservation 1 zu n position",
+     "person 1 zu n position"
+    ]
+   },
+   "Die Schuhlänge gehört zur Person, nicht zur Reservation. So ist sie nächstes Jahr noch da."
+  ]
  },
  {
   "id": "value-proposition-canvas",
@@ -7107,14 +8323,37 @@ const M = [
    [
     "lean-canvas",
     "alternative",
-    "Alternative: «Lean Canvas»."
+    "Das Lean Canvas schaut auf das ganze Geschäft statt nur auf das Angebot."
    ]
   ],
   "tools": [
    "Miro",
    "Excel"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Passt das Angebot zu dem, was Familien plagt?",
+   "t",
+   [
+    [
+     "Das plagt",
+     "Das hilft"
+    ],
+    [
+     "Schuhgrössen vergessen",
+     "gespeichertes Profil"
+    ],
+    [
+     "50 Minuten anstehen",
+     "Zeitfenster zum Abholen"
+    ],
+    [
+     "Kinder frieren",
+     "!noch nichts"
+    ]
+   ],
+   "Die Lücke bleibt stehen, statt schöngeredet zu werden."
+  ]
  },
  {
   "id": "rich-picture",
@@ -7265,7 +8504,41 @@ const M = [
    "Miro",
    "draw.io"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Alles auf ein Blatt, auch Ärger und Gerüchte.",
+   "o",
+   {
+    "c": "Schalter am Samstag",
+    "r": [
+     [
+      "Familie Keller",
+      "«Der Kurs beginnt!»"
+     ],
+     [
+      "Beni",
+      "sucht einen Mietzettel"
+     ],
+     [
+      "Nadja",
+      "Schleifmaschine läuft, hört nichts"
+     ],
+     [
+      "Skischule",
+      "20 Kinder auf einmal"
+     ],
+     [
+      "Rita",
+      "am Telefon mit dem Hotel"
+     ],
+     [
+      "Kette im Tal",
+      "wirbt mit «ohne Anstehen»"
+     ]
+    ]
+   },
+   "Der Lärm der Werkstatt steht in keinem Prozess, erklärt aber drei Missverständnisse."
+  ]
  },
  {
   "id": "sequenzdiagramm",
@@ -7422,7 +8695,52 @@ const M = [
    "draw.io",
    "Enterprise Architect"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Reservieren mit knappem Bestand.",
+   "s",
+   {
+    "a": [
+     "Gast",
+     "Webseite",
+     "Bestand",
+     "Werkstatt"
+    ],
+    "m": [
+     [
+      0,
+      1,
+      "reservieren"
+     ],
+     [
+      1,
+      2,
+      "frei am Samstag?"
+     ],
+     [
+      2,
+      1,
+      "noch 1 Satz"
+     ],
+     [
+      1,
+      2,
+      "!sperren, 10 Minuten"
+     ],
+     [
+      1,
+      0,
+      "bestätigen"
+     ],
+     [
+      1,
+      3,
+      "auf Rüstliste"
+     ]
+    ]
+   },
+   "Das kurze Sperren verhindert, dass zwei Gäste den letzten Satz erhalten."
+  ]
  },
  {
   "id": "lean-canvas",
@@ -7574,7 +8892,46 @@ const M = [
    "Miro",
    "Papier"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Ritas Neffe will daraus ein Produkt für alle Verleiher machen.",
+   "f",
+   [
+    [
+     "Problem",
+     "Samstagsschlange"
+    ],
+    [
+     "Heute",
+     "Papier und Telefon"
+    ],
+    [
+     "Kundschaft",
+     "Verleihe mit weniger als 5 Leuten"
+    ],
+    [
+     "Lösung",
+     "Grössenprofil, Zeitfenster"
+    ],
+    [
+     "Vorteil",
+     "Echter Betrieb zum Testen"
+    ],
+    [
+     "Kennzahl",
+     "Minuten bis zur Piste"
+    ],
+    [
+     "Einnahmen",
+     "Abo pro Saison"
+    ],
+    [
+     "Riskanteste Annahme",
+     "Gäste messen zu Hause richtig"
+    ]
+   ],
+   "Die riskanteste Annahme steht auf dem Blatt und wird zuerst geprüft."
+  ]
  },
  {
   "id": "klassendiagramm",
@@ -7710,7 +9067,54 @@ const M = [
    "PlantUML",
    "Enterprise Architect"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Die Struktur für das Team, das programmiert.",
+   "k",
+   {
+    "k": [
+     [
+      "Reservation",
+      [
+       "datum",
+       "bestaetigen()",
+       "absagen()"
+      ]
+     ],
+     [
+      "Position",
+      [
+       "person",
+       "satz"
+      ]
+     ],
+     [
+      "Material",
+      [
+       "nummer",
+       "zustand"
+      ]
+     ],
+     [
+      "Ski",
+      [
+       "laenge"
+      ]
+     ],
+     [
+      "Schuh",
+      [
+       "laengeCm"
+      ]
+     ]
+    ],
+    "r": [
+     "Reservation besteht aus Positionen.",
+     "Ski und Schuh sind Material."
+    ]
+   },
+   "Der Zustand sitzt beim Material. Ski und Schuh erben ihn beide."
+  ]
  },
  {
   "id": "zielmodell",
@@ -7862,7 +9266,37 @@ const M = [
    "Miro",
    "draw.io"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Zwei Ziele beissen sich.",
+   "b",
+   [
+    "Mehr Familien bedienen",
+    [
+     [
+      "Kürzer warten",
+      [
+       "Vorab reservieren",
+       "Grössen speichern"
+      ]
+     ],
+     [
+      "Sicher fahren",
+      [
+       "Bindung immer im Laden prüfen"
+      ]
+     ],
+     [
+      "!Konflikt",
+      [
+       "Prüfen kostet drei Minuten",
+       "Lösung: eigener Prüfplatz"
+      ]
+     ]
+    ]
+   ],
+   "Der Konflikt steht im Modell und verschwindet nicht in einer Sitzung."
+  ]
  },
  {
   "id": "capability-map",
@@ -8009,7 +9443,44 @@ const M = [
    "Miro",
    "PowerPoint"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Was muss der Verleih können, egal mit welchem System?",
+   "t",
+   [
+    [
+     "Fähigkeit",
+     "Reife",
+     "Wichtig"
+    ],
+    [
+     "Material beschaffen",
+     "gut",
+     "mittel"
+    ],
+    [
+     "Material rüsten",
+     "gut",
+     "hoch"
+    ],
+    [
+     "Nachfrage kennen",
+     "!fehlt",
+     "!hoch"
+    ],
+    [
+     "Ausgeben",
+     "mittel",
+     "hoch"
+    ],
+    [
+     "Abrechnen",
+     "gut",
+     "tief"
+    ]
+   ],
+   "Schwach und wichtig trifft genau einmal zu. Dorthin geht das Geld."
+  ]
  },
  {
   "id": "feature-tree",
@@ -8151,7 +9622,46 @@ const M = [
    "Miro",
    "draw.io"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Der ganze Umfang auf einem Blatt.",
+   "b",
+   [
+    "Reservation",
+    [
+     [
+      "Reservieren",
+      [
+       "Personen",
+       "Zeitfenster",
+       "Absagen"
+      ]
+     ],
+     [
+      "Profil",
+      [
+       "Grössen speichern",
+       "Messhilfe"
+      ]
+     ],
+     [
+      "Werkstatt",
+      [
+       "Rüstliste",
+       "Reparatur melden"
+      ]
+     ],
+     [
+      "Später",
+      [
+       "Zahlung",
+       "Hotel-Lieferung"
+      ]
+     ]
+    ]
+   ],
+   "Man sieht, was fehlt: Unter «Werkstatt» stand zuerst gar nichts."
+  ]
  },
  {
   "id": "wireframes",
@@ -8298,7 +9808,20 @@ const M = [
    "Figma",
    "Balsamiq"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Reservieren am Handy, grau in grau.",
+   "d",
+   [
+    "Samstag, 14. Dezember",
+    "#Mia, 128 cm, Schuh 21",
+    "#Leo, 141 cm, Schuh 23",
+    "+ Person hinzufügen",
+    "Abholen: 08:00  08:15  [08:30]",
+    "[Reservieren]"
+   ],
+   "Ohne Farben und Bilder spricht man über Reihenfolge und Inhalt statt über Blautöne."
+  ]
  },
  {
   "id": "moscow",
@@ -8441,12 +9964,12 @@ const M = [
    [
     "value-vs-effort",
     "alternative",
-    "Alternative: «Wert-Aufwand-Matrix»."
+    "Die Matrix zeigt auch den Aufwand, MoSCoW nur die Notwendigkeit."
    ],
    [
     "konfliktloesung",
     "alternative",
-    "Alternative: «Konfliktlösung bei Anforderungen»."
+    "Hilft, wenn zwei Seiten um dasselbe Must streiten."
    ]
   ],
   "tools": [
@@ -8455,7 +9978,30 @@ const M = [
    "Jira-Label"
   ],
   "s": "entwurf",
-  "vis": "moscow"
+  "vis": "moscow",
+  "sb": [
+   "Zwölf Wochen bis zum Saisonstart.",
+   "f",
+   [
+    [
+     "Must",
+     "Reservieren, Grössen, Rüstliste"
+    ],
+    [
+     "Should",
+     "Zeitfenster wählen"
+    ],
+    [
+     "Could",
+     "Grössen vom letzten Jahr übernehmen"
+    ],
+    [
+     "Won’t",
+     "Online bezahlen, diese Saison"
+    ]
+   ],
+   "Das Bezahlen liegt draussen, weil Gäste ohnehin zur Bindungsprüfung kommen müssen."
+  ]
  },
  {
   "id": "kano",
@@ -8600,7 +10146,39 @@ const M = [
    "Excel"
   ],
   "s": "entwurf",
-  "vis": "kano"
+  "vis": "kano",
+  "sb": [
+   "Was erwarten Familien, was begeistert sie?",
+   "t",
+   [
+    [
+     "Merkmal",
+     "Art",
+     "Folge"
+    ],
+    [
+     "Ski sind bereit",
+     "Basis",
+     "fehlt es, kommen sie nie wieder"
+    ],
+    [
+     "Kurze Wartezeit",
+     "Leistung",
+     "je kürzer, desto besser"
+    ],
+    [
+     "Name steht auf dem Ski",
+     "!Begeisterung",
+     "erzählen sie weiter"
+    ],
+    [
+     "Schneebericht",
+     "egal",
+     "weglassen"
+    ]
+   ],
+   "Der Name auf dem Ski kostet fast nichts und begeistert Kinder."
+  ]
  },
  {
   "id": "wsjf",
@@ -8745,14 +10323,45 @@ const M = [
    [
     "cost-of-delay",
     "alternative",
-    "Alternative: «Cost of Delay (CD3)»."
+    "CD3 rechnet mit Franken statt mit relativen Punkten."
    ]
   ],
   "tools": [
    "Excel",
    "Jira (WSJF-Feld)"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Drei Vorhaben, ein Team.",
+   "t",
+   [
+    [
+     "Vorhaben",
+     "Wert + Dringlichkeit + Risiko",
+     "Grösse",
+     "WSJF"
+    ],
+    [
+     "Grössen vorab",
+     "8 + 13 + 5 = 26",
+     "5",
+     "!5,2"
+    ],
+    [
+     "Zeitfenster",
+     "5 + 8 + 2 = 15",
+     "3",
+     "5,0"
+    ],
+    [
+     "Online bezahlen",
+     "5 + 3 + 8 = 16",
+     "8",
+     "2,0"
+    ]
+   ],
+   "Das Bezahlen wirkt wichtig, ist aber gross und kann warten."
+  ]
  },
  {
   "id": "planning-poker",
@@ -8899,7 +10508,34 @@ const M = [
    "Jira-Plugin"
   ],
   "s": "entwurf",
-  "vis": "poker"
+  "vis": "poker",
+  "sb": [
+   "«Reservation absagen», erste Runde.",
+   "r",
+   [
+    [
+     "Aline",
+     20,
+     "3"
+    ],
+    [
+     "Marco",
+     20,
+     "3"
+    ],
+    [
+     "Deniz",
+     85,
+     "13"
+    ],
+    [
+     "Zweite Runde, alle",
+     50,
+     "8"
+    ]
+   ],
+   "Deniz dachte an die Rückzahlung. Darüber hatte niemand gesprochen."
+  ]
  },
  {
   "id": "story-points",
@@ -9045,12 +10681,12 @@ const M = [
    [
     "value-vs-effort",
     "danach",
-    "Danach folgt «Wert-Aufwand-Matrix»."
+    "Die Punkte liefern die Aufwandsachse."
    ],
    [
     "cost-of-delay",
     "danach",
-    "Danach folgt «Cost of Delay (CD3)»."
+    "Die Grösse ist der Teiler bei CD3."
    ]
   ],
   "tools": [
@@ -9058,7 +10694,34 @@ const M = [
    "Azure DevOps",
    "Burndown-Chart"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Alles im Vergleich zur Referenz.",
+   "r",
+   [
+    [
+     "Grösse ändern (Referenz)",
+     15,
+     "2"
+    ],
+    [
+     "Rüstliste drucken",
+     25,
+     "3"
+    ],
+    [
+     "Reservieren für eine Person",
+     38,
+     "5"
+    ],
+    [
+     "Zeitfenster mit Bestand",
+     62,
+     "8"
+    ]
+   ],
+   "Niemand sagt Stunden. Alle vergleichen mit derselben kleinen Story."
+  ]
  },
  {
   "id": "risikoanalyse",
@@ -9213,7 +10876,38 @@ const M = [
    "Miro"
   ],
   "s": "entwurf",
-  "vis": "risiko"
+  "vis": "risiko",
+  "sb": [
+   "Was könnte den 12. Dezember verderben?",
+   "t",
+   [
+    [
+     "Risiko",
+     "Wahrsch.",
+     "Schaden",
+     "Massnahme"
+    ],
+    [
+     "Gäste messen falsch",
+     "hoch",
+     "mittel",
+     "Messhilfe, Reservepaare"
+    ],
+    [
+     "Kein Internet am Schalter",
+     "mittel",
+     "hoch",
+     "!Liste um 17 Uhr drucken"
+    ],
+    [
+     "Beni fällt aus",
+     "tief",
+     "hoch",
+     "zweite Person einarbeiten"
+    ]
+   ],
+   "Zu jedem Risiko gibt es eine Massnahme, die vor dem Start erledigt sein kann."
+  ]
  },
  {
   "id": "dot-voting",
@@ -9363,7 +11057,34 @@ const M = [
    "Miro",
    "Confluence"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Sechs Leute, je drei Punkte.",
+   "r",
+   [
+    [
+     "Grössen speichern",
+     88,
+     "7 Punkte"
+    ],
+    [
+     "Schalter für Reservierte",
+     75,
+     "6 Punkte"
+    ],
+    [
+     "Ski ins Hotel",
+     38,
+     "3 Punkte"
+    ],
+    [
+     "Glühwein",
+     25,
+     "2 Punkte"
+    ]
+   ],
+   "18 Punkte in fünf Minuten. Rita klebte als Letzte, damit niemand ihr folgt."
+  ]
  },
  {
   "id": "rice",
@@ -9512,19 +11233,50 @@ const M = [
    [
     "value-vs-effort",
     "alternative",
-    "Alternative: «Wert-Aufwand-Matrix»."
+    "Die Matrix reicht, wenn Zahlen zu Reichweite und Wirkung fehlen."
    ],
    [
     "cost-of-delay",
     "alternative",
-    "Alternative: «Cost of Delay (CD3)»."
+    "Cost of Delay passt besser, wenn die Zeit den Wert bestimmt."
    ]
   ],
   "tools": [
    "Excel",
    "Jira"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Reichweite, Wirkung, Sicherheit, Aufwand.",
+   "t",
+   [
+    [
+     "Idee",
+     "R × I × C",
+     "Aufwand",
+     "RICE"
+    ],
+    [
+     "Grössen vorab",
+     "3000 × 2 × 80 %",
+     "2",
+     "!2400"
+    ],
+    [
+     "Zeitfenster",
+     "3000 × 1 × 50 %",
+     "1",
+     "1500"
+    ],
+    [
+     "Import Skischule",
+     "600 × 3 × 80 %",
+     "1,5",
+     "960"
+    ]
+   ],
+   "Beim Zeitfenster ist die Sicherheit tief. Ein Test am Samstag würde sie erhöhen."
+  ]
  },
  {
   "id": "kosten-nutzen",
@@ -9673,13 +11425,44 @@ const M = [
    [
     "gap-analyse",
     "vorher",
-    "Davor liegt «Gap-Analyse»."
+    "Die Lücke zeigt, wofür das Geld gebraucht wird."
    ]
   ],
   "tools": [
    "Excel"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Lohnt sich das für einen kleinen Betrieb?",
+   "t",
+   [
+    [
+     "Posten",
+     "Franken"
+    ],
+    [
+     "Einmalige Kosten",
+     "90’000"
+    ],
+    [
+     "Laufende Kosten pro Jahr",
+     "10’000"
+    ],
+    [
+     "Nutzen pro Jahr",
+     "48’000"
+    ],
+    [
+     "Netto pro Jahr",
+     "38’000"
+    ],
+    [
+     "Zurückbezahlt nach",
+     "!2,4 Jahren"
+    ]
+   ],
+   "Der Nutzen ist hergeleitet: 12 Familien mehr pro Samstag, 20 Samstage, 200 Franken."
+  ]
  },
  {
   "id": "affinity-estimation",
@@ -9830,7 +11613,38 @@ const M = [
    "Miro",
    "Jira"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "40 Stories in 30 Minuten, schweigend sortiert.",
+   "t",
+   [
+    [
+     "Klein",
+     "Mittel",
+     "Gross",
+     "Unklar"
+    ],
+    [
+     "Grösse ändern",
+     "Rüstliste",
+     "Zeitfenster",
+     "!Rückzahlung"
+    ],
+    [
+     "Name anzeigen",
+     "Absagen",
+     "Import Skischule",
+     "Hotel-Lieferung"
+    ],
+    [
+     "Bestätigung",
+     "Messhilfe",
+     "Online bezahlen",
+     ""
+    ]
+   ],
+   "Die Spalte «Unklar» zeigt, worüber man als Nächstes reden muss."
+  ]
  },
  {
   "id": "value-vs-effort",
@@ -9982,7 +11796,41 @@ const M = [
    "Miro",
    "Haftnotizen"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Zwölf Ideen, vier Felder.",
+   "m",
+   [
+    [
+     "Sofort machen",
+     [
+      "Grössen speichern",
+      "Name auf dem Ski"
+     ]
+    ],
+    [
+     "Planen",
+     [
+      "Zeitfenster",
+      "Import Skischule"
+     ]
+    ],
+    [
+     "Nebenbei",
+     [
+      "Bestätigung per SMS"
+     ]
+    ],
+    [
+     "Lassen",
+     [
+      "Foto-Vermessung",
+      "Schneebericht"
+     ]
+    ]
+   ],
+   "Die Foto-Vermessung war die Lieblingsidee. Jetzt liegt sie sichtbar bei «Lassen»."
+  ]
  },
  {
   "id": "cost-of-delay",
@@ -10128,7 +11976,38 @@ const M = [
    "Excel",
    "Miro"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Was kostet eine Woche Warten?",
+   "t",
+   [
+    [
+     "Vorhaben",
+     "Verlust pro Woche",
+     "Dauer",
+     "Pro Woche Arbeit"
+    ],
+    [
+     "Grössen vorab",
+     "9’000",
+     "3 Wochen",
+     "!3’000"
+    ],
+    [
+     "Import Skischule",
+     "12’000",
+     "6 Wochen",
+     "2’000"
+    ],
+    [
+     "Online bezahlen",
+     "5’000",
+     "5 Wochen",
+     "1’000"
+    ]
+   ],
+   "Die Skischule bringt mehr, dauert aber doppelt so lang. Grössen kommen zuerst."
+  ]
  },
  {
   "id": "product-backlog",
@@ -10282,12 +12161,12 @@ const M = [
    [
     "gap-analyse",
     "vorher",
-    "Davor liegt «Gap-Analyse»."
+    "Jede Lücke wird zu einem Eintrag."
    ],
    [
     "value-vs-effort",
     "danach",
-    "Danach folgt «Wert-Aufwand-Matrix»."
+    "Die Matrix ordnet die Einträge."
    ]
   ],
   "tools": [
@@ -10295,7 +12174,44 @@ const M = [
    "Azure DevOps",
    "Trello"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Oben fein, unten grob.",
+   "t",
+   [
+    [
+     "Rang",
+     "Eintrag",
+     "Grösse"
+    ],
+    [
+     "1",
+     "Reservieren für eine Person",
+     "5"
+    ],
+    [
+     "2",
+     "Rüstliste drucken",
+     "3"
+    ],
+    [
+     "3",
+     "Mehrere Personen",
+     "5"
+    ],
+    [
+     "4",
+     "Absagen mit Frist",
+     "8"
+    ],
+    [
+     "…",
+     "Skischule",
+     "!noch nicht geschätzt"
+    ]
+   ],
+   "Nur was bald drankommt, ist ausgearbeitet."
+  ]
  },
  {
   "id": "refinement",
@@ -10446,7 +12362,34 @@ const M = [
    "Miro",
    "Planning-Poker-App"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Eine Stunde am Mittwoch.",
+   "t",
+   [
+    [
+     "Vorher",
+     "Nachher"
+    ],
+    [
+     "«Absagen»",
+     "«Bis 18 Uhr am Vortag kostenlos absagen»"
+    ],
+    [
+     "Grösse unbekannt",
+     "8, davon 5 für die Rückzahlung"
+    ],
+    [
+     "Eine Story",
+     "!Zwei: Absagen, Rückzahlen"
+    ],
+    [
+     "Frage zum Sturm",
+     "Rita klärt bis Freitag"
+    ]
+   ],
+   "Die Story ist danach kleiner, und die offene Frage hat einen Namen."
+  ]
  },
  {
   "id": "story-mapping",
@@ -10595,12 +12538,12 @@ const M = [
    [
     "design-thinking",
     "vorher",
-    "Davor liegt «Design Thinking»."
+    "Der getestete Entwurf gibt den Weg der Nutzer vor."
    ],
    [
     "feature-tree",
     "alternative",
-    "Alternative: «Feature Tree»."
+    "Der Baum zeigt den Umfang, die Map den Weg durch das Produkt."
    ]
   ],
   "tools": [
@@ -10609,7 +12552,38 @@ const M = [
    "StoriesOnBoard"
   ],
   "s": "entwurf",
-  "vis": "storymap"
+  "vis": "storymap",
+  "sb": [
+   "Der Weg der Familie quer, die Versionen nach unten.",
+   "t",
+   [
+    [
+     "",
+     "Reservieren",
+     "Abholen",
+     "Zurückgeben"
+    ],
+    [
+     "Zum Start",
+     "eine Person",
+     "Liste abhaken",
+     "Haken setzen"
+    ],
+    [
+     "Im Januar",
+     "Familie, Zeitfenster",
+     "eigener Schalter",
+     "Schaden melden"
+    ],
+    [
+     "Nächste Saison",
+     "Skischule",
+     "Hotel-Lieferung",
+     "Rückgabebox"
+    ]
+   ],
+   "Jede Zeile ergibt für sich einen brauchbaren Samstag."
+  ]
  },
  {
   "id": "roadmap",
@@ -10761,7 +12735,7 @@ const M = [
    [
     "capability-map",
     "vorher",
-    "Davor liegt «Capability Map»."
+    "Schwache, wichtige Fähigkeiten setzen die Etappen."
    ]
   ],
   "tools": [
@@ -10769,7 +12743,34 @@ const M = [
    "Confluence"
   ],
   "s": "entwurf",
-  "vis": "roadmap"
+  "vis": "roadmap",
+  "sb": [
+   "Ziele statt Funktionen.",
+   "t",
+   [
+    [
+     "Bis",
+     "Ziel",
+     "Woran wir es merken"
+    ],
+    [
+     "12. Dezember",
+     "Einzelgäste stehen nicht mehr an",
+     "100 Reservationen pro Woche"
+    ],
+    [
+     "Ende Januar",
+     "Familien sind um neun auf der Piste",
+     "Wartezeit unter 15 Minuten"
+    ],
+    [
+     "Nächster Winter",
+     "Skischule reserviert selbst",
+     "kein Fax mehr"
+    ]
+   ],
+   "Wie das Ziel erreicht wird, bleibt offen. Der Termin für den Saisonstart nicht."
+  ]
  },
  {
   "id": "sprint-planning",
@@ -10920,7 +12921,34 @@ const M = [
   "tools": [
    "Jira"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Sprint 4, zwei Wochen.",
+   "f",
+   [
+    [
+     "Ziel",
+     "Beni gibt am Samstag 20 reservierte Sätze ohne Papier aus."
+    ],
+    [
+     "Dabei",
+     "Rüstliste, Abholung, Grösse ändern"
+    ],
+    [
+     "Platz für",
+     "18 Punkte, geplant 16"
+    ],
+    [
+     "Risiko",
+     "Testgerät am Schalter fehlt noch"
+    ],
+    [
+     "Nicht dabei",
+     "Absagen"
+    ]
+   ],
+   "Das Ziel lässt sich am Samstag am Schalter überprüfen."
+  ]
  },
  {
   "id": "release-planning",
@@ -11070,19 +13098,51 @@ const M = [
    [
     "feature-tree",
     "vorher",
-    "Davor liegt «Feature Tree»."
+    "Der Baum zeigt, welche Äste ins Release gehören."
    ],
    [
     "mvp-poc",
     "vorher",
-    "Davor liegt «MVP und Proof of Concept»."
+    "Das Ergebnis entscheidet, was als Nächstes gebaut wird."
    ]
   ],
   "tools": [
    "Jira",
    "Miro"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Was schaffen wir bis zum 12. Dezember?",
+   "t",
+   [
+    [
+     "Sprint",
+     "Inhalt",
+     "Punkte"
+    ],
+    [
+     "1 bis 2",
+     "Reservieren, eine Person",
+     "30"
+    ],
+    [
+     "3 bis 4",
+     "Rüstliste, Abholung",
+     "32"
+    ],
+    [
+     "5",
+     "Mehrere Personen",
+     "15"
+    ],
+    [
+     "6",
+     "!Puffer und Probesamstag",
+     "0"
+    ]
+   ],
+   "Ein ganzer Sprint bleibt frei. Der Probesamstag findet vor dem ersten Schnee statt."
+  ]
  },
  {
   "id": "mvp-poc",
@@ -11235,7 +13295,34 @@ const M = [
    "Jira",
    "Figma"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Die kleinste Version, die etwas beweist.",
+   "f",
+   [
+    [
+     "Annahme",
+     "Familien messen zu Hause richtig."
+    ],
+    [
+     "Kleinste Version",
+     "Formular im Netz, Nadja überträgt von Hand"
+    ],
+    [
+     "Dauer",
+     "Zwei Samstage"
+    ],
+    [
+     "Erfolg, wenn",
+     "8 von 10 Paar Schuhen passen"
+    ],
+    [
+     "Ergebnis",
+     "!6 von 10. Messhilfe zuerst."
+    ]
+   ],
+   "Kein Programmcode, trotzdem eine klare Antwort."
+  ]
  },
  {
   "id": "review",
@@ -11376,7 +13463,7 @@ const M = [
    [
     "anforderungsreview",
     "alternative",
-    "Alternative: «Anforderungsreview (Inspektion)»."
+    "Das Anforderungsreview arbeitet mit einer Prüfliste nur für Anforderungen."
    ]
   ],
   "tools": [
@@ -11384,7 +13471,34 @@ const M = [
    "Confluence",
    "Jira"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Drei Leute lesen die Absage-Regel, 45 Minuten.",
+   "t",
+   [
+    [
+     "Fund",
+     "Schwere",
+     "Wer"
+    ],
+    [
+     "«Rechtzeitig» ist nicht definiert",
+     "hoch",
+     "Rita"
+    ],
+    [
+     "Frist fehlt für Gruppen",
+     "mittel",
+     "Skischule"
+    ],
+    [
+     "Tippfehler «Bindug»",
+     "tief",
+     "Aline"
+    ]
+   ],
+   "Der Schreiber erklärt nichts. Was unklar ist, ist ein Fund."
+  ]
  },
  {
   "id": "prototyping",
@@ -11525,17 +13639,17 @@ const M = [
    [
     "design-thinking",
     "vorher",
-    "Davor liegt «Design Thinking»."
+    "Die gewählte Idee wird als Prototyp greifbar."
    ],
    [
     "wireframes",
     "vorher",
-    "Davor liegt «Wireframes und Mockups»."
+    "Aus dem grauen Entwurf wird etwas zum Ausprobieren."
    ],
    [
     "mvp-poc",
     "alternative",
-    "Alternative: «MVP und Proof of Concept»."
+    "Ein MVP misst echtes Verhalten, ein Prototyp nur die Reaktion."
    ]
   ],
   "tools": [
@@ -11543,7 +13657,34 @@ const M = [
    "Balsamiq",
    "Papier"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Reservation aus Papier, getestet am Skilift.",
+   "f",
+   [
+    [
+     "Gebaut in",
+     "40 Minuten, mit Schere und Haftnotizen"
+    ],
+    [
+     "Getestet mit",
+     "5 Eltern im Sessellift"
+    ],
+    [
+     "Klappt",
+     "Zeitfenster wählen"
+    ],
+    [
+     "Klappt nicht",
+     "!«Schuh in cm»: Alle tippen 38"
+    ],
+    [
+     "Geändert",
+     "Bild eines Fusses auf einem Lineal"
+    ]
+   ],
+   "Der Fehler kostete fünf Haftnotizen."
+  ]
  },
  {
   "id": "traceability",
@@ -11707,7 +13848,38 @@ const M = [
    "Excel"
   ],
   "s": "entwurf",
-  "vis": "trace"
+  "vis": "trace",
+  "sb": [
+   "Vom Ziel bis zum Test und zurück.",
+   "t",
+   [
+    [
+     "Ziel",
+     "Anforderung",
+     "Story",
+     "Test"
+    ],
+    [
+     "Kürzer warten",
+     "F-01 Reservieren",
+     "S-3",
+     "T-7"
+    ],
+    [
+     "Kürzer warten",
+     "F-04 Zeitfenster",
+     "S-9",
+     "T-12"
+    ],
+    [
+     "Sicher fahren",
+     "F-11 Bindung prüfen",
+     "S-14",
+     "!fehlt"
+    ]
+   ],
+   "Die leere Zelle springt ins Auge: ausgerechnet bei der Sicherheit."
+  ]
  },
  {
   "id": "change-management",
@@ -11842,7 +14014,7 @@ const M = [
    [
     "konfliktloesung",
     "vorher",
-    "Davor liegt «Konfliktlösung bei Anforderungen»."
+    "Der Entscheid löst oft einen Änderungsantrag aus."
    ]
   ],
   "tools": [
@@ -11850,7 +14022,34 @@ const M = [
    "ServiceNow",
    "Excel"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Im Oktober möchte Rita auch Schlitten vermieten.",
+   "f",
+   [
+    [
+     "Antrag",
+     "Schlitten reservierbar machen"
+    ],
+    [
+     "Grund",
+     "Hotel fragt danach"
+    ],
+    [
+     "Auswirkung",
+     "Schlitten haben keine Grösse. Das Profil ist betroffen."
+    ],
+    [
+     "Aufwand",
+     "8 Punkte, verschiebt das Zeitfenster"
+    ],
+    [
+     "Entscheid",
+     "!Nächste Saison. Schlitten bis dahin per Telefon."
+    ]
+   ],
+   "Rita entscheidet, nachdem sie den Preis kennt."
+  ]
  },
  {
   "id": "abnahmetest",
@@ -11996,19 +14195,46 @@ const M = [
    [
     "gherkin-bdd",
     "vorher",
-    "Davor liegt «Gherkin und BDD»."
+    "Die Szenarien sind fertige Testfälle."
    ],
    [
     "srs",
     "vorher",
-    "Davor liegt «Anforderungsspezifikation (SRS)»."
+    "Die Spezifikation sagt, wogegen geprüft wird."
    ]
   ],
   "tools": [
    "Jira",
    "Cucumber"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Beni spielt den letzten Samstag durch.",
+   "t",
+   [
+    [
+     "Fall",
+     "Erwartet",
+     "Ergebnis"
+    ],
+    [
+     "Familie holt ab",
+     "unter 5 Minuten",
+     "4 Minuten"
+    ],
+    [
+     "Schuh passt nicht",
+     "Tausch, Profil geändert",
+     "in Ordnung"
+    ],
+    [
+     "Internet weg",
+     "gedruckte Liste reicht",
+     "!Liste zeigt keine Schuhgrösse"
+    ]
+   ],
+   "Der Mangel tauchte auf, weil jemand den Stecker zog."
+  ]
  },
  {
   "id": "usability-test",
@@ -12159,14 +14385,41 @@ const M = [
    [
     "wireframes",
     "vorher",
-    "Davor liegt «Wireframes und Mockups»."
+    "Schon graue Skizzen lassen sich testen."
    ]
   ],
   "tools": [
    "Figma",
    "Miro"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Fünf Personen, eine Aufgabe: Reserviere für zwei Kinder.",
+   "r",
+   [
+    [
+     "Datum wählen",
+     100,
+     "5 von 5"
+    ],
+    [
+     "Zweites Kind hinzufügen",
+     60,
+     "3 von 5"
+    ],
+    [
+     "Schuhlänge angeben",
+     20,
+     "1 von 5"
+    ],
+    [
+     "Absenden",
+     80,
+     "4 von 5"
+    ]
+   ],
+   "Bei der Schuhlänge scheitern vier von fünf. Mehr Testpersonen braucht es dafür nicht."
+  ]
  },
  {
   "id": "retrospektive",
@@ -12315,7 +14568,29 @@ const M = [
    "Miro",
    "Confluence"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Nach dem ersten echten Samstag.",
+   "t",
+   [
+    [
+     "Behalten",
+     "Ändern",
+     "Ausprobieren"
+    ],
+    [
+     "Beni in jeder Demo",
+     "Liste erst um 17:40 fertig",
+     "!Druck automatisch um 17 Uhr"
+    ],
+    [
+     "Probesamstag",
+     "Zu viele halbfertige Stories",
+     "Höchstens drei gleichzeitig"
+    ]
+   ],
+   "Zwei Versuche mit Namen und Datum, nicht zwölf gute Vorsätze."
+  ]
  },
  {
   "id": "anforderungsreview",
@@ -12458,7 +14733,38 @@ const M = [
    "Confluence",
    "Word"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Die Anforderungen gegen eine Prüfliste.",
+   "t",
+   [
+    [
+     "Anforderung",
+     "Eindeutig",
+     "Prüfbar",
+     "Nötig"
+    ],
+    [
+     "F-01 Reservieren bis 20 Uhr",
+     "ja",
+     "ja",
+     "ja"
+    ],
+    [
+     "F-08 Einfache Bedienung",
+     "!nein",
+     "!nein",
+     "ja"
+    ],
+    [
+     "F-15 Schneebericht",
+     "ja",
+     "ja",
+     "!nein"
+    ]
+   ],
+   "F-08 wird umgeschrieben, F-15 gestrichen. Beides vor der ersten Zeile Code."
+  ]
  },
  {
   "id": "konfliktloesung",
@@ -12611,7 +14917,39 @@ const M = [
    "Miro",
    "Excel"
   ],
-  "s": "entwurf"
+  "s": "entwurf",
+  "sb": [
+   "Beni will mehr Zeit pro Gast, Rita kürzere Schlangen.",
+   "t",
+   [
+    [
+     "",
+     "Beni",
+     "Rita"
+    ],
+    [
+     "Fordert",
+     "keine festen Zeitfenster",
+     "15 Minuten pro Familie"
+    ],
+    [
+     "Befürchtet",
+     "falsch eingestellte Bindungen",
+     "Familien gehen zur Kette"
+    ],
+    [
+     "Gemeinsam",
+     "!Niemand soll sich verletzen",
+     "!Niemand soll warten"
+    ],
+    [
+     "Lösung",
+     "eigener Prüfplatz mit Nadja",
+     "Zeitfenster gilt nur für die Ausgabe"
+    ]
+   ],
+   "Die Lösung stand in keiner der beiden Forderungen."
+  ]
  },
  {
   "id": "jira",
@@ -13400,3 +15738,4 @@ const M = [
  }
 ];
 const SETS = [{"id":"workshop-koffer","n":"Workshop-Koffer","m":"W","s":["workshop","event-storming","story-mapping","impact-mapping","moscow","persona","miro","brainstorming","dot-voting","fokusgruppe","empathy-map","example-mapping","design-thinking","lean-canvas"]},{"id":"backlog-aufbauen","n":"Backlog aufbauen","m":"B","s":["persona","user-stories","akzeptanzkriterien","story-splitting","story-mapping","product-backlog","refinement","dor-dod","example-mapping","jobs-to-be-done","spike","gherkin-bdd","wireframes"]},{"id":"schaetzen-planen","n":"Schätzen und Planen","m":"S","s":["planning-poker","story-points","wsjf","roadmap","sprint-planning","risikoanalyse","rice","affinity-estimation","release-planning","kosten-nutzen","retrospektive","value-vs-effort","cost-of-delay","mvp-poc"]},{"id":"spezifikation-klassisch","n":"Spezifikation klassisch","m":"K","s":["kontextdiagramm","use-case-diagramm","use-cases","aktivitaetsdiagramm","nfr","pflichtenheft","review","traceability","entscheidungstabelle","datenmodell","sequenzdiagramm","anforderungsschablonen","srs","anforderungsreview","klassendiagramm"]},{"id":"prozesse-verstehen","n":"Prozesse verstehen","m":"P","s":["beobachtung","event-storming","aktivitaetsdiagramm","bpmn","geschaeftsregeln","glossar","rich-picture","customer-journey-map","contextual-inquiry","value-proposition-canvas","prozessanalyse","gap-analyse","root-cause-analyse","capability-map"]}];
+const VERGLEICHE = [{"a":"user-stories","b":"use-cases","satz":"Kannst du nachfragen, reicht die Story. Muss das Papier allein sprechen, nimm den Use Case."},{"a":"moscow","b":"wsjf","satz":"MoSCoW sagt, was fehlen darf. WSJF sagt, was zuerst kommt."},{"a":"interview","b":"beobachtung","satz":"Im Interview hörst du, was jemand glaubt zu tun. Beim Beobachten siehst du es."},{"a":"interview","b":"fragebogen","satz":"Das Interview findet die Frage. Der Fragebogen zählt die Antworten."},{"a":"five-whys","b":"root-cause-analyse","satz":"Eine Kette von Gründen: 5 Whys. Mehrere mögliche Ursachen: Ishikawa."},{"a":"persona","b":"empathy-map","satz":"Die Persona sagt, für wen ihr baut. Die Empathy Map zeigt einen einzigen Moment."},{"a":"planning-poker","b":"affinity-estimation","satz":"Fünf Stories genau: Poker. Vierzig Stories grob: Affinity."},{"a":"aktivitaetsdiagramm","b":"bpmn","satz":"Bleibt der Ablauf im System, reicht das Aktivitätsdiagramm. Wechselt er die Abteilung, nimm BPMN."},{"a":"wireframes","b":"prototyping","satz":"Über ein Wireframe spricht man. Einen Prototyp probiert man aus."},{"a":"spike","b":"mvp-poc","satz":"Der Spike beantwortet eine Frage im Team. Das MVP stellt sie echten Gästen."},{"a":"review","b":"abnahmetest","satz":"Das Review prüft Papier, bevor es teuer wird. Der Abnahmetest prüft das Ergebnis."},{"a":"usability-test","b":"fokusgruppe","satz":"Willst du wissen, ob es geht, lass es tun. Willst du wissen, was sie denken, lass sie reden."},{"a":"business-model-canvas","b":"lean-canvas","satz":"Besteht das Geschäft schon, nimm das Business Model Canvas. Ist noch alles Annahme, das Lean Canvas."},{"a":"glossar","b":"domaenenmodell","satz":"Das Glossar erklärt die Wörter. Das Domänenmodell zeigt, wie sie zusammenhängen."},{"a":"domaenenmodell","b":"datenmodell","satz":"Das Domänenmodell versteht der Fachbereich. Das Datenmodell braucht die Datenbank."},{"a":"akzeptanzkriterien","b":"gherkin-bdd","satz":"Kriterien liest ein Mensch. Gherkin führt auch der Computer aus."},{"a":"roadmap","b":"release-planning","satz":"Die Roadmap nennt Ziele. Der Releaseplan rechnet, was hineinpasst."},{"a":"product-backlog","b":"story-mapping","satz":"Das Backlog zeigt die Reihenfolge. Die Story Map zeigt, ob ein ganzer Weg entsteht."},{"a":"pflichtenheft","b":"srs","satz":"Zwei Firmen, ein Vertrag: Lasten- und Pflichtenheft. Ein Team, eine Referenz: SRS."},{"a":"value-vs-effort","b":"rice","satz":"Zwölf Ideen an der Wand: Matrix. Streit über Zahlen: RICE."},{"a":"cost-of-delay","b":"kosten-nutzen","satz":"Cost of Delay fragt, was Warten kostet. Kosten-Nutzen fragt, ob es sich überhaupt lohnt."},{"a":"brainstorming","b":"workshop","satz":"Brainstorming liefert Ideen. Ein Workshop muss mit einem Entscheid enden."},{"a":"entscheidungstabelle","b":"geschaeftsregeln","satz":"Eine Regel, ein Satz. Kommen mehrere Bedingungen zusammen, wird es eine Tabelle."},{"a":"zustandsdiagramm","b":"aktivitaetsdiagramm","satz":"Folgst du einem Ding, zeichne Zustände. Folgst du der Arbeit, zeichne Aktivitäten."}];

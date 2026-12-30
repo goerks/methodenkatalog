@@ -14,6 +14,32 @@ const ARTEN = { vorher: 'vorher', danach: 'danach', ergaenzt: 'ergaenzt', 'ergä
 const STATUS = ['entwurf', 'geprueft', 'veroeffentlicht'];
 const LINKS_MIN = 3, LINKS_MAX = 7, TOOL_MIN = 2, KT_MAX = 105, KS_MAX = 38, GW_MAX = 60, RG_MAX = 62, VK_MAX = 44, BN_MAX = 78;
 
+// Schaustück: das ausgefüllte Beispiel einer Methode. Schreibweise je Form siehe README, «!» am Anfang hebt hervor.
+const FORM = {gespraech: 'q', liste: 'l', tabelle: 't', felder: 'f', ablauf: 'w', vierfelder: 'm', baum: 'b', code: 'c', balken: 'r', sequenz: 's', stern: 'o', klassen: 'k', zustaende: 'z', bildschirm: 'd'};
+function schaustueck(id, raw) {
+  const kopf = k => (raw.match(new RegExp('^' + k + ': (.*)$', 'm')) || [])[1] || '';
+  const t = FORM[kopf('Form')], lage = kopf('Lage'), weil = kopf('Gelungen weil');
+  if (!t) { err(id, `Schaustück: Form «${kopf('Form')}» unbekannt (${Object.keys(FORM).join(', ')})`); return null; }
+  if (!lage || !weil) err(id, 'Schaustück braucht «Lage:» und «Gelungen weil:»');
+  const body = raw.split('\n').slice(3), li = body.map(l => l.match(/^- (.*)$/)).filter(Boolean).map(x => x[1]);
+  const zwei = l => l.split(' :: '), pf = l => { const [w, x] = zwei(l), [a, b] = w.split(' > '); return [a, b, x]; };
+  const nest = () => { const o = []; for (const l of body) { const a = l.match(/^- (.*)$/), b = l.match(/^  - (.*)$/); if (a) o.push([a[1], []]); else if (b && o.length) o[o.length - 1][1].push(b[1]); } return o; };
+  let d;
+  if ('lwd'.includes(t)) d = li;
+  else if ('qf'.includes(t)) d = li.map(zwei);
+  else if (t === 't') { d = body.filter(l => l.startsWith('|')).map(l => l.replace(/^\|\s?|\s?\|$/g, '').split('|').map(x => x.trim())).filter(r => !r.every(x => x === '---')); if (d.some(r => r.length !== d[0].length)) err(id, 'Schaustück: Tabellenzeilen haben verschieden viele Spalten'); }
+  else if (t === 'm') { d = nest(); if (d.length !== 4) err(id, 'Schaustück: vierfelder braucht genau 4 Felder'); }
+  else if (t === 'b') d = [kopf('Wurzel'), nest()];
+  else if (t === 'c') d = (raw.match(/```\n([\s\S]*?)\n```/) || [])[1] || '';
+  else if (t === 'r') d = li.map(l => { const [a, v, x] = l.split(' :: '); if (!(Number(v) >= 0 && Number(v) <= 100)) err(id, `Schaustück: Balkenwert «${v}» muss 0 bis 100 sein`); return [a, Number(v), x]; });
+  else if (t === 's') { const a = kopf('Beteiligte').split(' | '); d = {a, m: li.map(l => { const [x, y, z] = pf(l); if (!a.includes(x) || !a.includes(y)) err(id, `Schaustück: unbekannte Beteiligte in «${l}»`); return [a.indexOf(x), a.indexOf(y), z]; })}; }
+  else if (t === 'o') d = {c: kopf('Mitte'), r: li.map(zwei)};
+  else if (t === 'k') d = {k: li.map(l => { const [n, a] = zwei(l); return [n, a.split(' | ')]; }), r: [...raw.matchAll(/^Beziehung: (.*)$/gm)].map(x => x[1])};
+  else d = li.map(l => { const [a, b, e] = pf(l); return [a, e, b]; });
+  if (!d || (Array.isArray(d) && !d.length)) err(id, 'Schaustück ist leer');
+  return [lage, t, d, weil];
+}
+
 const errors = [];
 const err = (id, msg) => errors.push(`${id}: ${msg}`);
 
@@ -61,6 +87,7 @@ function parseFile(file, folder) {
     o: Number(meta.reihenfolge) || 999
   };
   if (meta.grafik) m.vis = meta.grafik;
+  if (!isTool) { if (sec['Schaustück']) m.sb = schaustueck(id, sec['Schaustück']); else err(id, 'Abschnitt «Schaustück» fehlt'); }
 
   for (const l of lines('Verknüpfungen')) {
     const x = l.match(/^-\s+([\wäöü]+):\s+\[\[([^\]]+)\]\]\s*(.*)/);
@@ -163,9 +190,12 @@ for (const m of all) { if (nrs.has(m.nr)) err(m.id, `Kartennummer ${m.nr} ist sc
 const sets = JSON.parse(readFileSync(join(ROOT, 'methoden', 'sets.json'), 'utf8'));
 for (const s of sets) for (const id of s.s) if (!ids.has(id)) err('sets.json', `Set «${s.n}» enthält unbekannte ID «${id}»`);
 if (errors.length) { console.error(`\n${errors.length} Fehler:\n- ` + errors.join('\n- ')); process.exit(1); }
+const vergl = JSON.parse(readFileSync(join(ROOT, 'methoden', 'vergleiche.json'), 'utf8'));
+for (const v of vergl) { for (const id of [v.a, v.b]) if (!ids.has(id) || ids.get(id).f === 'werkzeug') err('vergleiche.json', `«${id}» ist keine Methode`); if (v.a === v.b || !v.satz) err('vergleiche.json', `Eintrag ${v.a} / ${v.b} ist unvollständig`); }
+if (errors.length) { console.error(`\n${errors.length} Fehler:\n- ` + errors.join('\n- ')); process.exit(1); }
 const ki = m => KAT_ORDER.indexOf(Object.keys(KAT).find(k => KAT[k] === m.c));
 all.sort((a, b) => ki(a) - ki(b) || a.o - b.o || a.n.localeCompare(b.n, 'de'));
 for (const m of all) delete m.o;
 writeFileSync(join(ROOT, 'data', 'catalog.js'),
-  '// Erzeugt von tools/build.mjs aus methoden/*/*.md und methoden/sets.json. Nicht von Hand bearbeiten.\nconst M = ' + JSON.stringify(all, null, 1) + ';\nconst SETS = ' + JSON.stringify(sets) + ';\n');
+  '// Erzeugt von tools/build.mjs aus methoden/*/*.md, methoden/sets.json und methoden/vergleiche.json. Nicht von Hand bearbeiten.\nconst M = ' + JSON.stringify(all, null, 1) + ';\nconst SETS = ' + JSON.stringify(sets) + ';\nconst VERGLEICHE = ' + JSON.stringify(vergl) + ';\n');
 console.log(`${methods.length} Methoden und ${tools.length} Werkzeuge geschrieben (${all.filter(m => m.s === 'entwurf').length} Entwurf).`);

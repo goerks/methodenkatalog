@@ -93,6 +93,19 @@ Besser nicht: Anforderungen ändern sich schnell
 - Vor- und Nachbedingung
 - Mit Fachleuten prüfen
 
+## Schaustück
+Lage: Das Abholen, mit allem, was schiefgehen kann.
+Form: felder
+Gelungen weil: Die Abweichungen sind länger als der gute Tag. So ist es am Samstag auch.
+
+- Akteur :: Gast
+- Auslöser :: Gast kommt im Zeitfenster
+- 1 :: Beni ruft die Reservation auf.
+- 2 :: Gast probiert die Schuhe.
+- 3 :: Beni prüft die Bindung und übergibt.
+- 2a :: Schuh passt nicht: andere Grösse holen, Profil ändern.
+- 3a :: Bindung defekt: Ersatzpaar, Meldung an die Werkstatt.
+
 ## Quellen
 - Cockburn, A.: Writing Effective Use Cases (Addison-Wesley, 2001)
 - Jacobson, I. u. a.: Object-Oriented Software Engineering (Addison-Wesley, 1992)

@@ -95,6 +95,17 @@ Regeln: Eine Annahme pro Versuch | Kriterium vor dem Bau | Klein halten, nicht p
 - Mit Nutzern prüfen
 - Weiter, ändern, stoppen
 
+## Schaustück
+Lage: Die kleinste Version, die etwas beweist.
+Form: felder
+Gelungen weil: Kein Programmcode, trotzdem eine klare Antwort.
+
+- Annahme :: Familien messen zu Hause richtig.
+- Kleinste Version :: Formular im Netz, Nadja überträgt von Hand
+- Dauer :: Zwei Samstage
+- Erfolg, wenn :: 8 von 10 Paar Schuhen passen
+- Ergebnis :: !6 von 10. Messhilfe zuerst.
+
 ## Quellen
 - Ries, E.: The Lean Startup (Crown Business, 2011)
 - Cagan, M.: Inspired (Wiley, 2. Auflage 2018)

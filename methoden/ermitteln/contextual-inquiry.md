@@ -94,6 +94,16 @@ Regeln: Vor Ort beobachten, nicht im Raum | Fragen während der Arbeit | Deutung
 - Deutung mit der Person prüfen
 - Muster auswerten
 
+## Schaustück
+Lage: Du begleitest Nadja beim Rüsten und fragst dazwischen.
+Form: gespraech
+Gelungen weil: Das rote Band ist ein Zustand, den das System kennen muss: «in Reparatur».
+
+- Du :: Warum legst du dieses Paar zur Seite?
+- Nadja :: Die Kante ist stumpf. Das sehe ich am Licht.
+- Du :: Steht das irgendwo?
+- Nadja :: !Nein. Ich binde ein rotes Band darum.
+
 ## Quellen
 - Beyer, H., Holtzblatt, K.: Contextual Design: Defining Customer-Centered Systems (Morgan Kaufmann, 1998)
 - Holtzblatt, K., Beyer, H.: Contextual Design: Design for Life (Morgan Kaufmann, 2. Auflage 2017)

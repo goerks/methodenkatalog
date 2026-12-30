@@ -93,6 +93,17 @@ Regeln: Anforderung prüfen, nicht Person | Befunde sammeln, nicht lösen | Jede
 - Nach Schwere einstufen
 - Korrektur nachverfolgen
 
+## Schaustück
+Lage: Die Anforderungen gegen eine Prüfliste.
+Form: tabelle
+Gelungen weil: F-08 wird umgeschrieben, F-15 gestrichen. Beides vor der ersten Zeile Code.
+
+| Anforderung | Eindeutig | Prüfbar | Nötig |
+| --- | --- | --- | --- |
+| F-01 Reservieren bis 20 Uhr | ja | ja | ja |
+| F-08 Einfache Bedienung | !nein | !nein | ja |
+| F-15 Schneebericht | ja | ja | !nein |
+
 ## Quellen
 - Fagan, M.: Design and code inspections to reduce errors in program development (IBM Systems Journal 15(3), 1976)
 - ISO/IEC/IEEE 29148:2018, Requirements engineering

@@ -95,6 +95,16 @@ Regeln: Die Gruppe ist ähnlich genug | Die Moderation lenkt, bewertet nicht | A
 - Unterschiede festhalten
 - Ergebnisse bestätigen lassen
 
+## Schaustück
+Lage: Sieben Eltern, ein Tisch, 90 Minuten.
+Form: gespraech
+Gelungen weil: Die Meinung kippt im Gespräch. Das zeigt keine Umfrage.
+
+- Vater :: Ich messe doch meine Kinder nicht am Abend.
+- Mutter :: Ich schon, wenn ich dafür nicht anstehen muss.
+- Grossmutter :: !Können die Ski ins Hotel kommen?
+- Vater :: Dann würde ich sogar bezahlen.
+
 ## Quellen
 - Krueger, R. A., Casey, M. A.: Focus Groups: A Practical Guide for Applied Research (SAGE, 5. Auflage 2015)
 - Morgan, D. L.: Focus Groups as Qualitative Research (SAGE, 2. Auflage 1997)

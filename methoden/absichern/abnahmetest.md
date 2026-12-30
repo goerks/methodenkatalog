@@ -81,8 +81,8 @@ Vorher brauchen Sie klare Akzeptanzkriterien und eine Rückverfolgbarkeit von An
 - ergaenzt: [[review]] Review prüft Dokumente, UAT das System.
 - ergaenzt: [[dor-dod]] Die Abnahme ist Teil von Done.
 - ergaenzt: [[traceability]] Tests mit Anforderungen verknüpfen.
-- vorher: [[gherkin-bdd]] Davor liegt «Gherkin und BDD».
-- vorher: [[srs]] Davor liegt «Anforderungsspezifikation (SRS)».
+- vorher: [[gherkin-bdd]] Die Szenarien sind fertige Testfälle.
+- vorher: [[srs]] Die Spezifikation sagt, wogegen geprüft wird.
 ## Karte
 Teaser: Anwender prüfen, ob das Ergebnis ihre Erwartungen erfüllt. Letzter Schritt vor Freigabe.
 Gut wenn: Vor jeder Freigabe | Fachbereich nimmt formal ab | Bei Verträgen mit Abnahmekriterien
@@ -93,6 +93,17 @@ Besser nicht: Als Ersatz früherer Tests: zu spät
 - Fachleute testen echte Aufgaben
 - Fehler klassieren
 - Entscheid dokumentieren
+
+## Schaustück
+Lage: Beni spielt den letzten Samstag durch.
+Form: tabelle
+Gelungen weil: Der Mangel tauchte auf, weil jemand den Stecker zog.
+
+| Fall | Erwartet | Ergebnis |
+| --- | --- | --- |
+| Familie holt ab | unter 5 Minuten | 4 Minuten |
+| Schuh passt nicht | Tausch, Profil geändert | in Ordnung |
+| Internet weg | gedruckte Liste reicht | !Liste zeigt keine Schuhgrösse |
 
 ## Quellen
 - ISTQB: Certified Tester Foundation Level Syllabus (istqb.org), Abnahmetest

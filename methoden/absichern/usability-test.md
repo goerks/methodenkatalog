@@ -82,7 +82,7 @@ Vorher liefert ein Prototyp die Basis, und die Persona die Auswahl der Teilnehme
 - danach: [[product-backlog]] Erkenntnisse werden Backlog-Einträge.
 - alternative: [[fragebogen]] Ein Fragebogen misst Meinungen vieler Menschen.
 - ergaenzt: [[abnahmetest]] Der Abnahmetest prüft Kriterien, der Usability-Test das Erleben.
-- vorher: [[wireframes]] Davor liegt «Wireframes und Mockups».
+- vorher: [[wireframes]] Schon graue Skizzen lassen sich testen.
 ## Karte
 Teaser: Echte Nutzer lösen Aufgaben, das Team schaut zu: Probleme zeigen sich früh und billig.
 Gut wenn: Oberfläche und Abläufe prüfen | Vor der Entwicklung mit einem Prototyp | Meinungen gehen auseinander, Fakten fehlen
@@ -94,6 +94,16 @@ Regeln: Getestet wird das Produkt, nicht der Mensch | Die Testleitung hilft nich
 - Aufgaben bearbeiten lassen
 - Beobachten, nicht helfen
 - Probleme gewichten
+
+## Schaustück
+Lage: Fünf Personen, eine Aufgabe: Reserviere für zwei Kinder.
+Form: balken
+Gelungen weil: Bei der Schuhlänge scheitern vier von fünf. Mehr Testpersonen braucht es dafür nicht.
+
+- Datum wählen :: 100 :: 5 von 5
+- Zweites Kind hinzufügen :: 60 :: 3 von 5
+- Schuhlänge angeben :: 20 :: 1 von 5
+- Absenden :: 80 :: 4 von 5
 
 ## Quellen
 - Krug, S.: Rocket Surgery Made Easy (New Riders, 2010)

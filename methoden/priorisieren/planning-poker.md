@@ -93,6 +93,16 @@ Besser nicht: Stories sind unklar: erst klären
 - Höchste und tiefste begründen
 - Neu schätzen bis Einigung
 
+## Schaustück
+Lage: «Reservation absagen», erste Runde.
+Form: balken
+Gelungen weil: Deniz dachte an die Rückzahlung. Darüber hatte niemand gesprochen.
+
+- Aline :: 20 :: 3
+- Marco :: 20 :: 3
+- Deniz :: 85 :: 13
+- Zweite Runde, alle :: 50 :: 8
+
 ## Quellen
 - Grenning, J.: Planning Poker or How to Avoid Analysis Paralysis while Release Planning (2002)
 - Cohn, M.: Agile Estimating and Planning (Prentice Hall, 2005)

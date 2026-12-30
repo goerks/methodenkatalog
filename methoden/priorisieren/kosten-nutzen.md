@@ -82,7 +82,7 @@ Vorher liefern Schätzung und Stakeholder-Analyse die Zahlen. Danach fliesst das
 - danach: [[roadmap]] Entscheid und Reihenfolge landen in der Roadmap.
 - alternative: [[rice]] RICE ist leichter und kommt ohne Geldbeträge aus.
 - alternative: [[kano]] Kano fragt nach Zufriedenheit statt nach Geld.
-- vorher: [[gap-analyse]] Davor liegt «Gap-Analyse».
+- vorher: [[gap-analyse]] Die Lücke zeigt, wofür das Geld gebraucht wird.
 ## Karte
 Teaser: Kosten und Nutzen einer Lösung gegenüberstellen: Investitionen mit Zahlen begründen.
 Gut wenn: Entscheider verlangen Zahlen | Mehrere Lösungsvarianten vergleichen | Kosten und Nutzen in Geld darstellbar
@@ -94,6 +94,19 @@ Regeln: Annahmen offen nennen | Einmalige und laufende Kosten trennen | Nutzen b
 - Nutzen in Geld ausdrücken
 - Gegenüberstellen
 - Annahmen prüfen, empfehlen
+
+## Schaustück
+Lage: Lohnt sich das für einen kleinen Betrieb?
+Form: tabelle
+Gelungen weil: Der Nutzen ist hergeleitet: 12 Familien mehr pro Samstag, 20 Samstage, 200 Franken.
+
+| Posten | Franken |
+| --- | --- |
+| Einmalige Kosten | 90’000 |
+| Laufende Kosten pro Jahr | 10’000 |
+| Nutzen pro Jahr | 48’000 |
+| Netto pro Jahr | 38’000 |
+| Zurückbezahlt nach | !2,4 Jahren |
 
 ## Quellen
 - Boardman, A. E., Greenberg, D. H., Vining, A. R., Weimer, D. L.: Cost-Benefit Analysis (Cambridge University Press, 5. Auflage 2018)

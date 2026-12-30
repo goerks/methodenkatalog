@@ -95,6 +95,19 @@ Regeln: Eine Karte gehört zu einer Persona | Aussagen stützen sich auf echte D
 - Gedanken und Gefühle ergänzen
 - Schmerzpunkte markieren
 
+## Schaustück
+Lage: Ein Samstag aus Sicht von Sandra Keller.
+Form: tabelle
+Gelungen weil: Der tiefste Punkt hat eine Uhrzeit. Dort setzt die erste Version an.
+
+| Zeit | Was geschieht | Gefühl |
+| --- | --- | --- |
+| Fr 21:00 | sucht Schuhgrössen | unsicher |
+| Sa 08:15 | findet keinen Parkplatz | gehetzt |
+| Sa 08:30 | !steht 50 Minuten an | !verzweifelt |
+| Sa 09:20 | Kinder verpassen den Anfang | wütend |
+| Sa 16:00 | gibt in zwei Minuten zurück | versöhnt |
+
 ## Quellen
 - Kalbach, J.: Mapping Experiences (O'Reilly, 2. Auflage 2021)
 - Gibbons, S.: Journey Mapping 101 (Nielsen Norman Group, 2018)

@@ -79,8 +79,8 @@ Vorher müssen Interviews oder Beobachtungen vorliegen, sonst entsteht ein Wunsc
 - vorher: [[interview]] Interviews liefern die Datengrundlage.
 - vorher: [[beobachtung]] Beobachtungen zeigen echtes Verhalten.
 - danach: [[user-stories]] Personas sind Rollen in User Stories («Als Disponentin ...»).
-- danach: [[lean-canvas]] Danach folgt «Lean Canvas».
-- danach: [[wireframes]] Danach folgt «Wireframes und Mockups».
+- danach: [[lean-canvas]] Die Rolle füllt das Feld Kundensegment.
+- danach: [[wireframes]] Die Rolle bestimmt, was zuerst auf dem Bildschirm steht.
 ## Karte
 Teaser: Ein erfundenes, datenbasiertes Profil einer typischen Nutzergruppe mit Zielen und Frust.
 Gut wenn: Das Team sieht die Nutzer verschieden | Vor User Stories und Oberflächen | Bei mehreren sehr verschiedenen Nutzergruppen
@@ -91,6 +91,17 @@ Besser nicht: Ohne echte Daten: erst Interviews führen
 - 3 bis 5 Profile ausarbeiten
 - Zitate aus Gesprächen nutzen
 - Sichtbar aufhängen, verwenden
+
+## Schaustück
+Lage: Aus acht Gesprächen am Schalter entsteht eine Rolle.
+Form: felder
+Gelungen weil: Jede Zeile verändert einen Entscheid: Handy zuerst, Grössen speichern, Termin um neun.
+
+- Name :: Sandra Keller, mit zwei Kindern
+- Ziel :: Um neun stehen die Kinder bei der Skilehrerin.
+- Hindernis :: Sie weiss die Schuhgrössen nicht auswendig.
+- Verhalten :: Bucht am Vorabend im Bett, am Handy.
+- Zitat :: «Der Kurs wartet nicht auf unsere Schuhe.»
 
 ## Quellen
 - Cooper, A.: The Inmates Are Running the Asylum (Sams, 1999)

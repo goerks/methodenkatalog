@@ -95,6 +95,17 @@ Regeln: Mit echten Nutzern sprechen | Viele Ideen vor der Wahl | Früh und güns
 - Prototyp bauen
 - Mit Nutzern testen
 
+## Schaustück
+Lage: In drei Tagen von der Schlange zum getesteten Entwurf.
+Form: ablauf
+Gelungen weil: Der Test widerlegt den schönsten Entwurf, bevor er etwas kostet.
+
+- Zuhören: acht Familien am Schalter
+- Festlegen: «Der Vorabend entscheidet»
+- Ideen: 30 Skizzen, zwei gewählt
+- Bauen: Reservation aus Papier
+- !Testen: Niemand findet die Schuhgrösse
+
 ## Quellen
 - Plattner, H., Meinel, C., Leifer, L.: Design Thinking Research (Springer, 2012)
 - IDEO.org: The Field Guide to Human-Centered Design (2015)

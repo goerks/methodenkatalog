@@ -81,8 +81,8 @@ Vorher schätzt das Team mit Planning Poker. Danach nutzen Sie die Punkte im Bac
 - vorher: [[user-stories]] Punkte hängen an Stories.
 - danach: [[product-backlog]] Backlog mit Punkten bewerten.
 - danach: [[wsjf]] Aufwandsteil von WSJF.
-- danach: [[value-vs-effort]] Danach folgt «Wert-Aufwand-Matrix».
-- danach: [[cost-of-delay]] Danach folgt «Cost of Delay (CD3)».
+- danach: [[value-vs-effort]] Die Punkte liefern die Aufwandsachse.
+- danach: [[cost-of-delay]] Die Grösse ist der Teiler bei CD3.
 ## Karte
 Teaser: Relativer Aufwand einer Story statt Stunden. Die Velocity zeigt die Teamleistung.
 Gut wenn: Sprints und Prognosen sind nötig | Stundenschätzungen täuschen Genauigkeit vor | Wenn Planung auf Teamerfahrung beruhen soll
@@ -93,6 +93,16 @@ Besser nicht: Kunde verlangt Festpreis nach Stunden
 - Stories relativ vergleichen
 - Velocity der letzten Sprints
 - Nie in Stunden umrechnen
+
+## Schaustück
+Lage: Alles im Vergleich zur Referenz.
+Form: balken
+Gelungen weil: Niemand sagt Stunden. Alle vergleichen mit derselben kleinen Story.
+
+- Grösse ändern (Referenz) :: 15 :: 2
+- Rüstliste drucken :: 25 :: 3
+- Reservieren für eine Person :: 38 :: 5
+- Zeitfenster mit Bestand :: 62 :: 8
 
 ## Quellen
 - Cohn, M.: Agile Estimating and Planning (Prentice Hall, 2005)

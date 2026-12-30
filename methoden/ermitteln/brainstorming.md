@@ -94,6 +94,17 @@ Regeln: Menge vor Qualität beim Sammeln | Keine Kritik während des Sammelns | 
 - Ordnen, Doppelte zusammenfassen
 - Wichtigste Ideen auswählen
 
+## Schaustück
+Lage: Zehn Minuten, still, jede Idee auf einen Zettel.
+Form: liste
+Gelungen weil: Auch der Glühwein bleibt hängen. Aus ihm wurde der warme Warteplatz für Kinder.
+
+- Grössen vom letzten Jahr anzeigen
+- Schuhe im Hotel anprobieren
+- Schalter nur für Reservierte
+- !Schlange abschaffen: Ski stehen beschriftet im Regal
+- Glühwein für Wartende
+
 ## Quellen
 - Osborn, A. F.: Applied Imagination (Scribner, 1953)
 - Diehl, M., Stroebe, W.: Productivity Loss in Brainstorming Groups (Journal of Personality and Social Psychology 53(3), 1987)

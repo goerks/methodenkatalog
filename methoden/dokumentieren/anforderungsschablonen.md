@@ -94,6 +94,17 @@ Regeln: Ein Satz, eine Anforderung | Muss, sollte, kann klar nutzen | Zahlen sta
 - Mehrdeutiges ersetzen
 - Mit Test prüfen
 
+## Schaustück
+Lage: Aus «Das System sollte Ski sperren» wird ein eindeutiger Satz.
+Form: felder
+Gelungen weil: Aus «sollte» wurde «muss», und die Bedingung steht am Anfang.
+
+- Wann :: Sobald ein Ski als defekt gemeldet ist,
+- muss :: muss
+- wer :: das System
+- was :: den Ski für neue Reservationen sperren
+- Grenze :: innerhalb von 10 Sekunden.
+
 ## Quellen
 - Mavin, A. u. a.: Easy Approach to Requirements Syntax (EARS), RE'09 (IEEE, 2009)
 - Rupp, C.: Requirements-Engineering und -Management (Hanser, 6. Auflage 2014)

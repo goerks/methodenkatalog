@@ -94,6 +94,17 @@ Regeln: Ein Spike liefert Wissen, keine Funktion | Er hat eine feste Zeitbox | D
 - Empfehlung formulieren
 - Im Team vorstellen
 
+## Schaustück
+Lage: Können wir die Schuhgrösse aus einem Foto lesen? Ein Tag, eine Person.
+Form: felder
+Gelungen weil: Ein Nein nach einem Tag statt nach drei Monaten.
+
+- Frage :: Reicht ein Foto auf einem A4-Blatt?
+- Frist :: Donnerstag, 17 Uhr
+- Versuch :: 20 Füsse aus dem Team und der Skischule
+- Ergebnis :: Bei 13 von 20 stimmt die Grösse
+- Entscheid :: Nein. Messhilfe zum Ausdrucken.
+
 ## Quellen
 - Beck, K., Andres, C.: Extreme Programming Explained (Addison-Wesley, 2. Auflage 2004)
 - Jeffries, R., Anderson, A., Hendrickson, C.: Extreme Programming Installed (Addison-Wesley, 2000), Kapitel «Spike Solution»

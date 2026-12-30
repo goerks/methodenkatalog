@@ -80,9 +80,9 @@ Vorher helfen Personas bei der Auswahl der Testpersonen. Danach schreiben Sie Us
 - alternative: [[review]] Review für Dokumente, Prototyp für Bedienung.
 - danach: [[user-stories]] Erkenntnisse als neue Stories.
 - ergaenzt: [[aktivitaetsdiagramm]] Ablauf mit dem Prototyp abgleichen.
-- vorher: [[design-thinking]] Davor liegt «Design Thinking».
-- vorher: [[wireframes]] Davor liegt «Wireframes und Mockups».
-- alternative: [[mvp-poc]] Alternative: «MVP und Proof of Concept».
+- vorher: [[design-thinking]] Die gewählte Idee wird als Prototyp greifbar.
+- vorher: [[wireframes]] Aus dem grauen Entwurf wird etwas zum Ausprobieren.
+- alternative: [[mvp-poc]] Ein MVP misst echtes Verhalten, ein Prototyp nur die Reaktion.
 ## Karte
 Teaser: Anforderungen erlebbar machen: Nutzer testen eine einfache Version.
 Gut wenn: Oberfläche und Ablauf sind unklar | Worte erzeugen Missverständnisse | Wenn Nutzer am Bild besser urteilen
@@ -93,6 +93,17 @@ Besser nicht: Nur Hintergrundverarbeitung ohne Oberfläche
 - Aufgaben testen lassen
 - Still beobachten
 - Erkenntnisse festhalten
+
+## Schaustück
+Lage: Reservation aus Papier, getestet am Skilift.
+Form: felder
+Gelungen weil: Der Fehler kostete fünf Haftnotizen.
+
+- Gebaut in :: 40 Minuten, mit Schere und Haftnotizen
+- Getestet mit :: 5 Eltern im Sessellift
+- Klappt :: Zeitfenster wählen
+- Klappt nicht :: !«Schuh in cm»: Alle tippen 38
+- Geändert :: Bild eines Fusses auf einem Lineal
 
 ## Quellen
 - Rubin, J., Chisnell, D.: Handbook of Usability Testing (Wiley, 2. Auflage 2008)

@@ -78,7 +78,7 @@ Vorher braucht es ein freigegebenes Pflichtenheft und eine Traceability-Matrix. 
 - ergaenzt: [[traceability]] Auswirkungen zeigt die Matrix.
 - vorher: [[pflichtenheft]] Die freigegebene Fassung ist die Basis.
 - alternative: [[product-backlog]] Agil: Änderungen laufen über das Backlog.
-- vorher: [[konfliktloesung]] Davor liegt «Konfliktlösung bei Anforderungen».
+- vorher: [[konfliktloesung]] Der Entscheid löst oft einen Änderungsantrag aus.
 ## Karte
 Teaser: Änderungswünsche erfassen, bewerten, entscheiden und umsetzen.
 Gut wenn: Anforderungen sind freigegeben | Festpreis und formale Abnahme | Wenn mehrere Parteien Änderungen verlangen
@@ -89,6 +89,17 @@ Besser nicht: Rein agil: das Backlog genügt
 - Gremium entscheidet
 - Umsetzen und nachführen
 - Alle informieren
+
+## Schaustück
+Lage: Im Oktober möchte Rita auch Schlitten vermieten.
+Form: felder
+Gelungen weil: Rita entscheidet, nachdem sie den Preis kennt.
+
+- Antrag :: Schlitten reservierbar machen
+- Grund :: Hotel fragt danach
+- Auswirkung :: Schlitten haben keine Grösse. Das Profil ist betroffen.
+- Aufwand :: 8 Punkte, verschiebt das Zeitfenster
+- Entscheid :: !Nächste Saison. Schlitten bis dahin per Telefon.
 
 ## Quellen
 - IIBA: BABOK Guide, Version 3 (2015), Wissensgebiet «Requirements Life Cycle Management»

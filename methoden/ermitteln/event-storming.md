@@ -97,6 +97,19 @@ Besser nicht: Schlüsselpersonen können nicht kommen
 - Befehle, Akteure, Regeln ergänzen
 - Offene Fragen markieren
 
+## Schaustück
+Lage: Schalter, Werkstatt und Skischule kleben den Samstag an die Wand.
+Form: ablauf
+Gelungen weil: Der rote Zettel ist das wertvollste Ergebnis. Er wird zur nächsten Story.
+
+- Ski reserviert
+- Grössen angegeben
+- Rüstliste gedruckt
+- !Was, wenn die Ski noch nicht zurück sind?
+- Bindung geprüft
+- Ski abgeholt
+- Ski zurückgegeben
+
 ## Quellen
 - Brandolini, A.: Introducing EventStorming (Leanpub, 2021)
 - Evans, E.: Domain-Driven Design (Addison-Wesley, 2003)

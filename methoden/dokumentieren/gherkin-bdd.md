@@ -94,6 +94,20 @@ Regeln: Ein Szenario, ein Verhalten | Fachsprache statt Klickschritte | Konkrete
 - Mit Fachbereich prüfen
 - Ablegen oder automatisieren
 
+## Schaustück
+Lage: Die Absage-Regel als ausführbares Beispiel.
+Form: code
+Gelungen weil: Rita versteht jede Zeile, und der Computer prüft sie jede Nacht.
+
+```
+Szenario: Absage kurz nach der Frist
+  Angenommen Sandra hat für Samstag reserviert
+  Und es ist Freitag, 18:05 Uhr
+  Wenn sie die Reservation absagt
+  Dann zahlt sie 50 % der Miete
+  Und die Ski sind wieder frei
+```
+
 ## Quellen
 - North, D.: Introducing BDD (dannorth.net, 2006)
 - Wynne, M., Hellesøy, A., Tooke, S.: The Cucumber Book (Pragmatic Bookshelf, 2. Auflage 2017)

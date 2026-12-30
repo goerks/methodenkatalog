@@ -92,6 +92,16 @@ Besser nicht: Wenige stabile Regeln: Kriterien genügen
 - Auf Widersprüche prüfen
 - In Tests übernehmen
 
+## Schaustück
+Lage: Regeln, die gelten, auch wenn es kein System gäbe.
+Form: liste
+Gelungen weil: R4 stand nur auf Zettelrückseiten. Jetzt ist definiert, wer Stammgast ist.
+
+- R1 Kinder unter 12 erhalten einen Helm ohne Aufpreis.
+- R2 Wer bis 18 Uhr am Vortag absagt, zahlt nichts.
+- R3 Ohne geprüfte Bindung verlässt kein Ski das Haus.
+- !R4 Stammgäste zahlen 10 % weniger. Stammgast ist, wer drei Saisons gemietet hat.
+
 ## Quellen
 - Ross, R.: Business Rule Concepts (Business Rule Solutions, 4. Auflage 2013)
 - Business Rules Group: The Business Rules Manifesto (2003)

@@ -81,8 +81,8 @@ Vorher liefern Stories, Priorisierung und Story Map den Inhalt. Danach pflegen S
 - vorher: [[moscow]] Priorisierung bestimmt die Reihenfolge.
 - vorher: [[story-mapping]] Story Map gibt dem Backlog Struktur.
 - alternative: [[pflichtenheft]] Ersetzt das Pflichtenheft im agilen Vorgehen.
-- vorher: [[gap-analyse]] Davor liegt «Gap-Analyse».
-- danach: [[value-vs-effort]] Danach folgt «Wert-Aufwand-Matrix».
+- vorher: [[gap-analyse]] Jede Lücke wird zu einem Eintrag.
+- danach: [[value-vs-effort]] Die Matrix ordnet die Einträge.
 ## Karte
 Teaser: Die geordnete Liste von allem, was das Produkt braucht. Nie fertig.
 Gut wenn: In jedem agilen Vorhaben | Arbeit soll transparent und geordnet sein | Als einzige Quelle für kommende Arbeit
@@ -93,6 +93,19 @@ Besser nicht: Fester Vertrag: nur als Ergänzung
 - Nach Wert und Risiko ordnen
 - Oben klein, unten grob
 - Regelmässig ausmisten
+
+## Schaustück
+Lage: Oben fein, unten grob.
+Form: tabelle
+Gelungen weil: Nur was bald drankommt, ist ausgearbeitet.
+
+| Rang | Eintrag | Grösse |
+| --- | --- | --- |
+| 1 | Reservieren für eine Person | 5 |
+| 2 | Rüstliste drucken | 3 |
+| 3 | Mehrere Personen | 5 |
+| 4 | Absagen mit Frist | 8 |
+| … | Skischule | !noch nicht geschätzt |
 
 ## Quellen
 - Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)

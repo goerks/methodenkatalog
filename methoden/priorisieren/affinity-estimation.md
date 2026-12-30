@@ -95,5 +95,16 @@ Regeln: Zuerst still sortieren | Alle dürfen jede Karte verschieben | Relative 
 - Punktewerte vergeben
 - Im Backlog erfassen
 
+## Schaustück
+Lage: 40 Stories in 30 Minuten, schweigend sortiert.
+Form: tabelle
+Gelungen weil: Die Spalte «Unklar» zeigt, worüber man als Nächstes reden muss.
+
+| Klein | Mittel | Gross | Unklar |
+| --- | --- | --- | --- |
+| Grösse ändern | Rüstliste | Zeitfenster | !Rückzahlung |
+| Name anzeigen | Absagen | Import Skischule | Hotel-Lieferung |
+| Bestätigung | Messhilfe | Online bezahlen |  |
+
 ## Quellen
 - Cohn, M.: Agile Estimating and Planning (Prentice Hall, 2005)

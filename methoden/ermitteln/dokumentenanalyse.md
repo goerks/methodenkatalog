@@ -92,6 +92,16 @@ Besser nicht: Dokumente sind veraltet und niemand merkt es
 - Widersprüche klären
 - Begriffe ins Glossar
 
+## Schaustück
+Lage: Vier Ordner Mietzettel aus der letzten Saison.
+Form: liste
+Gelungen weil: Gefunden ist eine Regel, die niemand genannt hätte.
+
+- Auf 9 von 10 Zetteln fehlt das Gewicht.
+- «Gr. 27» heisst mal Zentimeter, mal Marke.
+- !Rückseite: handschriftlich «Stammgast, 10 %». Die Regel kennt nur Beni.
+- Preisliste 2019 und 2023 hängen beide aus.
+
 ## Quellen
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Document Analysis»
 - Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)

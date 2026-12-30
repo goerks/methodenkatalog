@@ -80,7 +80,7 @@ Vorher müssen Akzeptanzkriterien oder ein Pflichtenheft vorliegen. Nachher flie
 - vorher: [[pflichtenheft]] Dokumente reviewen.
 - vorher: [[dor-dod]] Done liefert den Prüfmassstab.
 - alternative: [[prototyping]] Prototypen erlauben praktische Prüfung.
-- alternative: [[anforderungsreview]] Alternative: «Anforderungsreview (Inspektion)».
+- alternative: [[anforderungsreview]] Das Anforderungsreview arbeitet mit einer Prüfliste nur für Anforderungen.
 ## Karte
 Teaser: Arbeitsergebnisse gemeinsam auf Fehler, Lücken und Widersprüche prüfen.
 Gut wenn: Vor der Umsetzung | Kritische Dokumente prüfen | Am Sprintende mit den Stakeholdern
@@ -91,6 +91,17 @@ Besser nicht: Das Dokument fehlt noch grösstenteils
 - Vorab lesen
 - Befunde sammeln, bewerten
 - Entscheiden, nachprüfen
+
+## Schaustück
+Lage: Drei Leute lesen die Absage-Regel, 45 Minuten.
+Form: tabelle
+Gelungen weil: Der Schreiber erklärt nichts. Was unklar ist, ist ein Fund.
+
+| Fund | Schwere | Wer |
+| --- | --- | --- |
+| «Rechtzeitig» ist nicht definiert | hoch | Rita |
+| Frist fehlt für Gruppen | mittel | Skischule |
+| Tippfehler «Bindug» | tief | Aline |
 
 ## Quellen
 - Fagan, M.: Design and code inspections to reduce errors in program development (IBM Systems Journal 15(3), 1976)

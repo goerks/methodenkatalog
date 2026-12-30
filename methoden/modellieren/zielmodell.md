@@ -94,6 +94,21 @@ Regeln: Ziele sind prüfbar formuliert | Wie nach unten, wozu nach oben | Konfli
 - Konflikte markieren
 - Anforderungen ableiten
 
+## Schaustück
+Lage: Zwei Ziele beissen sich.
+Form: baum
+Gelungen weil: Der Konflikt steht im Modell und verschwindet nicht in einer Sitzung.
+
+Wurzel: Mehr Familien bedienen
+- Kürzer warten
+  - Vorab reservieren
+  - Grössen speichern
+- Sicher fahren
+  - Bindung immer im Laden prüfen
+- !Konflikt
+  - Prüfen kostet drei Minuten
+  - Lösung: eigener Prüfplatz
+
 ## Quellen
 - van Lamsweerde, A.: Requirements Engineering: From System Goals to UML Models to Software Specifications (Wiley, 2009)
 - Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)

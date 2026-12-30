@@ -95,6 +95,16 @@ Regeln: Alle stimmen gleichzeitig ab | Punkte sind knapp | Das Kriterium wird vo
 - Punkte zählen, Rangliste bilden
 - Ergebnis besprechen
 
+## Schaustück
+Lage: Sechs Leute, je drei Punkte.
+Form: balken
+Gelungen weil: 18 Punkte in fünf Minuten. Rita klebte als Letzte, damit niemand ihr folgt.
+
+- Grössen speichern :: 88 :: 7 Punkte
+- Schalter für Reservierte :: 75 :: 6 Punkte
+- Ski ins Hotel :: 38 :: 3 Punkte
+- Glühwein :: 25 :: 2 Punkte
+
 ## Quellen
 - Gray, D., Brown, S., Macanufo, J.: Gamestorming (O'Reilly, 2010)
 - Diceman, J.: The Dotmocracy Handbook (2010)

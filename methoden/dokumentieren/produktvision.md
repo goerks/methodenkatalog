@@ -82,7 +82,7 @@ Vorher helfen SWOT oder Business Model Canvas für die Ausgangslage. Danach brec
 - danach: [[roadmap]] Die Roadmap setzt die Vision in Etappen um.
 - danach: [[product-backlog]] Backlog-Einträge dienen der Vision.
 - ergaenzt: [[stakeholder]] Stakeholder prüfen die Vision.
-- danach: [[gap-analyse]] Danach folgt «Gap-Analyse».
+- danach: [[gap-analyse]] Die Vision beschreibt den Sollzustand.
 ## Karte
 Teaser: In wenigen Sätzen: für wen, welches Problem, welcher Nutzen. Zielpunkt des Teams.
 Gut wenn: Zu Beginn eines Produkts | Streit über Ziele oder Prioritäten | Als Leitplanke im Priorisierungsstreit
@@ -93,6 +93,18 @@ Besser nicht: Nur ein Slogan ohne Zielgruppe
 - Auf eine Karte kürzen
 - Sichtbar aufhängen
 - Grosse Wünsche daran messen
+
+## Schaustück
+Lage: Ein Satz, an dem das Team Ideen messen kann.
+Form: felder
+Gelungen weil: Eine Idee lässt sich damit ablehnen: Ein Wetterbericht verkürzt keine Schlange.
+
+- Für :: Familien mit Kursbeginn um neun
+- die :: samstags in der Schlange stehen
+- ist :: die Reservation Arvenboden
+- ein :: Abholen ohne Anprobe-Chaos
+- anders als :: ein Kontaktformular
+- weiss sie :: die Grössen vom letzten Jahr.
 
 ## Quellen
 - Moore, G.: Crossing the Chasm (HarperBusiness, 1991)

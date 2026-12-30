@@ -89,6 +89,19 @@ Besser nicht: Details gefragt: besser Beschreibungen
 - Verbindungen ziehen
 - Beschreibungen ankündigen
 
+## Schaustück
+Lage: Wer macht was mit dem System?
+Form: stern
+Gelungen weil: Sechs Anwendungsfälle auf einen Blick. Details stehen in den Use Cases.
+
+Mitte: Reservation Arvenboden
+- Gast :: Material reservieren
+- Gast :: Reservation absagen
+- Beni :: Material ausgeben
+- Beni :: Rückgabe prüfen
+- Nadja :: Rüstliste abrufen
+- Skischule :: Gruppe anmelden
+
 ## Quellen
 - OMG: Unified Modeling Language (UML), Version 2.5.1 (2017)
 - Cockburn, A.: Writing Effective Use Cases (Addison-Wesley, 2001)

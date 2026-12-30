@@ -95,6 +95,16 @@ Regeln: Geschützter Rahmen | Höchstens zwei bis drei Massnahmen | Jede Massnah
 - Wenige Massnahmen wählen
 - Verantwortliche festhalten
 
+## Schaustück
+Lage: Nach dem ersten echten Samstag.
+Form: tabelle
+Gelungen weil: Zwei Versuche mit Namen und Datum, nicht zwölf gute Vorsätze.
+
+| Behalten | Ändern | Ausprobieren |
+| --- | --- | --- |
+| Beni in jeder Demo | Liste erst um 17:40 fertig | !Druck automatisch um 17 Uhr |
+| Probesamstag | Zu viele halbfertige Stories | Höchstens drei gleichzeitig |
+
 ## Quellen
 - Derby, E., Larsen, D.: Agile Retrospectives (Pragmatic Bookshelf, 2006)
 - Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)

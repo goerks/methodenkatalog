@@ -95,6 +95,18 @@ Besser nicht: Entscheider können nicht teilnehmen
 - Ergebnisse sofort sichtbar machen
 - Protokoll mit Entscheiden senden
 
+## Schaustück
+Lage: Drei Stunden, sechs Leute, ein Ziel.
+Form: tabelle
+Gelungen weil: Jeder Block endet mit etwas, das man fotografieren kann.
+
+| Zeit | Was | Ergebnis |
+| --- | --- | --- |
+| 13:00 | Samstag nachspielen, mit echten Ski | Liste der Engpässe |
+| 13:50 | Einzeln Ideen notieren | 24 Zettel |
+| 14:30 | Punkte kleben | 3 Favoriten |
+| 15:10 | Entscheiden und verteilen | !Wer macht was bis Freitag |
+
 ## Quellen
 - Gottesdiener, E.: Requirements by Collaboration (Addison-Wesley, 2002)
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Workshops»

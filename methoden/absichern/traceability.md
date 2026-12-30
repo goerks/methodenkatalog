@@ -94,6 +94,17 @@ Besser nicht: Kleines Vorhaben: Pflege lohnt nicht
 - Lücken berichten
 - Bei Änderungen nutzen
 
+## Schaustück
+Lage: Vom Ziel bis zum Test und zurück.
+Form: tabelle
+Gelungen weil: Die leere Zelle springt ins Auge: ausgerechnet bei der Sicherheit.
+
+| Ziel | Anforderung | Story | Test |
+| --- | --- | --- | --- |
+| Kürzer warten | F-01 Reservieren | S-3 | T-7 |
+| Kürzer warten | F-04 Zeitfenster | S-9 | T-12 |
+| Sicher fahren | F-11 Bindung prüfen | S-14 | !fehlt |
+
 ## Quellen
 - Gotel, O., Finkelstein, A.: An Analysis of the Requirements Traceability Problem (1994), ICRE
 - ISO/IEC/IEEE 29148:2018, Requirements engineering

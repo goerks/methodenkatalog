@@ -93,6 +93,18 @@ Besser nicht: Die DoR wird zur starren Hürde
 - Bei Fehlern erweitern
 - Regelmässig überprüfen
 
+## Schaustück
+Lage: Zwei Listen am Teamboard.
+Form: tabelle
+Gelungen weil: «Beni hat es ausprobiert» ist konkreter als jedes «getestet».
+
+| Bereit, wenn | Fertig, wenn |
+| --- | --- |
+| Nutzen in einem Satz | Kriterien geprüft |
+| Beispiel vom Schalter liegt vor | Beni hat es ausprobiert |
+| Grösse höchstens 8 | Läuft auf Ritas altem Handy |
+| Offene Fragen haben einen Namen | Hilfetext geschrieben |
+
 ## Quellen
 - Schwaber, K., Sutherland, J.: The Scrum Guide (scrumguides.org, 2020)
 - Rubin, K.: Essential Scrum (Addison-Wesley, 2012)

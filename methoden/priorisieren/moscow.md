@@ -81,8 +81,8 @@ Vorher sammelt ein Workshop die Anforderungen. Danach übernehmen Sie die Reihen
 - alternative: [[kano]] Kano fragt direkt nach Nutzerzufriedenheit.
 - alternative: [[wsjf]] WSJF rechnet Wert gegen Aufwand.
 - danach: [[product-backlog]] Reihenfolge im Backlog übernehmen.
-- alternative: [[value-vs-effort]] Alternative: «Wert-Aufwand-Matrix».
-- alternative: [[konfliktloesung]] Alternative: «Konfliktlösung bei Anforderungen».
+- alternative: [[value-vs-effort]] Die Matrix zeigt auch den Aufwand, MoSCoW nur die Notwendigkeit.
+- alternative: [[konfliktloesung]] Hilft, wenn zwei Seiten um dasselbe Must streiten.
 ## Karte
 Teaser: Anforderungen in Must, Should, Could, Won't einteilen: Wichtiges zuerst.
 Gut wenn: Feste Frist, mehr Wünsche als Platz | Schnelle Entscheide im Workshop | Zur Umfangsabgrenzung eines Releases
@@ -93,6 +93,16 @@ Besser nicht: Fast alles ist Must: dann WSJF
 - Must auf Notwendigkeit prüfen
 - Won't bewusst festhalten
 - Mit Stakeholdern abstimmen
+
+## Schaustück
+Lage: Zwölf Wochen bis zum Saisonstart.
+Form: felder
+Gelungen weil: Das Bezahlen liegt draussen, weil Gäste ohnehin zur Bindungsprüfung kommen müssen.
+
+- Must :: Reservieren, Grössen, Rüstliste
+- Should :: Zeitfenster wählen
+- Could :: Grössen vom letzten Jahr übernehmen
+- Won’t :: Online bezahlen, diese Saison
 
 ## Quellen
 - Clegg, D., Barker, R.: Case Method Fast-Track: A RAD Approach (Addison-Wesley, 1994)

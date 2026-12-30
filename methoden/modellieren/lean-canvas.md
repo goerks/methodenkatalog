@@ -94,6 +94,20 @@ Regeln: Wenige, klare Aussagen je Feld | Annahmen kennzeichnen | Nach Tests aktu
 - Kosten und Kennzahlen
 - Annahmen markieren
 
+## Schaustück
+Lage: Ritas Neffe will daraus ein Produkt für alle Verleiher machen.
+Form: felder
+Gelungen weil: Die riskanteste Annahme steht auf dem Blatt und wird zuerst geprüft.
+
+- Problem :: Samstagsschlange
+- Heute :: Papier und Telefon
+- Kundschaft :: Verleihe mit weniger als 5 Leuten
+- Lösung :: Grössenprofil, Zeitfenster
+- Vorteil :: Echter Betrieb zum Testen
+- Kennzahl :: Minuten bis zur Piste
+- Einnahmen :: Abo pro Saison
+- Riskanteste Annahme :: Gäste messen zu Hause richtig
+
 ## Quellen
 - Maurya, A.: Running Lean (O'Reilly, 3. Auflage 2022)
 - Osterwalder, A., Pigneur, Y.: Business Model Generation (Wiley, 2010)

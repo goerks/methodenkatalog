@@ -82,8 +82,8 @@ Vorher liefern Backlog, Schätzung und Roadmap die Eingaben. Danach plant jeder 
 - danach: [[sprint-planning]] Jeder Sprint plant seinen Ausschnitt.
 - ergaenzt: [[story-mapping]] Die Release-Linie der Story Map zeigt den Umfang.
 - ergaenzt: [[moscow]] MoSCoW legt fest, was zum Release gehört.
-- vorher: [[feature-tree]] Davor liegt «Feature Tree».
-- vorher: [[mvp-poc]] Davor liegt «MVP und Proof of Concept».
+- vorher: [[feature-tree]] Der Baum zeigt, welche Äste ins Release gehören.
+- vorher: [[mvp-poc]] Das Ergebnis entscheidet, was als Nächstes gebaut wird.
 ## Karte
 Teaser: Welche Funktionen kommen in welches Release, mit Spanne statt Stichtag? Plan mit Puffer.
 Gut wenn: Termine und Umfang für Management nötig | Mehrere Teams oder Abhängigkeiten | Ziel steht fest, der Weg wird gesucht
@@ -95,6 +95,18 @@ Regeln: Plan zeigt eine Spanne | Plan wird nach jedem Sprint angepasst | Umfang 
 - Stories den Releases zuordnen
 - Abhängigkeiten prüfen
 - Plan mit Puffer abstimmen
+
+## Schaustück
+Lage: Was schaffen wir bis zum 12. Dezember?
+Form: tabelle
+Gelungen weil: Ein ganzer Sprint bleibt frei. Der Probesamstag findet vor dem ersten Schnee statt.
+
+| Sprint | Inhalt | Punkte |
+| --- | --- | --- |
+| 1 bis 2 | Reservieren, eine Person | 30 |
+| 3 bis 4 | Rüstliste, Abholung | 32 |
+| 5 | Mehrere Personen | 15 |
+| 6 | !Puffer und Probesamstag | 0 |
 
 ## Quellen
 - Cohn, M.: Agile Estimating and Planning (Prentice Hall, 2005)

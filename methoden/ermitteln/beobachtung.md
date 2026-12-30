@@ -79,7 +79,7 @@ Vorher helfen ein erstes Interview und eine Stakeholder-Analyse, um die richtige
 - ergaenzt: [[interview]] Im Anschluss ein Interview, um das Beobachtete zu klären.
 - danach: [[persona]] Beobachtungen fliessen in Personas ein.
 - danach: [[aktivitaetsdiagramm]] Den beobachteten Ablauf als Aktivitätsdiagramm modellieren.
-- danach: [[root-cause-analyse]] Danach folgt «Root-Cause-Analyse (Ishikawa)».
+- danach: [[root-cause-analyse]] Beobachtete Störungen sind der Kopf des Fischs.
 - ergänzt: [[prozessanalyse]] «Prozessanalyse (Ist-Aufnahme)» ergänzt diese Methode.
 ## Karte
 Teaser: Menschen bei der echten Arbeit zusehen: Was sie tun, nicht was sie sagen.
@@ -91,6 +91,16 @@ Besser nicht: Arbeit ist vertraulich, kein Zutritt
 - Handlung und Deutung trennen
 - Auffälligkeiten festhalten
 - Eindrücke im Gespräch prüfen
+
+## Schaustück
+Lage: Eine Stunde neben dem Schalter, nur schauen.
+Form: liste
+Gelungen weil: Dass Gäste sich selbst bedienen, hat in keinem Gespräch jemand erwähnt.
+
+- 08:31 Beni misst ein Kind und schreibt auf den Handrücken.
+- 08:36 Nadja ruft eine Nummer, niemand hört sie.
+- !08:44 Drei Familien ziehen die Schuhe selbst aus dem Regal.
+- 08:52 Beni räumt falsche Grössen zurück.
 
 ## Quellen
 - Beyer, H., Holtzblatt, K.: Contextual Design (Morgan Kaufmann, 1998)

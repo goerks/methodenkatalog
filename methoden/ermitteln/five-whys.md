@@ -81,7 +81,7 @@ Vorher steht meist eine Beobachtung oder ein Interview, das ein Problem sichtbar
 - ergaenzt: [[workshop]] Im Workshop gemeinsam durchführen.
 - danach: [[risikoanalyse]] Ursachen fliessen in die Risiken ein.
 - danach: [[user-stories]] Ursachen führen zu besseren Stories.
-- alternative: [[root-cause-analyse]] Alternative: «Root-Cause-Analyse (Ishikawa)».
+- alternative: [[root-cause-analyse]] Ishikawa hilft, wenn mehrere Ursachen zusammenwirken.
 ## Karte
 Teaser: Mehrmals «Warum?» fragen, bis die beeinflussbare Ursache sichtbar wird.
 Gut wenn: Eine Lösung wird gefordert, Problem unklar | Fehler oder Störungen kehren wieder | Wenn die Frage lautet: Warum ist das wichtig?
@@ -92,6 +92,17 @@ Besser nicht: Mehrere Ursachen: eine Kette reicht nicht
 - Wiederholen bis zur Ursache
 - Kette rückwärts prüfen
 - Gegenmassnahme ableiten
+
+## Schaustück
+Lage: «Die Schlange ist zu lang.» Fünfmal nachfragen.
+Form: ablauf
+Gelungen weil: Am Ende steht etwas, das man ändern kann, und keine Person, die schuld ist.
+
+- Die Schlange reicht bis zur Tür.
+- Jede Person braucht am Schalter sechs Minuten.
+- Beni misst und notiert Grösse, Gewicht und Schuh.
+- Die Angaben vom letzten Jahr sind nicht auffindbar.
+- !Mietzettel werden nach dem Datum abgelegt, nicht nach dem Namen.
 
 ## Quellen
 - Ohno, T.: Toyota Production System (Productivity Press, 1988)

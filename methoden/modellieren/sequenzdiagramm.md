@@ -95,6 +95,19 @@ Regeln: Ein Diagramm zeigt ein Szenario | Nachrichten tragen Verben und Daten | 
 - Alternativen markieren
 - Mit Beteiligten prüfen
 
+## Schaustück
+Lage: Reservieren mit knappem Bestand.
+Form: sequenz
+Gelungen weil: Das kurze Sperren verhindert, dass zwei Gäste den letzten Satz erhalten.
+
+Beteiligte: Gast | Webseite | Bestand | Werkstatt
+- Gast > Webseite :: reservieren
+- Webseite > Bestand :: frei am Samstag?
+- Bestand > Webseite :: noch 1 Satz
+- Webseite > Bestand :: !sperren, 10 Minuten
+- Webseite > Gast :: bestätigen
+- Webseite > Werkstatt :: auf Rüstliste
+
 ## Quellen
 - OMG: Unified Modeling Language (UML), Version 2.5.1 (2017)
 - Fowler, M.: UML Distilled (Addison-Wesley, 3. Auflage 2003)

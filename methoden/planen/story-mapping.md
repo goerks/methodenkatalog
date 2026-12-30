@@ -81,8 +81,8 @@ Vorher liefern Stories, Personas und Workshop die Zutaten. Danach übernehmen Si
 - danach: [[product-backlog]] Die Karte wird zum Backlog.
 - vorher: [[workshop]] Gemeinsam im Workshop erstellen.
 - alternative: [[use-case-diagramm]] Klassischer Überblick über Funktionen.
-- vorher: [[design-thinking]] Davor liegt «Design Thinking».
-- alternative: [[feature-tree]] Alternative: «Feature Tree».
+- vorher: [[design-thinking]] Der getestete Entwurf gibt den Weg der Nutzer vor.
+- alternative: [[feature-tree]] Der Baum zeigt den Umfang, die Map den Weg durch das Produkt.
 ## Karte
 Teaser: Stories entlang der Nutzerreise ordnen: Überblick statt flacher Liste.
 Gut wenn: Das Backlog ist flach und unübersichtlich | Erstes Release mit minimalem Umfang | Beim Planen eines ersten Releases
@@ -94,6 +94,17 @@ Regeln: Von links nach rechts erzählen | Wichtiges oben, Details unten | Releas
 - Stories darunter ordnen
 - Release-Linie ziehen
 - Ins Backlog übernehmen
+
+## Schaustück
+Lage: Der Weg der Familie quer, die Versionen nach unten.
+Form: tabelle
+Gelungen weil: Jede Zeile ergibt für sich einen brauchbaren Samstag.
+
+|  | Reservieren | Abholen | Zurückgeben |
+| --- | --- | --- | --- |
+| Zum Start | eine Person | Liste abhaken | Haken setzen |
+| Im Januar | Familie, Zeitfenster | eigener Schalter | Schaden melden |
+| Nächste Saison | Skischule | Hotel-Lieferung | Rückgabebox |
 
 ## Quellen
 - Patton, J.: User Story Mapping (O'Reilly, 2014)

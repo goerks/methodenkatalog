@@ -82,7 +82,7 @@ Vorher liefern Persona und Interviews das Kundenprofil. Danach übernimmt das Bu
 - danach: [[business-model-canvas]] Das Wertversprechen ist ein Baustein des Business Model Canvas.
 - danach: [[prototyping]] Annahmen werden mit einem Prototyp getestet.
 - ergaenzt: [[impact-mapping]] Impact Mapping verbindet Ziel und Wirkung.
-- alternative: [[lean-canvas]] Alternative: «Lean Canvas».
+- alternative: [[lean-canvas]] Das Lean Canvas schaut auf das ganze Geschäft statt nur auf das Angebot.
 ## Karte
 Teaser: Kundenprofil und Wertversprechen gegenüberstellen: trifft die Lösung echte Probleme?
 Gut wenn: Unklar, ob die Idee ein Problem löst | Neue Produkte oder Zielgruppen | Verschiedene Annahmen über den Nutzen
@@ -94,6 +94,17 @@ Regeln: Zuerst das Kundenprofil, dann die Lösung | Pro Canvas ein Kundensegment
 - Nach Wichtigkeit ordnen
 - Lösung gegenüberstellen
 - Passung und Annahmen prüfen
+
+## Schaustück
+Lage: Passt das Angebot zu dem, was Familien plagt?
+Form: tabelle
+Gelungen weil: Die Lücke bleibt stehen, statt schöngeredet zu werden.
+
+| Das plagt | Das hilft |
+| --- | --- |
+| Schuhgrössen vergessen | gespeichertes Profil |
+| 50 Minuten anstehen | Zeitfenster zum Abholen |
+| Kinder frieren | !noch nichts |
 
 ## Quellen
 - Osterwalder, A., Pigneur, Y., Bernarda, G., Smith, A.: Value Proposition Design (Wiley, 2014)

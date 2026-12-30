@@ -95,6 +95,17 @@ Regeln: Ist und Soll gleich gegliedert | Jede Lücke hat einen Besitzer | Lücke
 - Lücke bewerten
 - Massnahmen zuordnen
 
+## Schaustück
+Lage: Wo stehen wir, wo wollen wir am 12. Dezember stehen?
+Form: tabelle
+Gelungen weil: Alle drei Zeilen sind messbar. Nach dem Start weiss man, ob die Lücke zu ist.
+
+| Thema | Heute | Soll | Lücke |
+| --- | --- | --- | --- |
+| Wartezeit Samstag | 47 Minuten | 15 Minuten | !32 Minuten |
+| Grössen bekannt | keine | bei 60 % der Gäste | Profil fehlt |
+| Rüsten | ab 08:00 | am Vorabend | Rüstliste fehlt |
+
 ## Quellen
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Gap Analysis»
 - Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)

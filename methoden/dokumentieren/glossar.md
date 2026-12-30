@@ -81,7 +81,7 @@ Vorher liefern Dokumentenanalyse und Event Storming die Begriffe. Danach hilft e
 - ergaenzt: [[user-stories]] Stories verwenden die Begriffe.
 - danach: [[pflichtenheft]] Als Anhang im Pflichtenheft.
 - ergaenzt: [[geschaeftsregeln]] Regeln stützen sich auf Begriffe.
-- danach: [[klassendiagramm]] Danach folgt «Klassendiagramm».
+- danach: [[klassendiagramm]] Geklärte Begriffe werden zu Klassen.
 ## Karte
 Teaser: Fachbegriffe mit abgestimmten Definitionen: eine gemeinsame Sprache.
 Gut wenn: Ab Projektstart, laufend | Begriffe führen zu Missverständnissen | Neue Teammitglieder sollen schnell einsteigen
@@ -92,6 +92,18 @@ Besser nicht: Begriffe werden nie benutzt
 - Definition, Synonym, Quelle
 - Streit bis zur Einigung
 - Aus Stories darauf verweisen
+
+## Schaustück
+Lage: Drei Leute, drei Bedeutungen.
+Form: tabelle
+Gelungen weil: Die dritte Spalte verhindert die Missverständnisse.
+
+| Begriff | Bedeutung hier | Nicht gemeint |
+| --- | --- | --- |
+| Reservation | Material ist für ein Zeitfenster zugesagt | Anfrage ohne Zusage |
+| Satz | Ski, Schuhe und Stöcke für eine Person | ein Paar Ski |
+| Grösse | Schuhlänge in Zentimetern | Strassenschuhgrösse |
+| Rückgabe | Material geprüft im Regal | auf den Tresen gelegt |
 
 ## Quellen
 - IIBA: BABOK Guide, Version 3 (2015), Technik «Glossary»

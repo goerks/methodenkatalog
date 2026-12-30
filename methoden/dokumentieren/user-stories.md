@@ -99,6 +99,16 @@ Besser nicht: Vertrag verlangt Detail: zusätzlich Use Cases
 - Im Team schätzen
 - Zu grosse Stories teilen
 
+## Schaustück
+Lage: Sandra reserviert am Vorabend.
+Form: felder
+Gelungen weil: Der Nutzen ist nachprüfbar, und die offene Frage steht gleich dabei.
+
+- Als :: Mutter von zwei Kindern
+- möchte ich :: am Vorabend Ski mit gespeicherten Grössen reservieren,
+- damit :: wir um neun beim Kurs sind.
+- Noch offen :: Was gilt, wenn ein Kind gewachsen ist?
+
 ## Quellen
 - Cohn, M.: User Stories Applied (Addison-Wesley, 2004)
 - Wake, B.: INVEST in Good Stories, and SMART Tasks (2003), xp123.com

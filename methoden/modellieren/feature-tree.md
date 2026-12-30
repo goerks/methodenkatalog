@@ -92,6 +92,26 @@ Regeln: Verb und Objekt als Name | Gleiche Ebene, gleiche Grösse | Höchstens d
 - Pflicht, optional markieren
 - Auf Vollständigkeit prüfen
 
+## Schaustück
+Lage: Der ganze Umfang auf einem Blatt.
+Form: baum
+Gelungen weil: Man sieht, was fehlt: Unter «Werkstatt» stand zuerst gar nichts.
+
+Wurzel: Reservation
+- Reservieren
+  - Personen
+  - Zeitfenster
+  - Absagen
+- Profil
+  - Grössen speichern
+  - Messhilfe
+- Werkstatt
+  - Rüstliste
+  - Reparatur melden
+- Später
+  - Zahlung
+  - Hotel-Lieferung
+
 ## Quellen
 - Kang, K. u. a.: Feature-Oriented Domain Analysis (FODA) Feasibility Study (SEI, 1990)
 - Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)

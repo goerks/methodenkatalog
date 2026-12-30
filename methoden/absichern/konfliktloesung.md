@@ -95,6 +95,18 @@ Regeln: Interessen statt Positionen | Entscheider von Anfang an dabei | Entschei
 - Optionen bewerten
 - Entscheid festhalten
 
+## Schaustück
+Lage: Beni will mehr Zeit pro Gast, Rita kürzere Schlangen.
+Form: tabelle
+Gelungen weil: Die Lösung stand in keiner der beiden Forderungen.
+
+|  | Beni | Rita |
+| --- | --- | --- |
+| Fordert | keine festen Zeitfenster | 15 Minuten pro Familie |
+| Befürchtet | falsch eingestellte Bindungen | Familien gehen zur Kette |
+| Gemeinsam | !Niemand soll sich verletzen | !Niemand soll warten |
+| Lösung | eigener Prüfplatz mit Nadja | Zeitfenster gilt nur für die Ausgabe |
+
 ## Quellen
 - Fisher, R., Ury, W., Patton, B.: Das Harvard-Konzept (Campus, 2013)
 - Glasl, F.: Konfliktmanagement (Haupt, 11. Auflage 2013)

@@ -95,6 +95,18 @@ Regeln: Jede Kombination genau einmal | Bedingungen eindeutig prüfbar | Gleiche
 - Aktion je Regel eintragen
 - Lücken und Widersprüche prüfen
 
+## Schaustück
+Lage: Was zahlt, wer absagt?
+Form: tabelle
+Gelungen weil: Alle Fälle sind abgedeckt, auch die geschlossene Bahn.
+
+|  | 1 | 2 | 3 | 4 |
+| --- | --- | --- | --- | --- |
+| Bis 18 Uhr am Vortag | ja | nein | nein | – |
+| Krank mit Zeugnis | – | ja | nein | – |
+| Bergbahn geschlossen | nein | nein | nein | !ja |
+| Zu zahlen | 0 % | 0 % | 50 % | !0 % |
+
 ## Quellen
 - OMG: Decision Model and Notation (DMN), Version 1.3 (2021)
 - Pohl, K., Rupp, C.: Basiswissen Requirements Engineering (dpunkt.verlag, 5. Auflage 2021)

@@ -81,7 +81,7 @@ Vorher liefern Glossar und Event Storming die Begriffe. Danach ergänzen Geschä
 - ergaenzt: [[geschaeftsregeln]] Regeln verbinden Begriffe.
 - ergaenzt: [[zustandsdiagramm]] Zustände der Objekte darstellen.
 - danach: [[pflichtenheft]] Als Kapitel Datenmodell einbinden.
-- danach: [[klassendiagramm]] Danach folgt «Klassendiagramm».
+- danach: [[klassendiagramm]] Aus Fachbegriffen werden Klassen mit Verhalten.
 ## Karte
 Teaser: Fachliche Begriffe und ihre Beziehungen, kein Datenbankentwurf.
 Gut wenn: Komplexe Fachlichkeit | Technik und Fachbereich uneins über Begriffe | Vor dem Entwurf der Systemstruktur
@@ -93,6 +93,18 @@ Regeln: Begriffe der Fachsprache verwenden | Nur Fachliches, keine Technik | Wen
 - Beziehungen mit Verb benennen
 - Kardinalitäten ergänzen
 - Fachleute lesen laut vor
+
+## Schaustück
+Lage: Die Begriffe des Verleihs und ihre Beziehungen.
+Form: klassen
+Gelungen weil: Gast und Person sind getrennt: Sandra bezahlt, drei Leute fahren.
+
+- Gast :: Name
+- Person :: Grösse | Gewicht | Schuhlänge
+- Reservation :: Datum | Zeitfenster
+- Satz :: Ski | Schuhe | Stöcke
+Beziehung: Ein Gast reserviert für eine bis viele Personen.
+Beziehung: Eine Reservation enthält je Person einen Satz.
 
 ## Quellen
 - Evans, E.: Domain-Driven Design (Addison-Wesley, 2003)

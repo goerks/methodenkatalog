@@ -95,6 +95,19 @@ Regeln: Zeichnen statt schreiben | Jede Sicht darf ins Bild | Konflikte sichtbar
 - Konflikte markieren
 - Bild gemeinsam lesen
 
+## Schaustück
+Lage: Alles auf ein Blatt, auch Ärger und Gerüchte.
+Form: stern
+Gelungen weil: Der Lärm der Werkstatt steht in keinem Prozess, erklärt aber drei Missverständnisse.
+
+Mitte: Schalter am Samstag
+- Familie Keller :: «Der Kurs beginnt!»
+- Beni :: sucht einen Mietzettel
+- Nadja :: Schleifmaschine läuft, hört nichts
+- Skischule :: 20 Kinder auf einmal
+- Rita :: am Telefon mit dem Hotel
+- Kette im Tal :: wirbt mit «ohne Anstehen»
+
 ## Quellen
 - Checkland, P.: Systems Thinking, Systems Practice (Wiley, 1981)
 - Checkland, P., Poulter, J.: Learning for Action (Wiley, 2006)

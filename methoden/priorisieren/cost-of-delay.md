@@ -94,6 +94,17 @@ Regeln: Gleiche Einheit für alle | Annahmen offenlegen | Ergebnis ist Diskussio
 - Kosten durch Dauer teilen
 - Reihenfolge festlegen
 
+## Schaustück
+Lage: Was kostet eine Woche Warten?
+Form: tabelle
+Gelungen weil: Die Skischule bringt mehr, dauert aber doppelt so lang. Grössen kommen zuerst.
+
+| Vorhaben | Verlust pro Woche | Dauer | Pro Woche Arbeit |
+| --- | --- | --- | --- |
+| Grössen vorab | 9’000 | 3 Wochen | !3’000 |
+| Import Skischule | 12’000 | 6 Wochen | 2’000 |
+| Online bezahlen | 5’000 | 5 Wochen | 1’000 |
+
 ## Quellen
 - Reinertsen, D.: The Principles of Product Development Flow (Celeritas, 2009)
 - Black Swan Farming: Cost of Delay (blackswanfarming.com)

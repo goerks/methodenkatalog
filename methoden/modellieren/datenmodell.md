@@ -81,7 +81,7 @@ Vorher klärt das Glossar die Begriffe, das Domänenmodell die Fachlichkeit. Dan
 - vorher: [[domaenenmodell]] Das Domänenmodell legt die Fachlichkeit fest.
 - danach: [[pflichtenheft]] Datenanforderungen kommen ins Pflichtenheft.
 - ergaenzt: [[zustandsdiagramm]] Das Zustandsdiagramm ergänzt Lebenszyklen der Entitäten.
-- vorher: [[klassendiagramm]] Davor liegt «Klassendiagramm».
+- vorher: [[klassendiagramm]] Klassen geben Tabellen und Beziehungen vor.
 ## Karte
 Teaser: Entitäten, Attribute und Beziehungen mit Kardinalitäten: was das System speichern muss.
 Gut wenn: Das System speichert Daten dauerhaft | Vor Entwurf von Datenbank oder Schnittstelle | Beziehungen zwischen Begriffen klären
@@ -93,6 +93,19 @@ Regeln: Jede Entität hat einen Schlüssel | Beziehungen tragen Kardinalitäten 
 - Beziehungen zeichnen
 - Mit Beispieldaten durchspielen
 - Mit Fachleuten prüfen
+
+## Schaustück
+Lage: Was muss gespeichert werden?
+Form: klassen
+Gelungen weil: Die Schuhlänge gehört zur Person, nicht zur Reservation. So ist sie nächstes Jahr noch da.
+
+- gast :: gast_id | name | mail
+- person :: person_id | gast_id | groesse_cm | gewicht_kg | schuh_cm
+- reservation :: res_id | gast_id | datum | fenster
+- position :: res_id | person_id | ski_nr
+Beziehung: gast 1 zu n person
+Beziehung: reservation 1 zu n position
+Beziehung: person 1 zu n position
 
 ## Quellen
 - Chen, P. P.: The Entity-Relationship Model: Toward a Unified View of Data (ACM Transactions on Database Systems 1(1), 1976)

@@ -1,5 +1,7 @@
 # Bericht zur Schicht vom 29.12.2026
 
+> **Nachtrag vom 30.12.2026:** Michael hat das Redesign aus dieser Schicht verworfen. Dieser Stand enthält nur Quellen und Verknüpfungen. Alles, was unten zur Webseite, zum Pull Request und zu `css/cards.css` steht, gilt nur für den Zweig `schicht/2026-12-29`.
+
 Alle drei Aufgaben sind bearbeitet, dazu das Redesign, das du während der Schicht verlangt hast. Alles liegt auf dem Zweig `schicht/2026-12-29`, nichts ist veröffentlicht.
 
 ## Erledigt

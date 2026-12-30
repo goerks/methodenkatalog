@@ -1,5 +1,7 @@
 # Protokoll der Schicht vom 29.12.2026
 
+> **Nachtrag vom 30.12.2026:** Michael hat das Redesign aus dieser Schicht verworfen. Dieser Stand enthält nur Quellen und Verknüpfungen. Alles, was unten zur Webseite, zum Pull Request und zu `css/cards.css` steht, gilt nur für den Zweig `schicht/2026-12-29`.
+
 Zweig `schicht/2026-12-29`, abgezweigt von `main` (462a332). Zeiten in UTC.
 
 ## Ausgangslage (21:10)

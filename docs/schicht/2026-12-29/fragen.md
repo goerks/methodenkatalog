@@ -1,5 +1,7 @@
 # Geparkte Fragen, wichtigste zuerst
 
+> **Nachtrag vom 30.12.2026:** Michael hat das Redesign aus dieser Schicht verworfen. Dieser Stand enthält nur Quellen und Verknüpfungen. Alles, was unten zur Webseite, zum Pull Request und zu `css/cards.css` steht, gilt nur für den Zweig `schicht/2026-12-29`.
+
 **1. Nimmst du die neue Webseite so ab?**
 Optionen: a) übernehmen, b) übernehmen, aber Wissenslandkarte wieder als Startseite, c) verwerfen.
 Empfehlung: a. Folge: Bis dahin bleibt alles auf dem Zweig. Das Redesign steht in einem eigenen Commit (`b87efcb`).

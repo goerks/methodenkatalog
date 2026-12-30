@@ -11,7 +11,7 @@ Stand 2026-12-29.
 - Weitere strukturierte Grafiken prüfen: Lean Canvas ist neu, Stakeholder Map, Impact Mapping, User Story Map, Persona auf benannte Teilbereiche kontrollieren.
 
 ## Darstellung
-- **Redesign der Webseite** (Zweig `schicht/2026-12-29`): Abnahme durch Michael steht aus, danach auf `main` übernehmen.
+- **Neue Webseite** («Schaufenster» mit Vergleich) entsteht auf dem Zweig `claude/schaufenster`. Der erste Entwurf vom 29.12.2026 (Zweig `schicht/2026-12-29`) ist verworfen.
 - Wissenslandkarte auf dem Handy: Beschriftungen nur etwa 9 px, weil die Karte eingepasst wird; Idee: Beschriftung erst beim Antippen.
 - BMC und Lean Canvas auf der gedruckten Karte klein; Probedruck auf Papier steht aus (macht Michael).
 - Echter Duplex-Testdruck nach den letzten Änderungen steht aus (Michael).
